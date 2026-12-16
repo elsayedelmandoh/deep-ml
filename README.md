@@ -1,6 +1,6 @@
 # Problem Solving in Python
 
-My solutions to LeetCode and HackerRank problems: 65 LeetCode problems
+My solutions to LeetCode and HackerRank problems: 68 LeetCode problems
 in Python, 55 HackerRank problems in Python, and 9 older HackerRank
 problems in C++ kept for reference. Each file is one complete solution.
 
@@ -13,7 +13,7 @@ always matches what is on disk.
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
 - [LeetCode solutions](#leetcode-solutions)
-  - [Easy (17)](#easy-17)
+  - [Easy (20)](#easy-20)
   - [Medium (39)](#medium-39)
   - [Hard (9)](#hard-9)
 - [HackerRank solutions](#hackerrank-solutions)
@@ -41,7 +41,7 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  17 files
+  easy/                  20 files
   medium/                39 files
   hard/                  9 files
 hackerrank/
@@ -77,9 +77,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-65 solutions, split by the difficulty LeetCode lists for each problem.
+68 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (17)
+### Easy (20)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -88,14 +88,17 @@ python3 hackerrank/python/py-hello-world.py
 | 13 | Roman to Integer | [13-roman-to-integer.py](leetcode/easy/13-roman-to-integer.py) |
 | 20 | Valid Parentheses | [20-valid-parentheses.py](leetcode/easy/20-valid-parentheses.py) |
 | 26 | Remove Duplicates from Sorted Array | [26-remove-duplicates-from-sorted-array.py](leetcode/easy/26-remove-duplicates-from-sorted-array.py) |
+| 27 | Remove Element | [27-remove-element.py](leetcode/easy/27-remove-element.py) |
 | 35 | Search Insert Position | [35-search-insert-position.py](leetcode/easy/35-search-insert-position.py) |
 | 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
 | 136 | Single Number | [136-single-number.py](leetcode/easy/136-single-number.py) |
 | 217 | Contains Duplicate | [217-contains-duplicate.py](leetcode/easy/217-contains-duplicate.py) |
 | 242 | Valid Anagram | [242-valid-anagram.py](leetcode/easy/242-valid-anagram.py) |
+| 344 | Reverse String | [344-reverse-string.py](leetcode/easy/344-reverse-string.py) |
 | 404 | Sum of Left Leaves | [404-sum-of-left-leaves.py](leetcode/easy/404-sum-of-left-leaves.py) |
 | 412 | Fizz Buzz | [412-fizz-buzz.py](leetcode/easy/412-fizz-buzz.py) |
 | 509 | Fibonacci Number | [509-fibonacci-number.py](leetcode/easy/509-fibonacci-number.py) |
+| 704 | Binary Search | [704-binary-search.py](leetcode/easy/704-binary-search.py) |
 | 1791 | Find Center of Star Graph | [1791-find-center-of-star-graph.py](leetcode/easy/1791-find-center-of-star-graph.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
