@@ -1,5 +1,8 @@
+from typing import List
+
+
 class Solution:
-    def matchReplacement(self, s: str, sub: str, mappings: list[list[str]]) -> bool:
+    def matchReplacement(self, s: str, sub: str, mappings: List[List[str]]) -> bool:
         n, m = len(s), len(sub)
         if m > n:
             return False

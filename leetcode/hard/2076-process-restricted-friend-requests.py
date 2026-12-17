@@ -7,9 +7,11 @@ components does not put any restricted pair into the same component.
 Time: O(len(requests) * len(restrictions) * alpha(n)).
 """
 
+from typing import List
+
 
 class Solution:
-    def friendRequests(self, n: int, restrictions: list[list[int]], requests: list[list[int]]) -> list[bool]:
+    def friendRequests(self, n: int, restrictions: List[List[int]], requests: List[List[int]]) -> List[bool]:
         parent = list(range(n))
         size = [1] * n
 
@@ -19,7 +21,7 @@ class Solution:
                 x = parent[x]
             return x
 
-        result: list[bool] = []
+        result: List[bool] = []
         for u, v in requests:
             ru, rv = find(u), find(v)
             if ru == rv:
