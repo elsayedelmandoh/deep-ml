@@ -1,4 +1,4 @@
 # Enter your code here. Read input from STDIN. Print output to STDOUT
-a = raw_input().split()
+a = input().split()
 x = int(a[0])
-print input() == int(a[1])
+print(eval(input()) == int(a[1]))
