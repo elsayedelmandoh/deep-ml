@@ -2,7 +2,7 @@
 LeetCode - Medium
 
 An ugly number is a positive integer divisible by a, b or c. Given n, a, b and c,
-return the n-th ugly number.
+return the n-th ugly number. Solved as the daily challenge on 2026-12-01.
 
 Approach: binary search on the answer. Count how many numbers up to x are
 divisible by a, b or c with inclusion-exclusion over the pairwise and triple

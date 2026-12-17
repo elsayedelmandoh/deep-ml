@@ -4,7 +4,7 @@ LeetCode - Hard
 There are n items and m groups, where group[i] is the group of item i and -1 means
 the item belongs to no group. beforeItems[i] lists the items that must come before
 item i. Return an ordering of the items where every group's items sit together and
-every dependency is respected.
+every dependency is respected. Solved as the daily challenge on 2026-12-03.
 
 Approach: two topological sorts, one over the groups and one over the items inside
 each group. Items with no group get a group of their own. The group order decides
