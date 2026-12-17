@@ -1,5 +1,8 @@
+from typing import List
+
+
 class Solution:
-    def minimumAverageDifference(self, nums: list[int]) -> int:
+    def minimumAverageDifference(self, nums: List[int]) -> int:
         n = len(nums)
         total = sum(nums)
         pref = 0

@@ -3,16 +3,18 @@
 Keep a price map and a customer counter. Every n-th bill gets the discount.
 """
 
+from typing import List
+
 
 class Cashier:
 
-    def __init__(self, n: int, discount: int, products: list[int], prices: list[int]):
+    def __init__(self, n: int, discount: int, products: List[int], prices: List[int]):
         self.n = n
         self.discount = discount
         self.price = dict(zip(products, prices))
         self.count = 0
 
-    def getBill(self, product: list[int], amount: list[int]) -> float:
+    def getBill(self, product: List[int], amount: List[int]) -> float:
         self.count += 1
         bill = 0
         for p, a in zip(product, amount):
