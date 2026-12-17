@@ -22,8 +22,6 @@ HACKERANK_TRACKS = [
     ("problem-solving/cpp", "problem-solving-cpp", "Problem Solving in C++"),
 ]
 
-OTHER_PRACTICE = "other-practice"
-
 ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"}
 
 SMALL_WORDS = {
@@ -94,12 +92,6 @@ def hackerank_rows():
     return rows
 
 
-def other_practice_rows():
-    entries = [(humanise(p.stem), p) for p in collect(OTHER_PRACTICE, ".py")]
-    entries.sort(key=lambda e: e[0].lower())
-    return entries
-
-
 def table(headers, rows):
     lines = ["| " + " | ".join(headers) + " |",
              "| " + " | ".join("---" for _ in headers) + " |"]
@@ -114,7 +106,6 @@ def link(path):
 def build():
     lc = leetcode_rows()
     hr = hackerank_rows()
-    other = other_practice_rows()
 
     lc_total = sum(len(entries) for _, entries in lc)
     lc_counts = {difficulty: len(entries) for difficulty, entries in lc}
@@ -137,7 +128,6 @@ def build():
         (f"Python track ({hr_counts['Python track']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
-        (f"Other practice ({len(other)})", 2),
         ("Regenerating this index", 2),
         ("Contributing", 2),
         ("Author", 2),
@@ -151,9 +141,8 @@ def build():
     parts.append(f"""# Problem Solving in Python
 
 My solutions to LeetCode and HackerRank problems: {lc_total} LeetCode problems
-in Python, {hr_total} HackerRank problems ({hr_python} in Python and {hr_cpp} older
-ones in C++ kept for reference), and {len(other)} short practice problems that do
-not come from a judge platform. Each file is one complete solution.
+in Python and {hr_total} HackerRank problems ({hr_python} in Python and {hr_cpp}
+older ones in C++ kept for reference). Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -169,9 +158,6 @@ files are Python classes in the usual `Solution` shape; the HackerRank files rea
 their input from standard input. The older C++ files are the same kind of
 HackerRank algorithm problems, written before I moved to Python, and they stay in
 the repository as a record of that work.
-
-The `other-practice` files are short exercises that do not come from either
-platform, kept with the rest because they are the same kind of practice.
 
 The point of the repository is practice and reference: a clear, commented
 solution for each problem, easy to read later and easy to compare against a
@@ -189,7 +175,6 @@ hackerrank/
   problem-solving/
     python/              {hr_counts['problem-solving-python']} files, algorithm problems in Python
     cpp/                 {hr_counts['problem-solving-cpp']} files, algorithm problems in C++
-other-practice/          {len(other)} files, short exercises with no judge platform
 scripts/
   build_index.py         regenerates this README
 ```
@@ -201,9 +186,6 @@ scripts/
   solutions kept apart from the Python ones.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
-- `other-practice/` holds the short exercises that do not come from LeetCode or
-  HackerRank, such as the string and number drills. They are named after the
-  problem instead of a judge's number.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
 
 ## Getting started
@@ -251,16 +233,6 @@ files in their table.
         parts.append(f"""### {heading} ({len(entries)})
 
 {table(['Problem', 'Solution'], rows)}
-""")
-
-    other_rows = [(title, link(path)) for title, path in other]
-    parts.append(f"""## Other practice ({len(other)})
-
-{len(other)} short exercises that come from general Python practice rather
-than a judge platform, so there is no problem number to file them under. They are
-named after the problem and grouped here.
-
-{table(['Problem', 'Solution'], other_rows)}
 """)
 
     parts.append("""## Regenerating this index
