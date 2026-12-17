@@ -1,4 +1,12 @@
-# 205038
+"""Python If-Else
+HackerRank - Introduction
+
+Given an integer n, print Weird when n is odd, Not Weird when n is even and
+between 2 and 5, Weird when n is even and between 6 and 20, and Not Weird when n
+is even and greater than 20.
+
+Approach: one if and elif chain over the parity and the ranges.
+"""
 
 n = int(input().strip())
 if n >= 1 and n <= 100:
