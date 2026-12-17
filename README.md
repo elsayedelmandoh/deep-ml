@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode and HackerRank problems: 75 LeetCode problems
-in Python, 54 HackerRank problems in Python, 9 older HackerRank
-problems in C++ kept for reference, and 8 short practice problems that
-do not come from a judge platform. Each file is one complete solution.
+in Python, 63 HackerRank problems (54 in Python and 9 older
+ones in C++ kept for reference), and 8 short practice problems that do
+not come from a judge platform. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
