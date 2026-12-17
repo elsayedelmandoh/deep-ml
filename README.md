@@ -1,8 +1,9 @@
 # Problem Solving in Python
 
-My solutions to LeetCode and HackerRank problems: 81 LeetCode problems
-in Python and 65 HackerRank problems (56 in Python and 9
-older ones in C++ kept for reference). Each file is one complete solution.
+My solutions to LeetCode, HackerRank and Deep-ML problems: 81 LeetCode
+problems in Python, 65 HackerRank problems (56 in Python and
+9 older ones in C++ kept for reference), and 1 Deep-ML problem.
+Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -20,6 +21,7 @@ always matches what is on disk.
   - [Python track (47)](#python-track-47)
   - [Problem Solving in Python (9)](#problem-solving-in-python-9)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
+- [Deep-ML solutions (1)](#deep-ml-solutions)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -48,6 +50,7 @@ hackerrank/
   problem-solving/
     python/              9 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
+deep-ml/                 1 file, machine-learning problems from Deep-ML
 scripts/
   build_index.py         regenerates this README
 ```
@@ -59,6 +62,8 @@ scripts/
   solutions kept apart from the Python ones.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
+- `deep-ml/` holds the Deep-ML machine-learning problems, one file per problem,
+  named after the problem instead of a number.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
 
 ## Getting started
@@ -257,6 +262,15 @@ python3 hackerrank/python/py-hello-world.py
 | Simple Array Sum | [simple-array-sum.cpp](hackerrank/problem-solving/cpp/simple-array-sum.cpp) |
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
+
+## Deep-ML solutions
+
+1 solution from Deep-ML, one file per problem, named after
+the problem.
+
+| Problem | Solution |
+| --- | --- |
+| Matrix Vector Dot Product | [matrix-vector-dot-product.py](deep-ml/matrix-vector-dot-product.py) |
 
 ## Regenerating this index
 
