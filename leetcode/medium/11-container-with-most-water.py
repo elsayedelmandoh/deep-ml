@@ -1,3 +1,6 @@
+from typing import List
+
+
 class Solution:
     def maxArea(self, height: List[int]) -> int:
         i, j, best = 0, len(height) - 1, 0
