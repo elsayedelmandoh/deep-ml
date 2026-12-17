@@ -1,3 +1,9 @@
+"""1473. Paint House III
+LeetCode - Hard
+
+solution Problem paint House ||| and then create method mincost(self,houses,cost,m,n,target) from calss Solution
+"""
+
 class Solution(object):
     def minCost(self, A, cost, m, n, target):
         dp, dp2 = {(0, 0): 0}, {}

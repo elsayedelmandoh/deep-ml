@@ -1,3 +1,7 @@
+"""Designer Door Mat
+HackerRank - python track
+"""
+
 # Enter your code here. Read input from STDIN. Print output to STDOUT
 row , col = map(int,input().split())
 pattern = '.|.'

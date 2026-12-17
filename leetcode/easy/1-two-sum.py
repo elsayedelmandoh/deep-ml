@@ -1,3 +1,11 @@
+"""1. Two Sum
+LeetCode - Easy
+
+problem Two Sum
+
+create function that give array of integers nums and intger target from class solution
+"""
+
 from typing import List
 
 

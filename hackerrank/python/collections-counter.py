@@ -1,3 +1,7 @@
+"""Collections Counter
+HackerRank - python track
+"""
+
 # Enter your code here. Read input from STDIN. Print output to STDOUT
 from collections import Counter
 num_shoes , size_shoes = int(input()) , Counter([int(x) for x in input().split()])

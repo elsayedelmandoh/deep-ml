@@ -1,3 +1,11 @@
+"""Text Alignment
+HackerRank - python track
+
+You are given a partial code that is used for generating the HackerRank Logo of variable thickness.
+
+Your task is to replace the blank (______) with rjust, ljust or center.
+"""
+
 # Enter your code here. Read input from STDIN. Print output to STDOUT
 ip = int(input())
 ch = 'H'

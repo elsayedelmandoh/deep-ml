@@ -1,3 +1,7 @@
+"""Python Loops
+HackerRank - python track
+"""
+
 if __name__ == '__main__':
     n = int(input())
     while n > 0:
