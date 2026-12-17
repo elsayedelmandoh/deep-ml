@@ -1,3 +1,15 @@
+"""2301. Match Substring After Replacement
+LeetCode - Hard
+
+Given strings s and sub and a list of character replacements, where a character of
+sub may be replaced once by the mapped character, decide whether sub can be made a
+substring of s.
+
+Approach: for each character, build the set of characters it is allowed to stand
+for, itself plus whatever it maps to. Then try every window of s the length of sub
+and check each position against that set.
+"""
+
 from typing import List
 
 

@@ -1,3 +1,17 @@
+"""2751. Robot Collisions
+LeetCode - Hard
+
+Robots stand on a line, each with a position, a health and a direction of L or R,
+and all move at the same speed. When two robots meet, the one with less health is
+destroyed and the survivor loses one health; equal health destroys both. Return the
+healths of the survivors in the original order, or nothing for the destroyed ones.
+
+Approach: sort the robots by position and sweep left to right with a stack holding
+the robots moving right. A robot moving left collides with the rightmost of those,
+and the pair is resolved one at a time until one side is gone, which is the order
+the collisions actually happen in.
+"""
+
 from typing import List
 
 

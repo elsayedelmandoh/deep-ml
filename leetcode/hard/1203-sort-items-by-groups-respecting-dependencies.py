@@ -1,6 +1,16 @@
-# LeetCode 1203 - Sort Items by Groups Respecting Dependencies (Hard)
-# Daily challenge 2026-12-03
-# Two topological sorts: one over groups, one over items; then place items by group order.
+"""1203. Sort Items by Groups Respecting Dependencies
+LeetCode - Hard
+
+There are n items and m groups, where group[i] is the group of item i and -1 means
+the item belongs to no group. beforeItems[i] lists the items that must come before
+item i. Return an ordering of the items where every group's items sit together and
+every dependency is respected.
+
+Approach: two topological sorts, one over the groups and one over the items inside
+each group. Items with no group get a group of their own. The group order decides
+the order the groups are placed in, and inside a group its own topological order
+decides the items.
+"""
 
 from typing import List
 from collections import deque, defaultdict
