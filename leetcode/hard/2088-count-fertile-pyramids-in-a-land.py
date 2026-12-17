@@ -1,3 +1,17 @@
+"""2088. Count Fertile Pyramids in a Land
+LeetCode - Hard
+
+A rectangular grid of 1 (fertile) and 0 (barren) cells. A pyramidal plot is a set
+of fertile cells in a pyramid shape of height greater than one, either upright
+with an apex on top or inverted with its apex at the bottom. Return how many
+pyramids the grid holds.
+
+Approach: dynamic programming on the height of the pyramid whose apex is at each
+cell. An upright pyramid of height h at a cell needs the two pyramids of height
+h - 1 under it, and the inverted pass does the same upwards, so one pass each way
+counts every pyramid.
+"""
+
 from typing import List
 
 

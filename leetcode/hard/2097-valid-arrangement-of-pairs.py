@@ -1,3 +1,15 @@
+"""2097. Valid Arrangement of Pairs
+LeetCode - Hard
+
+Given pairs where pairs[i] is [start, end], return any arrangement where each pair
+starts where the one before it ended. The input always has such an arrangement.
+
+Approach: this is an Eulerian path over the pairs treated as edges. Count the in
+and out degree of every value to find the start, then walk the graph depth-first,
+consuming edges and building the arrangement backwards, which is Hierholzer's
+algorithm.
+"""
+
 from typing import List
 
 
