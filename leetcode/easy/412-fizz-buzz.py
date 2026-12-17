@@ -1,3 +1,14 @@
+"""412. Fizz Buzz
+LeetCode - Easy
+
+Given an integer n, return a 1-indexed list of strings for the numbers 1 to n
+where multiples of three read Fizz, multiples of five read Buzz, multiples of
+both read FizzBuzz, and the rest read as the number itself.
+
+Approach: one loop over 1 to n with the divisibility tests ordered from both
+down to neither, appending the matching word or the number as a string.
+"""
+
 from typing import List
 
 
