@@ -22,6 +22,8 @@ HACKERANK_TRACKS = [
     ("problem-solving/cpp", "problem-solving-cpp", "Problem Solving in C++"),
 ]
 
+DEEP_ML = "deep-ml"
+
 ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"}
 
 SMALL_WORDS = {
@@ -92,6 +94,12 @@ def hackerank_rows():
     return rows
 
 
+def deep_ml_rows():
+    entries = [(humanise(p.stem), p) for p in collect(DEEP_ML, ".py")]
+    entries.sort(key=lambda e: e[0].lower())
+    return entries
+
+
 def table(headers, rows):
     lines = ["| " + " | ".join(headers) + " |",
              "| " + " | ".join("---" for _ in headers) + " |"]
@@ -106,6 +114,7 @@ def link(path):
 def build():
     lc = leetcode_rows()
     hr = hackerank_rows()
+    deep = deep_ml_rows()
 
     lc_total = sum(len(entries) for _, entries in lc)
     lc_counts = {difficulty: len(entries) for difficulty, entries in lc}
@@ -113,6 +122,10 @@ def build():
     hr_python = hr_counts["Python track"] + hr_counts["problem-solving-python"]
     hr_cpp = hr_counts["problem-solving-cpp"]
     hr_total = hr_python + hr_cpp
+    deep_total = len(deep)
+    deep_word = "problem" if deep_total == 1 else "problems"
+    deep_solution_word = "solution" if deep_total == 1 else "solutions"
+    deep_file_word = "file" if deep_total == 1 else "files"
 
     unnumbered = [p for _, entries in lc for number, _, p in entries if not number]
 
@@ -128,6 +141,7 @@ def build():
         (f"Python track ({hr_counts['Python track']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
+        (f"Deep-ML solutions ({deep_total})", 2, "Deep-ML solutions"),
         ("Regenerating this index", 2),
         ("Contributing", 2),
         ("Author", 2),
@@ -141,9 +155,10 @@ def build():
     parts = []
     parts.append(f"""# Problem Solving in Python
 
-My solutions to LeetCode and HackerRank problems: {lc_total} LeetCode problems
-in Python and {hr_total} HackerRank problems ({hr_python} in Python and {hr_cpp}
-older ones in C++ kept for reference). Each file is one complete solution.
+My solutions to LeetCode, HackerRank and Deep-ML problems: {lc_total} LeetCode
+problems in Python, {hr_total} HackerRank problems ({hr_python} in Python and
+{hr_cpp} older ones in C++ kept for reference), and {deep_total} Deep-ML {deep_word}.
+Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -176,6 +191,7 @@ hackerrank/
   problem-solving/
     python/              {hr_counts['problem-solving-python']} files, algorithm problems in Python
     cpp/                 {hr_counts['problem-solving-cpp']} files, algorithm problems in C++
+deep-ml/                 {deep_total} {deep_file_word}, machine-learning problems from Deep-ML
 scripts/
   build_index.py         regenerates this README
 ```
@@ -187,6 +203,8 @@ scripts/
   solutions kept apart from the Python ones.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
+- `deep-ml/` holds the Deep-ML machine-learning problems, one file per problem,
+  named after the problem instead of a number.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
 
 ## Getting started
@@ -234,6 +252,15 @@ files in their table.
         parts.append(f"""### {heading} ({len(entries)})
 
 {table(['Problem', 'Solution'], rows)}
+""")
+
+    deep_rows = [(title, link(path)) for title, path in deep]
+    parts.append(f"""## Deep-ML solutions
+
+{deep_total} {deep_solution_word} from Deep-ML, one file per problem, named after
+the problem.
+
+{table(['Problem', 'Solution'], deep_rows)}
 """)
 
     parts.append("""## Regenerating this index
