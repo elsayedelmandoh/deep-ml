@@ -1,9 +1,8 @@
 # Problem Solving in Python
 
-My solutions to LeetCode and HackerRank problems: 75 LeetCode problems
-in Python, 63 HackerRank problems (54 in Python and 9 older
-ones in C++ kept for reference), and 8 short practice problems that do
-not come from a judge platform. Each file is one complete solution.
+My solutions to LeetCode and HackerRank problems: 81 LeetCode problems
+in Python and 65 HackerRank problems (56 in Python and 9
+older ones in C++ kept for reference). Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -14,14 +13,13 @@ always matches what is on disk.
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
 - [LeetCode solutions](#leetcode-solutions)
-  - [Easy (24)](#easy-24)
-  - [Medium (42)](#medium-42)
+  - [Easy (26)](#easy-26)
+  - [Medium (46)](#medium-46)
   - [Hard (9)](#hard-9)
 - [HackerRank solutions](#hackerrank-solutions)
-  - [Python track (46)](#python-track-46)
-  - [Problem Solving in Python (8)](#problem-solving-in-python-8)
+  - [Python track (47)](#python-track-47)
+  - [Problem Solving in Python (9)](#problem-solving-in-python-9)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-- [Other practice (8)](#other-practice-8)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -34,9 +32,6 @@ their input from standard input. The older C++ files are the same kind of
 HackerRank algorithm problems, written before I moved to Python, and they stay in
 the repository as a record of that work.
 
-The `other-practice` files are short exercises that do not come from either
-platform, kept with the rest because they are the same kind of practice.
-
 The point of the repository is practice and reference: a clear, commented
 solution for each problem, easy to read later and easy to compare against a
 different approach.
@@ -45,15 +40,14 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  24 files
-  medium/                42 files
+  easy/                  26 files
+  medium/                46 files
   hard/                  9 files
 hackerrank/
-  python/                46 files, HackerRank Python track
+  python/                47 files, HackerRank Python track
   problem-solving/
-    python/              8 files, algorithm problems in Python
+    python/              9 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-other-practice/          8 files, short exercises with no judge platform
 scripts/
   build_index.py         regenerates this README
 ```
@@ -65,9 +59,6 @@ scripts/
   solutions kept apart from the Python ones.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
-- `other-practice/` holds the short exercises that do not come from LeetCode or
-  HackerRank, such as the string and number drills. They are named after the
-  problem instead of a judge's number.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
 
 ## Getting started
@@ -85,9 +76,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-75 solutions, split by the difficulty LeetCode lists for each problem.
+81 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (24)
+### Easy (26)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -104,6 +95,7 @@ python3 hackerrank/python/py-hello-world.py
 | 136 | Single Number | [136-single-number.py](leetcode/easy/136-single-number.py) |
 | 217 | Contains Duplicate | [217-contains-duplicate.py](leetcode/easy/217-contains-duplicate.py) |
 | 242 | Valid Anagram | [242-valid-anagram.py](leetcode/easy/242-valid-anagram.py) |
+| 268 | Missing Number | [268-missing-number.py](leetcode/easy/268-missing-number.py) |
 | 283 | Move Zeroes | [283-move-zeroes.py](leetcode/easy/283-move-zeroes.py) |
 | 344 | Reverse String | [344-reverse-string.py](leetcode/easy/344-reverse-string.py) |
 | 404 | Sum of Left Leaves | [404-sum-of-left-leaves.py](leetcode/easy/404-sum-of-left-leaves.py) |
@@ -111,16 +103,18 @@ python3 hackerrank/python/py-hello-world.py
 | 509 | Fibonacci Number | [509-fibonacci-number.py](leetcode/easy/509-fibonacci-number.py) |
 | 704 | Binary Search | [704-binary-search.py](leetcode/easy/704-binary-search.py) |
 | 1137 | N Th Tribonacci Number | [1137-n-th-tribonacci-number.py](leetcode/easy/1137-n-th-tribonacci-number.py) |
+| 1556 | Thousand Separator | [1556-thousand-separator.py](leetcode/easy/1556-thousand-separator.py) |
 | 1791 | Find Center of Star Graph | [1791-find-center-of-star-graph.py](leetcode/easy/1791-find-center-of-star-graph.py) |
 | 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
-### Medium (42)
+### Medium (46)
 
 | # | Problem | Solution |
 | --- | --- | --- |
 | 3 | Longest Substring Without Repeating Characters | [3-longest-substring-without-repeating-characters.py](leetcode/medium/3-longest-substring-without-repeating-characters.py) |
+| 7 | Reverse Integer | [7-reverse-integer.py](leetcode/medium/7-reverse-integer.py) |
 | 11 | Container with Most Water | [11-container-with-most-water.py](leetcode/medium/11-container-with-most-water.py) |
 | 15 | 3 Sum | [15-3sum.py](leetcode/medium/15-3sum.py) |
 | 48 | Rotate Image | [48-rotate-image.py](leetcode/medium/48-rotate-image.py) |
@@ -133,8 +127,10 @@ python3 hackerrank/python/py-hello-world.py
 | 200 | Number of Islands | [200-number-of-islands.py](leetcode/medium/200-number-of-islands.py) |
 | 235 | Lowest Common Ancestor of a Binary Search Tree | [235-lowest-common-ancestor-of-a-binary-search-tree.py](leetcode/medium/235-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 238 | Product of Array Except Self | [238-product-of-array-except-self.py](leetcode/medium/238-product-of-array-except-self.py) |
+| 316 | Remove Duplicate Letters | [316-remove-duplicate-letters.py](leetcode/medium/316-remove-duplicate-letters.py) |
 | 378 | Kth Smallest Element in a Sorted Matrix | [378-kth-smallest-element-in-a-sorted-matrix.py](leetcode/medium/378-kth-smallest-element-in-a-sorted-matrix.py) |
 | 633 | Sum of Square Numbers | [633-sum-of-square-numbers.py](leetcode/medium/633-sum-of-square-numbers.py) |
+| 720 | Longest Word in Dictionary | [720-longest-word-in-dictionary.py](leetcode/medium/720-longest-word-in-dictionary.py) |
 | 729 | My Calendar I | [729-my-calendar-i.py](leetcode/medium/729-my-calendar-i.py) |
 | 826 | Most Profit Assigning Work | [826-most-profit-assigning-work.py](leetcode/medium/826-most-profit-assigning-work.py) |
 | 1038 | Binary Search Tree to Greater Sum Tree | [1038-binary-search-tree-to-greater-sum-tree.py](leetcode/medium/1038-binary-search-tree-to-greater-sum-tree.py) |
@@ -149,6 +145,7 @@ python3 hackerrank/python/py-hello-world.py
 | 1552 | Magnetic Force between Two Balls | [1552-magnetic-force-between-two-balls.py](leetcode/medium/1552-magnetic-force-between-two-balls.py) |
 | 1696 | Jump Game VI | [1696-jump-game-vi.py](leetcode/medium/1696-jump-game-vi.py) |
 | 1823 | Find the Winner of the Circular Game | [1823-find-the-winner-of-the-circular-game.py](leetcode/medium/1823-find-the-winner-of-the-circular-game.py) |
+| 1910 | Remove All Occurrences of a Substring | [1910-remove-all-occurrences-of-a-substring.py](leetcode/medium/1910-remove-all-occurrences-of-a-substring.py) |
 | 1992 | Find All Groups of Farmland | [1992-find-all-groups-of-farmland.py](leetcode/medium/1992-find-all-groups-of-farmland.py) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py](leetcode/medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
 | 2192 | All Ancestors of a Node in a Directed Acyclic Graph | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph.py](leetcode/medium/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph.py) |
@@ -179,9 +176,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
-63 solutions, split by the track each problem comes from.
+65 solutions, split by the track each problem comes from.
 
-### Python track (46)
+### Python track (47)
 
 | Problem | Solution |
 | --- | --- |
@@ -202,6 +199,7 @@ python3 hackerrank/python/py-hello-world.py
 | List Comprehensions | [list-comprehensions.py](hackerrank/python/list-comprehensions.py) |
 | Merge the Tools | [merge-the-tools.py](hackerrank/python/merge-the-tools.py) |
 | Nested List | [nested-list.py](hackerrank/python/nested-list.py) |
+| Np Dot and Cross | [np-dot-and-cross.py](hackerrank/python/np-dot-and-cross.py) |
 | Polar Coordinates | [polar-coordinates.py](hackerrank/python/polar-coordinates.py) |
 | Py Collections Deque | [py-collections-deque.py](hackerrank/python/py-collections-deque.py) |
 | Py Collections Namedtuple | [py-collections-namedtuple.py](hackerrank/python/py-collections-namedtuple.py) |
@@ -232,7 +230,7 @@ python3 hackerrank/python/py-hello-world.py
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (8)
+### Problem Solving in Python (9)
 
 | Problem | Solution |
 | --- | --- |
@@ -243,6 +241,7 @@ python3 hackerrank/python/py-hello-world.py
 | One Week Preparation Kit Lonely Integer | [one-week-preparation-kit-lonely-integer.py](hackerrank/problem-solving/python/one-week-preparation-kit-lonely-integer.py) |
 | One Week Preparation Kit Mini Max Sum | [one-week-preparation-kit-mini-max-sum.py](hackerrank/problem-solving/python/one-week-preparation-kit-mini-max-sum.py) |
 | One Week Preparation Kit Plus Minus | [one-week-preparation-kit-plus-minus.py](hackerrank/problem-solving/python/one-week-preparation-kit-plus-minus.py) |
+| Simple Array Sum | [simple-array-sum.py](hackerrank/problem-solving/python/simple-array-sum.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
 ### Problem Solving in C++ (9)
@@ -258,23 +257,6 @@ python3 hackerrank/python/py-hello-world.py
 | Simple Array Sum | [simple-array-sum.cpp](hackerrank/problem-solving/cpp/simple-array-sum.cpp) |
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
-
-## Other practice (8)
-
-8 short exercises that come from general Python practice rather
-than a judge platform, so there is no problem number to file them under. They are
-named after the problem and grouped here.
-
-| Problem | Solution |
-| --- | --- |
-| Add Commas and Underscore to a Number | [add-commas-and-underscore-to-a-number.py](other-practice/add-commas-and-underscore-to-a-number.py) |
-| Find Missing Letter in Sequence | [find-missing-letter-in-sequence.py](other-practice/find-missing-letter-in-sequence.py) |
-| Longest Word in | [longest-word-in.py](other-practice/longest-word-in.py) |
-| Matrix Vector Dot Product | [matrix-vector-dot-product.py](other-practice/matrix-vector-dot-product.py) |
-| Number to Reversed List | [number-to-reversed-list.py](other-practice/number-to-reversed-list.py) |
-| Remove a Character from a String | [remove-a-character-from-a-string.py](other-practice/remove-a-character-from-a-string.py) |
-| Remove Duplicate from String | [remove-duplicate-from-string.py](other-practice/remove-duplicate-from-string.py) |
-| Summation of Numbers | [summation-of-numbers.py](other-practice/summation-of-numbers.py) |
 
 ## Regenerating this index
 
