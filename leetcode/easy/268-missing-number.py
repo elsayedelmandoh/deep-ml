@@ -17,7 +17,10 @@ from a sequence" question asked over characters instead of integers.
 """
 
 
+from typing import List
+
+
 class Solution:
-    def missingNumber(self, nums: list[int]) -> int:
+    def missingNumber(self, nums: List[int]) -> int:
         n = len(nums)
         return n * (n + 1) // 2 - sum(nums)
