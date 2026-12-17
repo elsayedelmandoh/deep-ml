@@ -112,9 +112,9 @@ python3 hackerrank/python/py-hello-world.py
 | 704 | Binary Search | [704-binary-search.py](leetcode/easy/704-binary-search.py) |
 | 1137 | N Th Tribonacci Number | [1137-n-th-tribonacci-number.py](leetcode/easy/1137-n-th-tribonacci-number.py) |
 | 1791 | Find Center of Star Graph | [1791-find-center-of-star-graph.py](leetcode/easy/1791-find-center-of-star-graph.py) |
+| 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
-| - | Replace All Digits with Characters | [replace-all-digits-with-characters.py](leetcode/easy/replace-all-digits-with-characters.py) |
 
 ### Medium (42)
 
@@ -123,12 +123,16 @@ python3 hackerrank/python/py-hello-world.py
 | 3 | Longest Substring Without Repeating Characters | [3-longest-substring-without-repeating-characters.py](leetcode/medium/3-longest-substring-without-repeating-characters.py) |
 | 11 | Container with Most Water | [11-container-with-most-water.py](leetcode/medium/11-container-with-most-water.py) |
 | 15 | 3 Sum | [15-3sum.py](leetcode/medium/15-3sum.py) |
+| 48 | Rotate Image | [48-rotate-image.py](leetcode/medium/48-rotate-image.py) |
+| 49 | Group Anagrams | [49-group-anagrams.py](leetcode/medium/49-group-anagrams.py) |
 | 56 | Merge Intervals | [56-merge-intervals.py](leetcode/medium/56-merge-intervals.py) |
 | 62 | Unique Paths | [62-unique-paths.py](leetcode/medium/62-unique-paths.py) |
+| 73 | Set Matrix Zeroes | [73-set-matrix-zeroes.py](leetcode/medium/73-set-matrix-zeroes.py) |
 | 97 | Interleaving String | [97-interleaving-string.py](leetcode/medium/97-interleaving-string.py) |
 | 129 | Sum Root to Leaf Numbers | [129-sum-root-to-leaf-numbers.py](leetcode/medium/129-sum-root-to-leaf-numbers.py) |
 | 200 | Number of Islands | [200-number-of-islands.py](leetcode/medium/200-number-of-islands.py) |
 | 235 | Lowest Common Ancestor of a Binary Search Tree | [235-lowest-common-ancestor-of-a-binary-search-tree.py](leetcode/medium/235-lowest-common-ancestor-of-a-binary-search-tree.py) |
+| 238 | Product of Array Except Self | [238-product-of-array-except-self.py](leetcode/medium/238-product-of-array-except-self.py) |
 | 378 | Kth Smallest Element in a Sorted Matrix | [378-kth-smallest-element-in-a-sorted-matrix.py](leetcode/medium/378-kth-smallest-element-in-a-sorted-matrix.py) |
 | 633 | Sum of Square Numbers | [633-sum-of-square-numbers.py](leetcode/medium/633-sum-of-square-numbers.py) |
 | 729 | My Calendar I | [729-my-calendar-i.py](leetcode/medium/729-my-calendar-i.py) |
@@ -158,10 +162,6 @@ python3 hackerrank/python/py-hello-world.py
 | 3983 | Subsequence After One Replacement | [3983-subsequence-after-one-replacement.py](leetcode/medium/3983-subsequence-after-one-replacement.py) |
 | 4130 | Time Needed to Receive Candy | [4130-time-needed-to-receive-candy.py](leetcode/medium/4130-time-needed-to-receive-candy.py) |
 | 4131 | Decrypt the Message | [4131-decrypt-the-message.py](leetcode/medium/4131-decrypt-the-message.py) |
-| - | Group Anagrams | [group-anagrams.py](leetcode/medium/group-anagrams.py) |
-| - | Product of Array Except Self | [product-of-array-except-self.py](leetcode/medium/product-of-array-except-self.py) |
-| - | Rotate Image | [rotate-image.py](leetcode/medium/rotate-image.py) |
-| - | Set Matrix Zeroes | [set-matrix-zeroes.py](leetcode/medium/set-matrix-zeroes.py) |
 
 ### Hard (9)
 
@@ -172,14 +172,10 @@ python3 hackerrank/python/py-hello-world.py
 | 1203 | Sort Items by Groups Respecting Dependencies | [1203-sort-items-by-groups-respecting-dependencies.py](leetcode/hard/1203-sort-items-by-groups-respecting-dependencies.py) |
 | 1473 | Paint House III | [1473-paint-house-iii.py](leetcode/hard/1473-paint-house-iii.py) |
 | 2076 | Process Restricted Friend Requests | [2076-process-restricted-friend-requests.py](leetcode/hard/2076-process-restricted-friend-requests.py) |
+| 2088 | Count Fertile Pyramids in a Land | [2088-count-fertile-pyramids-in-a-land.py](leetcode/hard/2088-count-fertile-pyramids-in-a-land.py) |
 | 2097 | Valid Arrangement of Pairs | [2097-valid-arrangement-of-pairs.py](leetcode/hard/2097-valid-arrangement-of-pairs.py) |
 | 2301 | Match Substring After Replacement | [2301-match-substring-after-replacement.py](leetcode/hard/2301-match-substring-after-replacement.py) |
 | 2751 | Robot Collisions | [2751-robot-collisions.py](leetcode/hard/2751-robot-collisions.py) |
-| - | Count Fertile Pyramids in a Land | [count-fertile-pyramids-in-a-land.py](leetcode/hard/count-fertile-pyramids-in-a-land.py) |
-
-6 LeetCode files were saved without their problem number in the
-name (`replace-all-digits-with-characters.py`, `group-anagrams.py`, `product-of-array-except-self.py`, `rotate-image.py`, `set-matrix-zeroes.py`, `count-fertile-pyramids-in-a-land.py`), so they are listed by title only and sort after the numbered
-files in their table.
 
 ## HackerRank solutions
 
