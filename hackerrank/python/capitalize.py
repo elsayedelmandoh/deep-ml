@@ -1,3 +1,7 @@
+"""Capitalize
+HackerRank - python track
+"""
+
 
 
 # Complete the solve function below.

@@ -1,3 +1,7 @@
+"""String Validators
+HackerRank - python track
+"""
+
 def is_alnum(string):
     for i in range(len(string)):
         if string[i].isalnum():

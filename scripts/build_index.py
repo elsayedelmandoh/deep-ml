@@ -22,6 +22,8 @@ HACKERANK_TRACKS = [
     ("problem-solving/cpp", "problem-solving-cpp", "Problem Solving in C++"),
 ]
 
+OTHER_PRACTICE = "other-practice"
+
 ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"}
 
 SMALL_WORDS = {
@@ -92,6 +94,12 @@ def hackerank_rows():
     return rows
 
 
+def other_practice_rows():
+    entries = [(humanise(p.stem), p) for p in collect(OTHER_PRACTICE, ".py")]
+    entries.sort(key=lambda e: e[0].lower())
+    return entries
+
+
 def table(headers, rows):
     lines = ["| " + " | ".join(headers) + " |",
              "| " + " | ".join("---" for _ in headers) + " |"]
@@ -106,6 +114,7 @@ def link(path):
 def build():
     lc = leetcode_rows()
     hr = hackerank_rows()
+    other = other_practice_rows()
 
     lc_total = sum(len(entries) for _, entries in lc)
     lc_counts = {difficulty: len(entries) for difficulty, entries in lc}
@@ -114,8 +123,6 @@ def build():
     hr_cpp = hr_counts["problem-solving-cpp"]
     hr_total = hr_python + hr_cpp
 
-    root_notebooks = sorted(ROOT.glob("*.ipynb"))
-    root_images = sorted([p for ext in ("*.png", "*.jpg", "*.jpeg") for p in ROOT.glob(ext)])
     unnumbered = [p for _, entries in lc for number, _, p in entries if not number]
 
     toc = [
@@ -130,7 +137,7 @@ def build():
         (f"Python track ({hr_counts['Python track']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
-        ("Other files at the root", 2),
+        (f"Other practice ({len(other)})", 2),
         ("Regenerating this index", 2),
         ("Contributing", 2),
         ("Author", 2),
@@ -144,8 +151,9 @@ def build():
     parts.append(f"""# Problem Solving in Python
 
 My solutions to LeetCode and HackerRank problems: {lc_total} LeetCode problems
-in Python, {hr_python} HackerRank problems in Python, and {hr_cpp} older HackerRank
-problems in C++ kept for reference. Each file is one complete solution.
+in Python, {hr_python} HackerRank problems in Python, {hr_cpp} older HackerRank
+problems in C++ kept for reference, and {len(other)} short practice problems that
+do not come from a judge platform. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -161,6 +169,9 @@ files are Python classes in the usual `Solution` shape; the HackerRank files rea
 their input from standard input. The older C++ files are the same kind of
 HackerRank algorithm problems, written before I moved to Python, and they stay in
 the repository as a record of that work.
+
+The `other-practice` files are short exercises that do not come from either
+platform, kept with the rest because they are the same kind of practice.
 
 The point of the repository is practice and reference: a clear, commented
 solution for each problem, easy to read later and easy to compare against a
@@ -178,6 +189,7 @@ hackerrank/
   problem-solving/
     python/              {hr_counts['problem-solving-python']} files, algorithm problems in Python
     cpp/                 {hr_counts['problem-solving-cpp']} files, algorithm problems in C++
+other-practice/          {len(other)} files, short exercises with no judge platform
 scripts/
   build_index.py         regenerates this README
 ```
@@ -189,6 +201,9 @@ scripts/
   solutions kept apart from the Python ones.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
+- `other-practice/` holds the short exercises that do not come from LeetCode or
+  HackerRank, such as the string and number drills. They are named after the
+  problem instead of a judge's number.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
 
 ## Getting started
@@ -235,12 +250,14 @@ files in their table.
 {table(['Problem', 'Solution'], rows)}
 """)
 
-    if root_notebooks:
-        parts.append(f"""## Other files at the root
+    other_rows = [(title, link(path)) for title, path in other]
+    parts.append(f"""## Other practice
 
-The root of the repository also holds {len(root_notebooks)} standalone notebooks
-(`Q1` to `Q57`) and {len(root_images)} screenshots from earlier practice. They are not
-part of the two indexes above and are left as they were.
+{len(other)} short exercises that come from general Python practice rather
+than a judge platform, so there is no problem number to file them under. They are
+named after the problem and grouped here.
+
+{table(['Problem', 'Solution'], other_rows)}
 """)
 
     parts.append("""## Regenerating this index

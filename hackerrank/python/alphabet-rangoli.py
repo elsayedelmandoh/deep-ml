@@ -1,3 +1,7 @@
+"""Alphabet Rangoli
+HackerRank - python track
+"""
+
 def print_rangoli(size):
     # your code goes here
     import string
@@ -11,5 +15,3 @@ def print_rangoli(size):
     # # bottom
     for i in strlow[1:size]: # 1 2 3 4 = b c d e
         print('-'.join(strlow[size - 1:ord(i) - 97:-1] + strlow[ord(i) - 97:size]).center(4 * size - 3, '-'))
-
-

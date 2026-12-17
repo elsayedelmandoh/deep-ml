@@ -1,3 +1,7 @@
+"""The Minion Game
+HackerRank - python track
+"""
+
 def minion_game(s):
     player_1 = "Kevin"
     player_2 = "Stuart"

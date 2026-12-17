@@ -1,3 +1,7 @@
+"""Defaultdict Tutorial
+HackerRank - python track
+"""
+
 # Enter your code here. Read input from STDIN. Print output to STDOUT
 from collections import defaultdict
 

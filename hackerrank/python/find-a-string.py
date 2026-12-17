@@ -1,3 +1,7 @@
+"""Find a String
+HackerRank - python track
+"""
+
 def count_substring(string, sub_string):
     count = 0
     for i in range(len(string)):

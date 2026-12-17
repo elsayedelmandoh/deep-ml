@@ -1,3 +1,10 @@
+"""15. 3 Sum
+LeetCode - Medium
+
+create threeSum function from class solution
+"""
+from typing import List
+
 class Solution(object):
     def threeSum(self, nums):
         """

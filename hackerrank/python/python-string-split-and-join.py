@@ -1,3 +1,7 @@
+"""Python String Split and Join
+HackerRank - python track
+"""
+
 
 
 def split_and_join(line):

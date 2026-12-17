@@ -1,3 +1,7 @@
+"""1696. Jump Game VI
+LeetCode - Medium
+"""
+
 import heapq
 
 class Solution:

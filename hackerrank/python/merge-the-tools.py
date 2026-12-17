@@ -1,3 +1,7 @@
+"""Merge the Tools
+HackerRank - python track
+"""
+
 from collections import OrderedDict
 
 def merge_the_tools(s, k):
