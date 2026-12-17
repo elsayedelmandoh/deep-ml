@@ -1,3 +1,13 @@
+"""Migratory Birds
+HackerRank - Implementation
+
+Given an array of bird type ids, return the id of the type sighted most often,
+and the smallest id when more than one type shares the maximum.
+
+Approach: count the sightings of each type with Counter, take the highest count, and pick
+the smallest id that reaches it.
+"""
+
 import sys
 from collections import Counter
 

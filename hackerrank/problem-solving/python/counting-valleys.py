@@ -1,3 +1,15 @@
+"""Counting Valleys
+HackerRank - Implementation
+
+A hike is recorded as a string of U and D steps that starts and ends at sea
+level. Return how many valleys it walked through, where a valley is a run below
+sea level that starts with a step down from sea level and ends with a step back
+up to it.
+
+Approach: one pass keeping the current altitude. Every U step that brings the altitude
+back to zero closes a valley, so that is where the count goes up.
+"""
+
 import sys
 
 def main():

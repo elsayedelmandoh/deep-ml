@@ -1,4 +1,12 @@
-#!/bin/python3
+"""Plus Minus
+HackerRank - 1 Week Preparation Kit
+
+Given an array of integers, print the ratios of positive, negative and zero
+values, one per line, to six decimal places.
+
+Approach: count the positives and the negatives, take the zeroes as the rest, and print
+each count divided by the length of the array.
+"""
 
 import math
 import os

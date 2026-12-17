@@ -1,4 +1,12 @@
-#!/bin/python3
+"""Mini-Max Sum
+HackerRank - 1 Week Preparation Kit
+
+Given five positive integers, print the smallest and the largest sum that can be
+made by adding exactly four of them.
+
+Approach: sort the five values. The smallest sum of four leaves out the largest, and the
+largest sum leaves out the smallest.
+"""
 
 import math
 import os

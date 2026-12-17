@@ -1,4 +1,13 @@
-#!/bin/python3
+"""Diagonal Difference
+HackerRank - 1 Week Preparation Kit
+
+Given a square matrix, return the absolute difference between the sums of its
+two diagonals.
+
+Approach: one loop over the rows, adding the main diagonal element and the mirrored
+element on the other diagonal, then returning the absolute difference of the two
+sums.
+"""
 
 import math
 import os

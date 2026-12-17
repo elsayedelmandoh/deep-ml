@@ -1,4 +1,12 @@
-#!/bin/python3
+"""Counting Sort 1
+HackerRank - 1 Week Preparation Kit
+
+Given an array of integers, return a frequency array of 100 counts, where the
+value at each index is how many times that index appears in the input.
+
+Approach: a list of 100 zeroes and one pass over the array, adding one at each value's
+index.
+"""
 
 import math
 import os
