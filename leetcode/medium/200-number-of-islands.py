@@ -1,3 +1,14 @@
+"""200. Number of Islands
+LeetCode - Medium
+
+Given a grid of '1' land and '0' water, return the number of islands, where an
+island is land connected horizontally or vertically and surrounded by water.
+
+Approach: scan every cell. A land cell that has not been visited starts a new
+island, and an iterative depth-first flood fill marks all of its connected land
+as water so it is never counted twice.
+"""
+
 from typing import List
 
 

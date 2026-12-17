@@ -1,6 +1,13 @@
-# LeetCode 1202 - Smallest String With Swaps (Medium)
-# Daily challenge 2026-12-02 - Accepted
-# Union-Find over swappable index groups; sort characters inside each group.
+"""1202. Smallest String With Swaps
+LeetCode - Medium
+
+Given a string s and pairs of indexes that may be swapped any number of times,
+return the lexicographically smallest string reachable.
+
+Approach: union-find joins every index that can be swapped with another into a
+group, since any arrangement inside a group is reachable. Each group's characters
+are sorted and written back into that group's indexes in order.
+"""
 
 from typing import List
 

@@ -1,3 +1,13 @@
+"""49. Group Anagrams
+LeetCode - Medium
+
+Given an array of strings, group the anagrams together and return the groups in
+any order.
+
+Approach: key every word by its letters in sorted order and collect the words that
+share a key in a dictionary, then return the dictionary's values.
+"""
+
 from typing import List
 
 

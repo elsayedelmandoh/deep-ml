@@ -1,3 +1,15 @@
+"""11. Container With Most Water
+LeetCode - Medium
+
+Given an array height of n integers, where each index is a vertical line from
+(i, 0) to (i, height[i]), find the two lines that together with the x-axis hold
+the most water, and return that maximum area.
+
+Approach: two pointers, one at each end. The area is the shorter line times the
+distance between them, so moving the shorter pointer inward is the only move that
+can find a larger area. Keep the best seen while the pointers close.
+"""
+
 from typing import List
 
 

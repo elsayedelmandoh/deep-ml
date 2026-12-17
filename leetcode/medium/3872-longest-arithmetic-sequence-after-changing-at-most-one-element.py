@@ -1,3 +1,15 @@
+"""3872. Longest Arithmetic Sequence After Changing At Most One Element
+LeetCode - Medium
+
+A subarray is arithmetic when the difference between consecutive elements is the
+same throughout. You may replace at most one element of nums. Return the length of
+the longest arithmetic subarray possible.
+
+Approach: precompute the arithmetic runs ending at each index and the runs
+starting at each index. Then try every index as the element that changes and join
+the run on its left with the run on its right.
+"""
+
 from typing import List
 
 

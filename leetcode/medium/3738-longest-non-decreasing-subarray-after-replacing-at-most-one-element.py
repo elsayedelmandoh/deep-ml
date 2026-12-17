@@ -1,3 +1,14 @@
+"""3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
+LeetCode - Medium
+
+You may replace at most one element of nums with any integer. Return the length of
+the longest non-decreasing subarray you can end up with.
+
+Approach: precompute for every index how long the non-decreasing run ending there
+is and how long the run starting there is. Then try each index as the element
+that gets replaced and join the run on its left with the run on its right.
+"""
+
 from typing import List
 
 
