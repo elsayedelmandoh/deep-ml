@@ -2,7 +2,7 @@
 LeetCode - Medium
 
 Given a string s and pairs of indexes that may be swapped any number of times,
-return the lexicographically smallest string reachable.
+return the lexicographically smallest string reachable. Solved as the daily challenge on 2026-12-02.
 
 Approach: union-find joins every index that can be swapped with another into a
 group, since any arrangement inside a group is reachable. Each group's characters
