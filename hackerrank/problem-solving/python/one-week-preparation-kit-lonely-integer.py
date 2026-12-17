@@ -1,4 +1,12 @@
-#!/bin/python3
+"""Lonely Integer
+HackerRank - 1 Week Preparation Kit
+
+Given an array where every element occurs twice except one, return the element
+that occurs once.
+
+Approach: exclusive-or every value together. The pairs cancel out and what is left is the
+value that appears once.
+"""
 
 import math
 import os
