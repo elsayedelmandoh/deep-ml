@@ -20,8 +20,11 @@ can be built from the other entries.
 """
 
 
+from typing import List
+
+
 class Solution:
-    def longestWord(self, words: list[str]) -> str:
+    def longestWord(self, words: List[str]) -> str:
         dictionary = set(words)
         best = ""
         for word in words:
