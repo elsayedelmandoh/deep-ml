@@ -1,3 +1,14 @@
+"""56. Merge Intervals
+LeetCode - Medium
+
+Given an array of intervals, merge all the overlapping ones and return the
+non-overlapping intervals that cover every input interval.
+
+Approach: sort the intervals by start, then sweep. An interval that starts inside
+the last merged one extends it when it ends later, and an interval that starts
+after it begins a new one.
+"""
+
 from typing import List
 
 

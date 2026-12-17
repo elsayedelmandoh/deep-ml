@@ -1,3 +1,15 @@
+"""3983. Subsequence After One Replacement
+LeetCode - Medium
+
+You may replace at most one character in s with any lowercase letter. Return true
+if s can be made a subsequence of t.
+
+Approach: match s against t from the left and record where each prefix of s lands
+in t, then match from the right and record where each suffix lands. A split where
+the two sides leave a gap of at least two characters in t is a split where the one
+replacement can bridge them.
+"""
+
 class Solution:
     def canMakeSubsequence(self, s: str, t: str) -> bool:
         n, m = len(s), len(t)

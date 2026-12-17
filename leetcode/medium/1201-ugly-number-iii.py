@@ -1,6 +1,13 @@
-# LeetCode 1201 - Ugly Number III (Medium)
-# Daily challenge 2026-12-01 - Accepted
-# Binary search on the answer + inclusion-exclusion with LCM.
+"""1201. Ugly Number III
+LeetCode - Medium
+
+An ugly number is a positive integer divisible by a, b or c. Given n, a, b and c,
+return the n-th ugly number.
+
+Approach: binary search on the answer. Count how many numbers up to x are
+divisible by a, b or c with inclusion-exclusion over the pairwise and triple
+lowest common multiples, and move the bounds until the count reaches n.
+"""
 
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:

@@ -1,3 +1,16 @@
+"""2256. Minimum Average Difference
+LeetCode - Medium
+
+For each index i, the average difference is the absolute difference between the
+average of the first i + 1 elements and the average of the remaining n - i - 1
+elements, both rounded down, with the average of nothing taken as 0. Return the
+index with the smallest average difference, the smallest index on a tie.
+
+Approach: one pass with a running prefix sum. The suffix sum is the total minus
+the prefix, so each index's two averages and their difference are computed in
+constant time.
+"""
+
 from typing import List
 
 

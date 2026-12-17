@@ -1,3 +1,15 @@
+"""1992. Find All Groups of Farmland
+LeetCode - Medium
+
+Given a binary matrix land where 1 is farmland and 0 is forest, where every
+farmland group is a rectangle, return [top row, left column, bottom row, right
+column] for each group.
+
+Approach: scan for the top-left corner of a group, which is a 1 with no 1 above
+it and no 1 to its left, then walk right and down from there to find the
+bottom-right corner of that rectangle.
+"""
+
 from typing import List
 
 

@@ -1,3 +1,14 @@
+"""97. Interleaving String
+LeetCode - Medium
+
+Given strings s1, s2 and s3, decide whether s3 can be formed by interleaving s1
+and s2, keeping the order of the characters inside each.
+
+Approach: dynamic programming over how many characters of s1 and of s2 have been
+used. dp[i][j] is true when the first i + j characters of s3 can be built from
+s1[:i] and s2[:j], each cell taking the character from s1 or from s2.
+"""
+
 class Solution(object):
     def isInterleave(self, s1, s2, s3):
         m, n = len(s1), len(s2)

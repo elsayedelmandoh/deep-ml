@@ -1,9 +1,13 @@
-# Definition for a binary tree node.
-# class TreeNode(object):
-#     def __init__(self, x):
-#         self.val = x
-#         self.left = None
-#         self.right = None
+"""235. Lowest Common Ancestor of a Binary Search Tree
+LeetCode - Medium
+
+Given a binary search tree and two of its nodes, return their lowest common
+ancestor, the deepest node that has both of them as descendants.
+
+Approach: walk down from the root. While both nodes are smaller than the current
+one, go left; while both are larger, go right. The first node that sits between
+them, or equals one of them, is the answer.
+"""
 
 class Solution(object):
     def lowestCommonAncestor(self, root, p, q):

@@ -1,3 +1,14 @@
+"""73. Set Matrix Zeroes
+LeetCode - Medium
+
+Given an m x n matrix, if an element is 0 then set its entire row and column to 0,
+in place.
+
+Approach: use the first row and the first column as markers for the rows and
+columns that must be zeroed, remembering separately whether the first row and
+column themselves contain a zero, then apply the zeroes in a second pass.
+"""
+
 from typing import List
 
 
