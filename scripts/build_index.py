@@ -120,11 +120,11 @@ def build():
         ("What this repository is", 2),
         ("How it is organised", 2),
         ("Getting started", 2),
-        ("LeetCode solutions", 2),
+        (f"LeetCode solutions ({lc_total})", 2, "LeetCode solutions"),
         (f"Easy ({lc_counts['easy']})", 3),
         (f"Medium ({lc_counts['medium']})", 3),
         (f"Hard ({lc_counts['hard']})", 3),
-        ("HackerRank solutions", 2),
+        (f"HackerRank solutions ({hr_total})", 2, "HackerRank solutions"),
         (f"Python track ({hr_counts['Python track']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
@@ -132,10 +132,11 @@ def build():
         ("Contributing", 2),
         ("Author", 2),
     ]
-    toc_lines = [
-        ("- " if level == 2 else "  - ") + f"[{text}](#{anchor(text)})"
-        for text, level in toc
-    ]
+    toc_lines = []
+    for entry in toc:
+        text, level = entry[0], entry[1]
+        target = entry[2] if len(entry) > 2 else text
+        toc_lines.append(("- " if level == 2 else "  - ") + f"[{text}](#{anchor(target)})")
 
     parts = []
     parts.append(f"""# Problem Solving in Python
