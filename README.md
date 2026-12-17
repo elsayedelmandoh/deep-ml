@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode and HackerRank problems: 75 LeetCode problems
-in Python, 54 HackerRank problems in Python, 9 older HackerRank
+in Python, 54 HackerRank problems in Python, 6 older HackerRank
 problems in C++ kept for reference, and 8 short practice problems that
 do not come from a judge platform. Each file is one complete solution.
 
@@ -20,7 +20,7 @@ always matches what is on disk.
 - [HackerRank solutions](#hackerrank-solutions)
   - [Python track (46)](#python-track-46)
   - [Problem Solving in Python (8)](#problem-solving-in-python-8)
-  - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
+  - [Problem Solving in C++ (6)](#problem-solving-in-c-6)
 - [Other practice (8)](#other-practice-8)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
@@ -52,7 +52,7 @@ hackerrank/
   python/                46 files, HackerRank Python track
   problem-solving/
     python/              8 files, algorithm problems in Python
-    cpp/                 9 files, algorithm problems in C++
+    cpp/                 6 files, algorithm problems in C++
 other-practice/          8 files, short exercises with no judge platform
 scripts/
   build_index.py         regenerates this README
@@ -243,16 +243,13 @@ python3 hackerrank/python/py-hello-world.py
 | One Week Preparation Kit Plus Minus | [one-week-preparation-kit-plus-minus.py](hackerrank/problem-solving/python/one-week-preparation-kit-plus-minus.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
-### Problem Solving in C++ (9)
+### Problem Solving in C++ (6)
 
 | Problem | Solution |
 | --- | --- |
 | A Very Big Sum | [a-very-big-sum.cpp](hackerrank/problem-solving/cpp/a-very-big-sum.cpp) |
 | Birthday Cake Candles | [birthday-cake-candles.cpp](hackerrank/problem-solving/cpp/birthday-cake-candles.cpp) |
 | Compare the Triplets | [compare-the-triplets.cpp](hackerrank/problem-solving/cpp/compare-the-triplets.cpp) |
-| Diagonal Difference | [diagonal-difference.cpp](hackerrank/problem-solving/cpp/diagonal-difference.cpp) |
-| Mini Max Sum | [mini-max-sum.cpp](hackerrank/problem-solving/cpp/mini-max-sum.cpp) |
-| Plus Minus | [plus-minus.cpp](hackerrank/problem-solving/cpp/plus-minus.cpp) |
 | Simple Array Sum | [simple-array-sum.cpp](hackerrank/problem-solving/cpp/simple-array-sum.cpp) |
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
