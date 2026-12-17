@@ -151,9 +151,9 @@ def build():
     parts.append(f"""# Problem Solving in Python
 
 My solutions to LeetCode and HackerRank problems: {lc_total} LeetCode problems
-in Python, {hr_python} HackerRank problems in Python, {hr_cpp} older HackerRank
-problems in C++ kept for reference, and {len(other)} short practice problems that
-do not come from a judge platform. Each file is one complete solution.
+in Python, {hr_total} HackerRank problems ({hr_python} in Python and {hr_cpp} older
+ones in C++ kept for reference), and {len(other)} short practice problems that do
+not come from a judge platform. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
