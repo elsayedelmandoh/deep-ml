@@ -251,7 +251,7 @@ files in their table.
 """)
 
     other_rows = [(title, link(path)) for title, path in other]
-    parts.append(f"""## Other practice
+    parts.append(f"""## Other practice ({len(other)})
 
 {len(other)} short exercises that come from general Python practice rather
 than a judge platform, so there is no problem number to file them under. They are

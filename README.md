@@ -257,7 +257,7 @@ python3 hackerrank/python/py-hello-world.py
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-## Other practice
+## Other practice (8)
 
 8 short exercises that come from general Python practice rather
 than a judge platform, so there is no problem number to file them under. They are
