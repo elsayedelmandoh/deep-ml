@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode and HackerRank problems: 75 LeetCode problems
-in Python, 55 HackerRank problems in Python, 9 older HackerRank
+in Python, 54 HackerRank problems in Python, 9 older HackerRank
 problems in C++ kept for reference, and 8 short practice problems that
 do not come from a judge platform. Each file is one complete solution.
 
@@ -19,7 +19,7 @@ always matches what is on disk.
   - [Hard (9)](#hard-9)
 - [HackerRank solutions](#hackerrank-solutions)
   - [Python track (46)](#python-track-46)
-  - [Problem Solving in Python (9)](#problem-solving-in-python-9)
+  - [Problem Solving in Python (8)](#problem-solving-in-python-8)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
 - [Other practice (8)](#other-practice-8)
 - [Regenerating this index](#regenerating-this-index)
@@ -51,7 +51,7 @@ leetcode/
 hackerrank/
   python/                46 files, HackerRank Python track
   problem-solving/
-    python/              9 files, algorithm problems in Python
+    python/              8 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
 other-practice/          8 files, short exercises with no judge platform
 scripts/
@@ -234,7 +234,7 @@ files in their table.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (9)
+### Problem Solving in Python (8)
 
 | Problem | Solution |
 | --- | --- |
@@ -245,7 +245,6 @@ files in their table.
 | One Week Preparation Kit Lonely Integer | [one-week-preparation-kit-lonely-integer.py](hackerrank/problem-solving/python/one-week-preparation-kit-lonely-integer.py) |
 | One Week Preparation Kit Mini Max Sum | [one-week-preparation-kit-mini-max-sum.py](hackerrank/problem-solving/python/one-week-preparation-kit-mini-max-sum.py) |
 | One Week Preparation Kit Plus Minus | [one-week-preparation-kit-plus-minus.py](hackerrank/problem-solving/python/one-week-preparation-kit-plus-minus.py) |
-| One Week Preparation Kit Time Conversion | [one-week-preparation-kit-time-conversion.py](hackerrank/problem-solving/python/one-week-preparation-kit-time-conversion.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
 ### Problem Solving in C++ (9)
