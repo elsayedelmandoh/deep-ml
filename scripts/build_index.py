@@ -242,7 +242,10 @@ name ({names}), so they are listed by title only and sort after the numbered
 files in their table.
 """)
 
-    parts.append("## HackerRank solutions\n")
+    parts.append(f"""## HackerRank solutions
+
+{hr_total} solutions, split by the track each problem comes from.
+""")
     for relative_dir, key, heading, entries in hr:
         rows = [(title, link(path)) for title, path in entries]
         parts.append(f"""### {heading} ({len(entries)})

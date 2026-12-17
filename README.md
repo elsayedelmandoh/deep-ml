@@ -179,6 +179,8 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
+63 solutions, split by the track each problem comes from.
+
 ### Python track (46)
 
 | Problem | Solution |
