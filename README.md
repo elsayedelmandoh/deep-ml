@@ -1,8 +1,8 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 81 LeetCode
-problems in Python, 65 HackerRank problems (56 in Python and
-9 older ones in C++ kept for reference), and 1 Deep-ML problem.
+My solutions to LeetCode, HackerRank and Deep-ML problems: 83 LeetCode
+problems in Python, 67 HackerRank problems (58 in Python and
+9 older ones in C++ kept for reference), and 3 Deep-ML problems.
 Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -13,15 +13,15 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (81)](#leetcode-solutions)
-  - [Easy (26)](#easy-26)
-  - [Medium (46)](#medium-46)
+- [LeetCode solutions (83)](#leetcode-solutions)
+  - [Easy (27)](#easy-27)
+  - [Medium (47)](#medium-47)
   - [Hard (9)](#hard-9)
-- [HackerRank solutions (65)](#hackerrank-solutions)
-  - [Python track (47)](#python-track-47)
-  - [Problem Solving in Python (9)](#problem-solving-in-python-9)
+- [HackerRank solutions (67)](#hackerrank-solutions)
+  - [Python track (48)](#python-track-48)
+  - [Problem Solving in Python (10)](#problem-solving-in-python-10)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-- [Deep-ML solutions (1)](#deep-ml-solutions)
+- [Deep-ML solutions (3)](#deep-ml-solutions)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -42,15 +42,15 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  26 files
-  medium/                46 files
+  easy/                  27 files
+  medium/                47 files
   hard/                  9 files
 hackerrank/
-  python/                47 files, HackerRank Python track
+  python/                48 files, HackerRank Python track
   problem-solving/
-    python/              9 files, algorithm problems in Python
+    python/              10 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-deep-ml/                 1 file, machine-learning problems from Deep-ML
+deep-ml/                 3 files, machine-learning problems from Deep-ML
 scripts/
   build_index.py         regenerates this README
 ```
@@ -93,9 +93,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-81 solutions, split by the difficulty LeetCode lists for each problem.
+83 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (26)
+### Easy (27)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -109,6 +109,7 @@ python3 hackerrank/python/py-hello-world.py
 | 70 | Climbing Stairs | [70-climbing-stairs.py](leetcode/easy/70-climbing-stairs.py) |
 | 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
 | 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
+| 125 | Valid Palindrome | [125-valid-palindrome.py](leetcode/easy/125-valid-palindrome.py) |
 | 136 | Single Number | [136-single-number.py](leetcode/easy/136-single-number.py) |
 | 217 | Contains Duplicate | [217-contains-duplicate.py](leetcode/easy/217-contains-duplicate.py) |
 | 242 | Valid Anagram | [242-valid-anagram.py](leetcode/easy/242-valid-anagram.py) |
@@ -126,7 +127,7 @@ python3 hackerrank/python/py-hello-world.py
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
-### Medium (46)
+### Medium (47)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -145,6 +146,7 @@ python3 hackerrank/python/py-hello-world.py
 | 235 | Lowest Common Ancestor of a Binary Search Tree | [235-lowest-common-ancestor-of-a-binary-search-tree.py](leetcode/medium/235-lowest-common-ancestor-of-a-binary-search-tree.py) |
 | 238 | Product of Array Except Self | [238-product-of-array-except-self.py](leetcode/medium/238-product-of-array-except-self.py) |
 | 316 | Remove Duplicate Letters | [316-remove-duplicate-letters.py](leetcode/medium/316-remove-duplicate-letters.py) |
+| 347 | Top K Frequent Elements | [347-top-k-frequent-elements.py](leetcode/medium/347-top-k-frequent-elements.py) |
 | 378 | Kth Smallest Element in a Sorted Matrix | [378-kth-smallest-element-in-a-sorted-matrix.py](leetcode/medium/378-kth-smallest-element-in-a-sorted-matrix.py) |
 | 633 | Sum of Square Numbers | [633-sum-of-square-numbers.py](leetcode/medium/633-sum-of-square-numbers.py) |
 | 720 | Longest Word in Dictionary | [720-longest-word-in-dictionary.py](leetcode/medium/720-longest-word-in-dictionary.py) |
@@ -193,9 +195,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
-65 solutions, split by the track each problem comes from.
+67 solutions, split by the track each problem comes from.
 
-### Python track (47)
+### Python track (48)
 
 | Problem | Solution |
 | --- | --- |
@@ -244,13 +246,15 @@ python3 hackerrank/python/py-hello-world.py
 | Text Alignment | [text-alignment.py](hackerrank/python/text-alignment.py) |
 | Text Wrap | [text-wrap.py](hackerrank/python/text-wrap.py) |
 | The Minion Game | [the-minion-game.py](hackerrank/python/the-minion-game.py) |
+| Time Delta | [time-delta.py](hackerrank/python/time-delta.py) |
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (9)
+### Problem Solving in Python (10)
 
 | Problem | Solution |
 | --- | --- |
+| Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Migratory Birds | [migratory-birds.py](hackerrank/problem-solving/python/migratory-birds.py) |
 | One Week Preparation Kit Countingsort1 | [one-week-preparation-kit-countingsort1.py](hackerrank/problem-solving/python/one-week-preparation-kit-countingsort1.py) |
@@ -277,11 +281,13 @@ python3 hackerrank/python/py-hello-world.py
 
 ## Deep-ML solutions
 
-1 solution from Deep-ML, one file per problem, named after
+3 solutions from Deep-ML, one file per problem, named after
 the problem.
 
 | Problem | Solution |
 | --- | --- |
+| Batch Iterator for Dataset | [batch-iterator-for-dataset.py](deep-ml/batch-iterator-for-dataset.py) |
+| Implement Tf Idf | [implement-tf-idf.py](deep-ml/implement-tf-idf.py) |
 | Matrix Vector Dot Product | [matrix-vector-dot-product.py](deep-ml/matrix-vector-dot-product.py) |
 
 ## Regenerating this index
