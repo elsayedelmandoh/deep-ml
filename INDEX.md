@@ -1,6 +1,6 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 85 LeetCode
+My solutions to LeetCode, HackerRank and Deep-ML problems: 86 LeetCode
 problems in Python, 67 HackerRank problems (58 in Python and
 9 older ones in C++ kept for reference), and 3 Deep-ML problems.
 Each file is one complete solution.
@@ -13,8 +13,8 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (85)](#leetcode-solutions)
-  - [Easy (28)](#easy-28)
+- [LeetCode solutions (86)](#leetcode-solutions)
+  - [Easy (29)](#easy-29)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
 - [HackerRank solutions (67)](#hackerrank-solutions)
@@ -95,9 +95,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-85 solutions, split by the difficulty LeetCode lists for each problem.
+86 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (28)
+### Easy (29)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -106,6 +106,7 @@ python3 hackerrank/python/py-hello-world.py
 | 13 | Roman to Integer | [13-roman-to-integer.py](leetcode/easy/13-roman-to-integer.py) |
 | 14 | Longest Common Prefix | [14-longest-common-prefix.py](leetcode/easy/14-longest-common-prefix.py) |
 | 20 | Valid Parentheses | [20-valid-parentheses.py](leetcode/easy/20-valid-parentheses.py) |
+| 21 | Merge Two Sorted Lists | [21-merge-two-sorted-lists.py](leetcode/easy/21-merge-two-sorted-lists.py) |
 | 26 | Remove Duplicates from Sorted Array | [26-remove-duplicates-from-sorted-array.py](leetcode/easy/26-remove-duplicates-from-sorted-array.py) |
 | 27 | Remove Element | [27-remove-element.py](leetcode/easy/27-remove-element.py) |
 | 35 | Search Insert Position | [35-search-insert-position.py](leetcode/easy/35-search-insert-position.py) |
