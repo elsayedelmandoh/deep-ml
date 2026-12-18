@@ -1,6 +1,6 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 83 LeetCode
+My solutions to LeetCode, HackerRank and Deep-ML problems: 84 LeetCode
 problems in Python, 67 HackerRank problems (58 in Python and
 9 older ones in C++ kept for reference), and 3 Deep-ML problems.
 Each file is one complete solution.
@@ -13,10 +13,10 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (83)](#leetcode-solutions)
+- [LeetCode solutions (84)](#leetcode-solutions)
   - [Easy (27)](#easy-27)
   - [Medium (47)](#medium-47)
-  - [Hard (9)](#hard-9)
+  - [Hard (10)](#hard-10)
 - [HackerRank solutions (67)](#hackerrank-solutions)
   - [Python track (48)](#python-track-48)
   - [Problem Solving in Python (10)](#problem-solving-in-python-10)
@@ -95,7 +95,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-83 solutions, split by the difficulty LeetCode lists for each problem.
+84 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Easy (27)
 
@@ -181,7 +181,7 @@ python3 hackerrank/python/py-hello-world.py
 | 4130 | Time Needed to Receive Candy | [4130-time-needed-to-receive-candy.py](leetcode/medium/4130-time-needed-to-receive-candy.py) |
 | 4131 | Decrypt the Message | [4131-decrypt-the-message.py](leetcode/medium/4131-decrypt-the-message.py) |
 
-### Hard (9)
+### Hard (10)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -194,6 +194,7 @@ python3 hackerrank/python/py-hello-world.py
 | 2097 | Valid Arrangement of Pairs | [2097-valid-arrangement-of-pairs.py](leetcode/hard/2097-valid-arrangement-of-pairs.py) |
 | 2301 | Match Substring After Replacement | [2301-match-substring-after-replacement.py](leetcode/hard/2301-match-substring-after-replacement.py) |
 | 2751 | Robot Collisions | [2751-robot-collisions.py](leetcode/hard/2751-robot-collisions.py) |
+| 3500 | Minimum Cost to Divide Array Into Subarrays | [3500-minimum-cost-to-divide-array-into-subarrays.py](leetcode/hard/3500-minimum-cost-to-divide-array-into-subarrays.py) |
 
 ## HackerRank solutions
 
