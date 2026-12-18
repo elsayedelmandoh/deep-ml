@@ -1,16 +1,12 @@
-# Problem Solving
+# Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems, one folder per
-problem: 153 problems in all (83 LeetCode, 67 HackerRank
-and 3 Deep-ML).
+My solutions to LeetCode, HackerRank and Deep-ML problems: 83 LeetCode
+problems in Python, 67 HackerRank problems (58 in Python and
+9 older ones in C++ kept for reference), and 3 Deep-ML problems.
+Each file is one complete solution.
 
-Each folder under `problems/` holds one problem: a `README.md` with the title,
-the platform and the level, and the solution beside it. The Deep-ML folders are
-written by Deep-ML itself when I solve a problem there; everything else follows
-the same layout, so the repository reads the same way throughout.
-
-Every table below is generated from the folders on disk, so the index always
-matches what is in the repository.
+Every table below is generated from the files in this repository, so the index
+always matches what is on disk.
 
 ## Table of Contents
 
@@ -26,19 +22,17 @@ matches what is in the repository.
   - [Problem Solving in Python (10)](#problem-solving-in-python-10)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
 - [Deep-ML solutions (3)](#deep-ml-solutions)
-- [Working images](#working-images)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
 
 ## What this repository is
 
-Solutions I wrote while practising data structures, algorithms and machine
-learning. The LeetCode and Deep-ML files are Python classes in the usual
-`Solution` shape; the HackerRank files read their input from standard input. The
-older C++ files are the same kind of HackerRank algorithm problems, written
-before I moved to Python, and they stay in the repository as a record of that
-work.
+Solutions I wrote while practising data structures and algorithms. The LeetCode
+files are Python classes in the usual `Solution` shape; the HackerRank files read
+their input from standard input. The older C++ files are the same kind of
+HackerRank algorithm problems, written before I moved to Python, and they stay in
+the repository as a record of that work.
 
 The point of the repository is practice and reference: a clear, commented
 solution for each problem, easy to read later and easy to compare against a
@@ -47,32 +41,44 @@ different approach.
 ## How it is organised
 
 ```text
-problems/
-  0001-matrix-vector-dot-product/   README.md + solution.py
-  0001-two-sum/                     README.md + solution.py
-  ...
+leetcode/
+  easy/                  27 files
+  medium/                47 files
+  hard/                  9 files
+hackerrank/
+  python/                48 files, HackerRank Python track
+  problem-solving/
+    python/              10 files, algorithm problems in Python
+    cpp/                 9 files, algorithm problems in C++
+problems/              platform-managed Deep-ML folders, one per problem
 scripts/
-  build_index.py                    regenerates PROBLEMS.md
+  build_index.py         regenerates PROBLEMS.md
 ```
 
-- One folder per problem: `problems/<number>-<slug>/` for Deep-ML and LeetCode,
-  and `problems/<slug>/` for HackerRank.
-- Deep-ML writes its own folders and keeps its own numbers (`0001`, `0030`,
-  `0060`); those folders are never edited by hand.
-- A LeetCode folder carries the LeetCode problem number, so
-  `problems/0001-two-sum/` is LeetCode 1 and `problems/2751-robot-collisions/`
-  is LeetCode 2751. The folder's `README.md` repeats the number under
-  **Problem:**.
-- HackerRank folders carry no number, because HackerRank has no problem
-  numbers: the folder is just the slug, and the track and language are in its
-  `README.md`. The one problem that exists in both the Python track and the C++
-  track appears twice, as `simple-array-sum` and `simple-array-sum-cpp`.
-- The solution file is `solution.py`, or `solution.cpp` for the C++ files.
-- Where I saved working images for a problem they sit in the same folder.
+- `leetcode/` is split by difficulty. A solution goes in `leetcode/easy/`,
+  `leetcode/medium/` or `leetcode/hard/` to match the difficulty LeetCode lists,
+  and the file is named `<number>-<kebab-slug>.py`, for example
+  `1482-minimum-number-of-days-to-make-m-bouquets.py`.
+- `hackerrank/` is split by track. A Python solution goes in `hackerrank/python/`
+  when it comes from the Python track and in `hackerrank/problem-solving/python/`
+  when it is an algorithm problem, named `<kebab-slug>.py`. The older C++ ones
+  are the same kind of algorithm problem in `hackerrank/problem-solving/cpp/`,
+  named `<kebab-slug>.cpp`, kept apart from the Python solutions.
+- `problems/` is written by Deep-ML itself: one folder per solved problem, each
+  with its own `solution.py` and problem `README.md`. Nothing else in the
+  repository should write there.
+- The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
+  problems and sit with the other algorithm problems.
+- There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
+- The same rules hold for every file. One problem per file, never two. The
+  explanation goes in the module docstring at the top, with the statement, the
+  approach and the reasoning, so a file makes sense without the problem page
+  open. Annotations come from `typing`, so `List` is imported at the top of the
+  file instead of being written as `list`.
 - `PROBLEMS.md` is generated by `scripts/build_index.py` and never edited by
-  hand. `README.md` is not ours: Deep-ML regenerates it on every push, so it is
-  left alone. `docs/legacy-readme.md` is the README this repository grew out of,
-  kept exactly as it was.
+  hand. Add, rename or delete a solution and run the script; the section below
+  has the command. `README.md` is not ours: Deep-ML regenerates it on every
+  push, so it is left alone.
 
 ## Getting started
 
@@ -81,11 +87,10 @@ git clone https://github.com/elsayedelmandoh/deep-ml.git
 cd deep-ml
 ```
 
-Open any `problems/<number>-<slug>/solution.py` directly, or run one of the
-HackerRank scripts:
+Open any file directly, or run one of the HackerRank scripts:
 
 ```bash
-python3 problems/0001-two-sum/solution.py
+python3 hackerrank/python/py-hello-world.py
 ```
 
 ## LeetCode solutions
@@ -96,99 +101,99 @@ python3 problems/0001-two-sum/solution.py
 
 | # | Problem | Solution |
 | --- | --- | --- |
-| 1 | Two Sum | [solution.py](problems/0001-two-sum/solution.py) |
-| 9 | Palindrome Number | [solution.py](problems/0009-palindrome-number/solution.py) |
-| 13 | Roman to Integer | [solution.py](problems/0013-roman-to-integer/solution.py) |
-| 20 | Valid Parentheses | [solution.py](problems/0020-valid-parentheses/solution.py) |
-| 26 | Remove Duplicates from Sorted Array | [solution.py](problems/0026-remove-duplicates-from-sorted-array/solution.py) |
-| 27 | Remove Element | [solution.py](problems/0027-remove-element/solution.py) |
-| 35 | Search Insert Position | [solution.py](problems/0035-search-insert-position/solution.py) |
-| 70 | Climbing Stairs | [solution.py](problems/0070-climbing-stairs/solution.py) |
-| 88 | Merge Sorted Array | [solution.py](problems/0088-merge-sorted-array/solution.py) |
-| 112 | Path Sum | [solution.py](problems/0112-path-sum/solution.py) |
-| 125 | Valid Palindrome | [solution.py](problems/0125-valid-palindrome/solution.py) |
-| 136 | Single Number | [solution.py](problems/0136-single-number/solution.py) |
-| 217 | Contains Duplicate | [solution.py](problems/0217-contains-duplicate/solution.py) |
-| 242 | Valid Anagram | [solution.py](problems/0242-valid-anagram/solution.py) |
-| 268 | Missing Number | [solution.py](problems/0268-missing-number/solution.py) |
-| 283 | Move Zeroes | [solution.py](problems/0283-move-zeroes/solution.py) |
-| 344 | Reverse String | [solution.py](problems/0344-reverse-string/solution.py) |
-| 404 | Sum of Left Leaves | [solution.py](problems/0404-sum-of-left-leaves/solution.py) |
-| 412 | Fizz Buzz | [solution.py](problems/0412-fizz-buzz/solution.py) |
-| 509 | Fibonacci Number | [solution.py](problems/0509-fibonacci-number/solution.py) |
-| 704 | Binary Search | [solution.py](problems/0704-binary-search/solution.py) |
-| 1137 | N Th Tribonacci Number | [solution.py](problems/1137-n-th-tribonacci-number/solution.py) |
-| 1556 | Thousand Separator | [solution.py](problems/1556-thousand-separator/solution.py) |
-| 1791 | Find Center of Star Graph | [solution.py](problems/1791-find-center-of-star-graph/solution.py) |
-| 1844 | Replace All Digits with Characters | [solution.py](problems/1844-replace-all-digits-with-characters/solution.py) |
-| 2582 | Pass the Pillow | [solution.py](problems/2582-pass-the-pillow/solution.py) |
-| 3884 | First Matching Character from Both Ends | [solution.py](problems/3884-first-matching-character-from-both-ends/solution.py) |
+| 1 | Two Sum | [1-two-sum.py](leetcode/easy/1-two-sum.py) |
+| 9 | Palindrome Number | [9-palindrome-number.py](leetcode/easy/9-palindrome-number.py) |
+| 13 | Roman to Integer | [13-roman-to-integer.py](leetcode/easy/13-roman-to-integer.py) |
+| 20 | Valid Parentheses | [20-valid-parentheses.py](leetcode/easy/20-valid-parentheses.py) |
+| 26 | Remove Duplicates from Sorted Array | [26-remove-duplicates-from-sorted-array.py](leetcode/easy/26-remove-duplicates-from-sorted-array.py) |
+| 27 | Remove Element | [27-remove-element.py](leetcode/easy/27-remove-element.py) |
+| 35 | Search Insert Position | [35-search-insert-position.py](leetcode/easy/35-search-insert-position.py) |
+| 70 | Climbing Stairs | [70-climbing-stairs.py](leetcode/easy/70-climbing-stairs.py) |
+| 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
+| 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
+| 125 | Valid Palindrome | [125-valid-palindrome.py](leetcode/easy/125-valid-palindrome.py) |
+| 136 | Single Number | [136-single-number.py](leetcode/easy/136-single-number.py) |
+| 217 | Contains Duplicate | [217-contains-duplicate.py](leetcode/easy/217-contains-duplicate.py) |
+| 242 | Valid Anagram | [242-valid-anagram.py](leetcode/easy/242-valid-anagram.py) |
+| 268 | Missing Number | [268-missing-number.py](leetcode/easy/268-missing-number.py) |
+| 283 | Move Zeroes | [283-move-zeroes.py](leetcode/easy/283-move-zeroes.py) |
+| 344 | Reverse String | [344-reverse-string.py](leetcode/easy/344-reverse-string.py) |
+| 404 | Sum of Left Leaves | [404-sum-of-left-leaves.py](leetcode/easy/404-sum-of-left-leaves.py) |
+| 412 | Fizz Buzz | [412-fizz-buzz.py](leetcode/easy/412-fizz-buzz.py) |
+| 509 | Fibonacci Number | [509-fibonacci-number.py](leetcode/easy/509-fibonacci-number.py) |
+| 704 | Binary Search | [704-binary-search.py](leetcode/easy/704-binary-search.py) |
+| 1137 | N Th Tribonacci Number | [1137-n-th-tribonacci-number.py](leetcode/easy/1137-n-th-tribonacci-number.py) |
+| 1556 | Thousand Separator | [1556-thousand-separator.py](leetcode/easy/1556-thousand-separator.py) |
+| 1791 | Find Center of Star Graph | [1791-find-center-of-star-graph.py](leetcode/easy/1791-find-center-of-star-graph.py) |
+| 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
+| 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
+| 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
 ### Medium (47)
 
 | # | Problem | Solution |
 | --- | --- | --- |
-| 3 | Longest Substring Without Repeating Characters | [solution.py](problems/0003-longest-substring-without-repeating-characters/solution.py) |
-| 7 | Reverse Integer | [solution.py](problems/0007-reverse-integer/solution.py) |
-| 11 | Container with Most Water | [solution.py](problems/0011-container-with-most-water/solution.py) |
-| 15 | 3 Sum | [solution.py](problems/0015-3sum/solution.py) |
-| 48 | Rotate Image | [solution.py](problems/0048-rotate-image/solution.py) |
-| 49 | Group Anagrams | [solution.py](problems/0049-group-anagrams/solution.py) |
-| 56 | Merge Intervals | [solution.py](problems/0056-merge-intervals/solution.py) |
-| 62 | Unique Paths | [solution.py](problems/0062-unique-paths/solution.py) |
-| 73 | Set Matrix Zeroes | [solution.py](problems/0073-set-matrix-zeroes/solution.py) |
-| 97 | Interleaving String | [solution.py](problems/0097-interleaving-string/solution.py) |
-| 129 | Sum Root to Leaf Numbers | [solution.py](problems/0129-sum-root-to-leaf-numbers/solution.py) |
-| 200 | Number of Islands | [solution.py](problems/0200-number-of-islands/solution.py) |
-| 235 | Lowest Common Ancestor of a Binary Search Tree | [solution.py](problems/0235-lowest-common-ancestor-of-a-binary-search-tree/solution.py) |
-| 238 | Product of Array Except Self | [solution.py](problems/0238-product-of-array-except-self/solution.py) |
-| 316 | Remove Duplicate Letters | [solution.py](problems/0316-remove-duplicate-letters/solution.py) |
-| 347 | Top K Frequent Elements | [solution.py](problems/0347-top-k-frequent-elements/solution.py) |
-| 378 | Kth Smallest Element in a Sorted Matrix | [solution.py](problems/0378-kth-smallest-element-in-a-sorted-matrix/solution.py) |
-| 633 | Sum of Square Numbers | [solution.py](problems/0633-sum-of-square-numbers/solution.py) |
-| 720 | Longest Word in Dictionary | [solution.py](problems/0720-longest-word-in-dictionary/solution.py) |
-| 729 | My Calendar I | [solution.py](problems/0729-my-calendar-i/solution.py) |
-| 826 | Most Profit Assigning Work | [solution.py](problems/0826-most-profit-assigning-work/solution.py) |
-| 1038 | Binary Search Tree to Greater Sum Tree | [solution.py](problems/1038-binary-search-tree-to-greater-sum-tree/solution.py) |
-| 1052 | Grumpy Bookstore Owner | [solution.py](problems/1052-grumpy-bookstore-owner/solution.py) |
-| 1201 | Ugly Number III | [solution.py](problems/1201-ugly-number-iii/solution.py) |
-| 1202 | Smallest String with Swaps | [solution.py](problems/1202-smallest-string-with-swaps/solution.py) |
-| 1248 | Count Number of Nice Subarrays | [solution.py](problems/1248-count-number-of-nice-subarrays/solution.py) |
-| 1357 | Apply Discount Every N Orders | [solution.py](problems/1357-apply-discount-every-n-orders/solution.py) |
-| 1382 | Balance a Binary Search Tree | [solution.py](problems/1382-balance-a-binary-search-tree/solution.py) |
-| 1438 | Longest Continuous Subarray with Absolute Diff Less than or Equal to Limit | [solution.py](problems/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/solution.py) |
-| 1482 | Minimum Number of Days to Make M Bouquets | [solution.py](problems/1482-minimum-number-of-days-to-make-m-bouquets/solution.py) |
-| 1552 | Magnetic Force between Two Balls | [solution.py](problems/1552-magnetic-force-between-two-balls/solution.py) |
-| 1696 | Jump Game VI | [solution.py](problems/1696-jump-game-vi/solution.py) |
-| 1823 | Find the Winner of the Circular Game | [solution.py](problems/1823-find-the-winner-of-the-circular-game/solution.py) |
-| 1910 | Remove All Occurrences of a Substring | [solution.py](problems/1910-remove-all-occurrences-of-a-substring/solution.py) |
-| 1992 | Find All Groups of Farmland | [solution.py](problems/1992-find-all-groups-of-farmland/solution.py) |
-| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | [solution.py](problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution.py) |
-| 2192 | All Ancestors of a Node in a Directed Acyclic Graph | [solution.py](problems/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph/solution.py) |
-| 2256 | Minimum Average Difference | [solution.py](problems/2256-minimum-average-difference/solution.py) |
-| 2285 | Maximum Total Importance of Roads | [solution.py](problems/2285-maximum-total-importance-of-roads/solution.py) |
-| 2295 | Replace Elements in an Array | [solution.py](problems/2295-replace-elements-in-an-array/solution.py) |
-| 3561 | Resulting String After Adjacent Removals | [solution.py](problems/3561-resulting-string-after-adjacent-removals/solution.py) |
-| 3732 | Maximum Product of Three Elements After One Replacement | [solution.py](problems/3732-maximum-product-of-three-elements-after-one-replacement/solution.py) |
-| 3738 | Longest Non Decreasing Subarray After Replacing at Most One Element | [solution.py](problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution.py) |
-| 3872 | Longest Arithmetic Sequence After Changing at Most One Element | [solution.py](problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) |
-| 3983 | Subsequence After One Replacement | [solution.py](problems/3983-subsequence-after-one-replacement/solution.py) |
-| 4130 | Time Needed to Receive Candy | [solution.py](problems/4130-time-needed-to-receive-candy/solution.py) |
-| 4131 | Decrypt the Message | [solution.py](problems/4131-decrypt-the-message/solution.py) |
+| 3 | Longest Substring Without Repeating Characters | [3-longest-substring-without-repeating-characters.py](leetcode/medium/3-longest-substring-without-repeating-characters.py) |
+| 7 | Reverse Integer | [7-reverse-integer.py](leetcode/medium/7-reverse-integer.py) |
+| 11 | Container with Most Water | [11-container-with-most-water.py](leetcode/medium/11-container-with-most-water.py) |
+| 15 | 3 Sum | [15-3sum.py](leetcode/medium/15-3sum.py) |
+| 48 | Rotate Image | [48-rotate-image.py](leetcode/medium/48-rotate-image.py) |
+| 49 | Group Anagrams | [49-group-anagrams.py](leetcode/medium/49-group-anagrams.py) |
+| 56 | Merge Intervals | [56-merge-intervals.py](leetcode/medium/56-merge-intervals.py) |
+| 62 | Unique Paths | [62-unique-paths.py](leetcode/medium/62-unique-paths.py) |
+| 73 | Set Matrix Zeroes | [73-set-matrix-zeroes.py](leetcode/medium/73-set-matrix-zeroes.py) |
+| 97 | Interleaving String | [97-interleaving-string.py](leetcode/medium/97-interleaving-string.py) |
+| 129 | Sum Root to Leaf Numbers | [129-sum-root-to-leaf-numbers.py](leetcode/medium/129-sum-root-to-leaf-numbers.py) |
+| 200 | Number of Islands | [200-number-of-islands.py](leetcode/medium/200-number-of-islands.py) |
+| 235 | Lowest Common Ancestor of a Binary Search Tree | [235-lowest-common-ancestor-of-a-binary-search-tree.py](leetcode/medium/235-lowest-common-ancestor-of-a-binary-search-tree.py) |
+| 238 | Product of Array Except Self | [238-product-of-array-except-self.py](leetcode/medium/238-product-of-array-except-self.py) |
+| 316 | Remove Duplicate Letters | [316-remove-duplicate-letters.py](leetcode/medium/316-remove-duplicate-letters.py) |
+| 347 | Top K Frequent Elements | [347-top-k-frequent-elements.py](leetcode/medium/347-top-k-frequent-elements.py) |
+| 378 | Kth Smallest Element in a Sorted Matrix | [378-kth-smallest-element-in-a-sorted-matrix.py](leetcode/medium/378-kth-smallest-element-in-a-sorted-matrix.py) |
+| 633 | Sum of Square Numbers | [633-sum-of-square-numbers.py](leetcode/medium/633-sum-of-square-numbers.py) |
+| 720 | Longest Word in Dictionary | [720-longest-word-in-dictionary.py](leetcode/medium/720-longest-word-in-dictionary.py) |
+| 729 | My Calendar I | [729-my-calendar-i.py](leetcode/medium/729-my-calendar-i.py) |
+| 826 | Most Profit Assigning Work | [826-most-profit-assigning-work.py](leetcode/medium/826-most-profit-assigning-work.py) |
+| 1038 | Binary Search Tree to Greater Sum Tree | [1038-binary-search-tree-to-greater-sum-tree.py](leetcode/medium/1038-binary-search-tree-to-greater-sum-tree.py) |
+| 1052 | Grumpy Bookstore Owner | [1052-grumpy-bookstore-owner.py](leetcode/medium/1052-grumpy-bookstore-owner.py) |
+| 1201 | Ugly Number III | [1201-ugly-number-iii.py](leetcode/medium/1201-ugly-number-iii.py) |
+| 1202 | Smallest String with Swaps | [1202-smallest-string-with-swaps.py](leetcode/medium/1202-smallest-string-with-swaps.py) |
+| 1248 | Count Number of Nice Subarrays | [1248-count-number-of-nice-subarrays.py](leetcode/medium/1248-count-number-of-nice-subarrays.py) |
+| 1357 | Apply Discount Every N Orders | [1357-apply-discount-every-n-orders.py](leetcode/medium/1357-apply-discount-every-n-orders.py) |
+| 1382 | Balance a Binary Search Tree | [1382-balance-a-binary-search-tree.py](leetcode/medium/1382-balance-a-binary-search-tree.py) |
+| 1438 | Longest Continuous Subarray with Absolute Diff Less than or Equal to Limit | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.py](leetcode/medium/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.py) |
+| 1482 | Minimum Number of Days to Make M Bouquets | [1482-minimum-number-of-days-to-make-m-bouquets.py](leetcode/medium/1482-minimum-number-of-days-to-make-m-bouquets.py) |
+| 1552 | Magnetic Force between Two Balls | [1552-magnetic-force-between-two-balls.py](leetcode/medium/1552-magnetic-force-between-two-balls.py) |
+| 1696 | Jump Game VI | [1696-jump-game-vi.py](leetcode/medium/1696-jump-game-vi.py) |
+| 1823 | Find the Winner of the Circular Game | [1823-find-the-winner-of-the-circular-game.py](leetcode/medium/1823-find-the-winner-of-the-circular-game.py) |
+| 1910 | Remove All Occurrences of a Substring | [1910-remove-all-occurrences-of-a-substring.py](leetcode/medium/1910-remove-all-occurrences-of-a-substring.py) |
+| 1992 | Find All Groups of Farmland | [1992-find-all-groups-of-farmland.py](leetcode/medium/1992-find-all-groups-of-farmland.py) |
+| 2086 | Minimum Number of Food Buckets to Feed the Hamsters | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py](leetcode/medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
+| 2192 | All Ancestors of a Node in a Directed Acyclic Graph | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph.py](leetcode/medium/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph.py) |
+| 2256 | Minimum Average Difference | [2256-minimum-average-difference.py](leetcode/medium/2256-minimum-average-difference.py) |
+| 2285 | Maximum Total Importance of Roads | [2285-maximum-total-importance-of-roads.py](leetcode/medium/2285-maximum-total-importance-of-roads.py) |
+| 2295 | Replace Elements in an Array | [2295-replace-elements-in-an-array.py](leetcode/medium/2295-replace-elements-in-an-array.py) |
+| 3561 | Resulting String After Adjacent Removals | [3561-resulting-string-after-adjacent-removals.py](leetcode/medium/3561-resulting-string-after-adjacent-removals.py) |
+| 3732 | Maximum Product of Three Elements After One Replacement | [3732-maximum-product-of-three-elements-after-one-replacement.py](leetcode/medium/3732-maximum-product-of-three-elements-after-one-replacement.py) |
+| 3738 | Longest Non Decreasing Subarray After Replacing at Most One Element | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](leetcode/medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
+| 3872 | Longest Arithmetic Sequence After Changing at Most One Element | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py](leetcode/medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
+| 3983 | Subsequence After One Replacement | [3983-subsequence-after-one-replacement.py](leetcode/medium/3983-subsequence-after-one-replacement.py) |
+| 4130 | Time Needed to Receive Candy | [4130-time-needed-to-receive-candy.py](leetcode/medium/4130-time-needed-to-receive-candy.py) |
+| 4131 | Decrypt the Message | [4131-decrypt-the-message.py](leetcode/medium/4131-decrypt-the-message.py) |
 
 ### Hard (9)
 
 | # | Problem | Solution |
 | --- | --- | --- |
-| 42 | Trapping Rain Water | [solution.py](problems/0042-trapping-rain-water/solution.py) |
-| 995 | Minimum Number of K Consecutive Bit Flips | [solution.py](problems/0995-minimum-number-of-k-consecutive-bit-flips/solution.py) |
-| 1203 | Sort Items by Groups Respecting Dependencies | [solution.py](problems/1203-sort-items-by-groups-respecting-dependencies/solution.py) |
-| 1473 | Paint House III | [solution.py](problems/1473-paint-house-iii/solution.py) |
-| 2076 | Process Restricted Friend Requests | [solution.py](problems/2076-process-restricted-friend-requests/solution.py) |
-| 2088 | Count Fertile Pyramids in a Land | [solution.py](problems/2088-count-fertile-pyramids-in-a-land/solution.py) |
-| 2097 | Valid Arrangement of Pairs | [solution.py](problems/2097-valid-arrangement-of-pairs/solution.py) |
-| 2301 | Match Substring After Replacement | [solution.py](problems/2301-match-substring-after-replacement/solution.py) |
-| 2751 | Robot Collisions | [solution.py](problems/2751-robot-collisions/solution.py) |
+| 42 | Trapping Rain Water | [42-trapping-rain-water.py](leetcode/hard/42-trapping-rain-water.py) |
+| 995 | Minimum Number of K Consecutive Bit Flips | [995-minimum-number-of-k-consecutive-bit-flips.py](leetcode/hard/995-minimum-number-of-k-consecutive-bit-flips.py) |
+| 1203 | Sort Items by Groups Respecting Dependencies | [1203-sort-items-by-groups-respecting-dependencies.py](leetcode/hard/1203-sort-items-by-groups-respecting-dependencies.py) |
+| 1473 | Paint House III | [1473-paint-house-iii.py](leetcode/hard/1473-paint-house-iii.py) |
+| 2076 | Process Restricted Friend Requests | [2076-process-restricted-friend-requests.py](leetcode/hard/2076-process-restricted-friend-requests.py) |
+| 2088 | Count Fertile Pyramids in a Land | [2088-count-fertile-pyramids-in-a-land.py](leetcode/hard/2088-count-fertile-pyramids-in-a-land.py) |
+| 2097 | Valid Arrangement of Pairs | [2097-valid-arrangement-of-pairs.py](leetcode/hard/2097-valid-arrangement-of-pairs.py) |
+| 2301 | Match Substring After Replacement | [2301-match-substring-after-replacement.py](leetcode/hard/2301-match-substring-after-replacement.py) |
+| 2751 | Robot Collisions | [2751-robot-collisions.py](leetcode/hard/2751-robot-collisions.py) |
 
 ## HackerRank solutions
 
@@ -198,112 +203,107 @@ python3 problems/0001-two-sum/solution.py
 
 | Problem | Solution |
 | --- | --- |
-| Alphabet Rangoli | [solution.py](problems/alphabet-rangoli/solution.py) |
-| Calendar Module | [solution.py](problems/calendar-module/solution.py) |
-| Capitalize | [solution.py](problems/capitalize/solution.py) |
-| Collections Counter | [solution.py](problems/collections-counter/solution.py) |
-| Collections Ordereddict | [solution.py](problems/collections-ordereddict/solution.py) |
-| Defaultdict Tutorial | [solution.py](problems/defaultdict-tutorial/solution.py) |
-| Designer Door Mat | [solution.py](problems/designer-door-mat/solution.py) |
-| Find Second Maximum Number in a List | [solution.py](problems/find-second-maximum-number-in-a-list/solution.py) |
-| Find a String | [solution.py](problems/find-a-string/solution.py) |
-| Finding the Percentage | [solution.py](problems/finding-the-percentage/solution.py) |
-| Input | [solution.py](problems/input/solution.py) |
-| Itertools Combinations with Replacement | [solution.py](problems/itertools-combinations-with-replacement/solution.py) |
-| Itertools Permutations | [solution.py](problems/itertools-permutations/solution.py) |
-| Itertools Product | [solution.py](problems/itertools-product/solution.py) |
-| List Comprehensions | [solution.py](problems/list-comprehensions/solution.py) |
-| Merge the Tools | [solution.py](problems/merge-the-tools/solution.py) |
-| Nested List | [solution.py](problems/nested-list/solution.py) |
-| Np Dot and Cross | [solution.py](problems/np-dot-and-cross/solution.py) |
-| Polar Coordinates | [solution.py](problems/polar-coordinates/solution.py) |
-| Py Collections Deque | [solution.py](problems/py-collections-deque/solution.py) |
-| Py Collections Namedtuple | [solution.py](problems/py-collections-namedtuple/solution.py) |
-| Py Hello World | [solution.py](problems/py-hello-world/solution.py) |
-| Py If Else | [solution.py](problems/py-if-else/solution.py) |
-| Py Introduction to Sets | [solution.py](problems/py-introduction-to-sets/solution.py) |
-| Py Set Add | [solution.py](problems/py-set-add/solution.py) |
-| Py Set Intersection Operation | [solution.py](problems/py-set-intersection-operation/solution.py) |
-| Python Arithmetic Operators | [solution.py](problems/python-arithmetic-operators/solution.py) |
-| Python Division | [solution.py](problems/python-division/solution.py) |
-| Python Eval | [solution.py](problems/python-eval/solution.py) |
-| Python Integers Come in All Sizes | [solution.py](problems/python-integers-come-in-all-sizes/solution.py) |
-| Python Lists | [solution.py](problems/python-lists/solution.py) |
-| Python Loops | [solution.py](problems/python-loops/solution.py) |
-| Python Mod Divmod | [solution.py](problems/python-mod-divmod/solution.py) |
-| Python Mutations | [solution.py](problems/python-mutations/solution.py) |
-| Python Power Mod Power | [solution.py](problems/python-power-mod-power/solution.py) |
-| Python Print | [solution.py](problems/python-print/solution.py) |
-| Python String Formatting | [solution.py](problems/python-string-formatting/solution.py) |
-| Python String Split and Join | [solution.py](problems/python-string-split-and-join/solution.py) |
-| Python Tuples | [solution.py](problems/python-tuples/solution.py) |
-| String Validators | [solution.py](problems/string-validators/solution.py) |
-| Swap Case | [solution.py](problems/swap-case/solution.py) |
-| Symmetric Difference | [solution.py](problems/symmetric-difference/solution.py) |
-| Text Alignment | [solution.py](problems/text-alignment/solution.py) |
-| Text Wrap | [solution.py](problems/text-wrap/solution.py) |
-| The Minion Game | [solution.py](problems/the-minion-game/solution.py) |
-| Time Delta | [solution.py](problems/time-delta/solution.py) |
-| Whats Your Name | [solution.py](problems/whats-your-name/solution.py) |
-| Write a Function | [solution.py](problems/write-a-function/solution.py) |
+| Alphabet Rangoli | [alphabet-rangoli.py](hackerrank/python/alphabet-rangoli.py) |
+| Calendar Module | [calendar-module.py](hackerrank/python/calendar-module.py) |
+| Capitalize | [capitalize.py](hackerrank/python/capitalize.py) |
+| Collections Counter | [collections-counter.py](hackerrank/python/collections-counter.py) |
+| Collections Ordereddict | [collections-ordereddict.py](hackerrank/python/collections-ordereddict.py) |
+| Defaultdict Tutorial | [defaultdict-tutorial.py](hackerrank/python/defaultdict-tutorial.py) |
+| Designer Door Mat | [designer-door-mat.py](hackerrank/python/designer-door-mat.py) |
+| Find a String | [find-a-string.py](hackerrank/python/find-a-string.py) |
+| Find Second Maximum Number in a List | [find-second-maximum-number-in-a-list.py](hackerrank/python/find-second-maximum-number-in-a-list.py) |
+| Finding the Percentage | [finding-the-percentage.py](hackerrank/python/finding-the-percentage.py) |
+| Input | [input.py](hackerrank/python/input.py) |
+| Itertools Combinations with Replacement | [itertools-combinations-with-replacement.py](hackerrank/python/itertools-combinations-with-replacement.py) |
+| Itertools Permutations | [itertools-permutations.py](hackerrank/python/itertools-permutations.py) |
+| Itertools Product | [itertools-product.py](hackerrank/python/itertools-product.py) |
+| List Comprehensions | [list-comprehensions.py](hackerrank/python/list-comprehensions.py) |
+| Merge the Tools | [merge-the-tools.py](hackerrank/python/merge-the-tools.py) |
+| Nested List | [nested-list.py](hackerrank/python/nested-list.py) |
+| Np Dot and Cross | [np-dot-and-cross.py](hackerrank/python/np-dot-and-cross.py) |
+| Polar Coordinates | [polar-coordinates.py](hackerrank/python/polar-coordinates.py) |
+| Py Collections Deque | [py-collections-deque.py](hackerrank/python/py-collections-deque.py) |
+| Py Collections Namedtuple | [py-collections-namedtuple.py](hackerrank/python/py-collections-namedtuple.py) |
+| Py Hello World | [py-hello-world.py](hackerrank/python/py-hello-world.py) |
+| Py If Else | [py-if-else.py](hackerrank/python/py-if-else.py) |
+| Py Introduction to Sets | [py-introduction-to-sets.py](hackerrank/python/py-introduction-to-sets.py) |
+| Py Set Add | [py-set-add.py](hackerrank/python/py-set-add.py) |
+| Py Set Intersection Operation | [py-set-intersection-operation.py](hackerrank/python/py-set-intersection-operation.py) |
+| Python Arithmetic Operators | [python-arithmetic-operators.py](hackerrank/python/python-arithmetic-operators.py) |
+| Python Division | [python-division.py](hackerrank/python/python-division.py) |
+| Python Eval | [python-eval.py](hackerrank/python/python-eval.py) |
+| Python Integers Come in All Sizes | [python-integers-come-in-all-sizes.py](hackerrank/python/python-integers-come-in-all-sizes.py) |
+| Python Lists | [python-lists.py](hackerrank/python/python-lists.py) |
+| Python Loops | [python-loops.py](hackerrank/python/python-loops.py) |
+| Python Mod Divmod | [python-mod-divmod.py](hackerrank/python/python-mod-divmod.py) |
+| Python Mutations | [python-mutations.py](hackerrank/python/python-mutations.py) |
+| Python Power Mod Power | [python-power-mod-power.py](hackerrank/python/python-power-mod-power.py) |
+| Python Print | [python-print.py](hackerrank/python/python-print.py) |
+| Python String Formatting | [python-string-formatting.py](hackerrank/python/python-string-formatting.py) |
+| Python String Split and Join | [python-string-split-and-join.py](hackerrank/python/python-string-split-and-join.py) |
+| Python Tuples | [python-tuples.py](hackerrank/python/python-tuples.py) |
+| String Validators | [string-validators.py](hackerrank/python/string-validators.py) |
+| Swap Case | [swap-case.py](hackerrank/python/swap-case.py) |
+| Symmetric Difference | [symmetric-difference.py](hackerrank/python/symmetric-difference.py) |
+| Text Alignment | [text-alignment.py](hackerrank/python/text-alignment.py) |
+| Text Wrap | [text-wrap.py](hackerrank/python/text-wrap.py) |
+| The Minion Game | [the-minion-game.py](hackerrank/python/the-minion-game.py) |
+| Time Delta | [time-delta.py](hackerrank/python/time-delta.py) |
+| Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
+| Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
 ### Problem Solving in Python (10)
 
 | Problem | Solution |
 | --- | --- |
-| Correlation and Regression Lines a Quick Recap 1 | [solution.py](problems/correlation-and-regression-lines-a-quick-recap-1/solution.py) |
-| Counting Valleys | [solution.py](problems/counting-valleys/solution.py) |
-| Migratory Birds | [solution.py](problems/migratory-birds/solution.py) |
-| One Week Preparation Kit Countingsort1 | [solution.py](problems/one-week-preparation-kit-countingsort1/solution.py) |
-| One Week Preparation Kit Diagonal Difference | [solution.py](problems/one-week-preparation-kit-diagonal-difference/solution.py) |
-| One Week Preparation Kit Lonely Integer | [solution.py](problems/one-week-preparation-kit-lonely-integer/solution.py) |
-| One Week Preparation Kit Mini Max Sum | [solution.py](problems/one-week-preparation-kit-mini-max-sum/solution.py) |
-| One Week Preparation Kit Plus Minus | [solution.py](problems/one-week-preparation-kit-plus-minus/solution.py) |
-| Simple Array Sum | [solution.py](problems/simple-array-sum/solution.py) |
-| Time Conversion | [solution.py](problems/time-conversion/solution.py) |
+| Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
+| Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
+| Migratory Birds | [migratory-birds.py](hackerrank/problem-solving/python/migratory-birds.py) |
+| One Week Preparation Kit Countingsort1 | [one-week-preparation-kit-countingsort1.py](hackerrank/problem-solving/python/one-week-preparation-kit-countingsort1.py) |
+| One Week Preparation Kit Diagonal Difference | [one-week-preparation-kit-diagonal-difference.py](hackerrank/problem-solving/python/one-week-preparation-kit-diagonal-difference.py) |
+| One Week Preparation Kit Lonely Integer | [one-week-preparation-kit-lonely-integer.py](hackerrank/problem-solving/python/one-week-preparation-kit-lonely-integer.py) |
+| One Week Preparation Kit Mini Max Sum | [one-week-preparation-kit-mini-max-sum.py](hackerrank/problem-solving/python/one-week-preparation-kit-mini-max-sum.py) |
+| One Week Preparation Kit Plus Minus | [one-week-preparation-kit-plus-minus.py](hackerrank/problem-solving/python/one-week-preparation-kit-plus-minus.py) |
+| Simple Array Sum | [simple-array-sum.py](hackerrank/problem-solving/python/simple-array-sum.py) |
+| Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
 ### Problem Solving in C++ (9)
 
 | Problem | Solution |
 | --- | --- |
-| A Very Big Sum | [solution.cpp](problems/a-very-big-sum/solution.cpp) |
-| Birthday Cake Candles | [solution.cpp](problems/birthday-cake-candles/solution.cpp) |
-| Compare the Triplets | [solution.cpp](problems/compare-the-triplets/solution.cpp) |
-| Diagonal Difference | [solution.cpp](problems/diagonal-difference/solution.cpp) |
-| Mini Max Sum | [solution.cpp](problems/mini-max-sum/solution.cpp) |
-| Plus Minus | [solution.cpp](problems/plus-minus/solution.cpp) |
-| Simple Array Sum (C++) | [solution.cpp](problems/simple-array-sum-cpp/solution.cpp) |
-| Solve Me First | [solution.cpp](problems/solve-me-first/solution.cpp) |
-| Staircase | [solution.cpp](problems/staircase/solution.cpp) |
+| A Very Big Sum | [a-very-big-sum.cpp](hackerrank/problem-solving/cpp/a-very-big-sum.cpp) |
+| Birthday Cake Candles | [birthday-cake-candles.cpp](hackerrank/problem-solving/cpp/birthday-cake-candles.cpp) |
+| Compare the Triplets | [compare-the-triplets.cpp](hackerrank/problem-solving/cpp/compare-the-triplets.cpp) |
+| Diagonal Difference | [diagonal-difference.cpp](hackerrank/problem-solving/cpp/diagonal-difference.cpp) |
+| Mini Max Sum | [mini-max-sum.cpp](hackerrank/problem-solving/cpp/mini-max-sum.cpp) |
+| Plus Minus | [plus-minus.cpp](hackerrank/problem-solving/cpp/plus-minus.cpp) |
+| Simple Array Sum | [simple-array-sum.cpp](hackerrank/problem-solving/cpp/simple-array-sum.cpp) |
+| Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
+| Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
 ## Deep-ML solutions
 
-3 solutions from [Deep-ML](https://www.deep-ml.com), written there and
-pushed here by the site, one file per problem, named after the problem.
+3 solutions from Deep-ML, one folder per problem under
+`problems/`, each with its own `solution.py`.
 
 | Problem | Solution |
 | --- | --- |
 | Batch Iterator for Dataset | [solution.py](problems/0030-batch-iterator-for-dataset/solution.py) |
-| Implement TF-IDF (Term Frequency-Inverse Document Frequency) | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
-| Matrix-Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
-
-## Working images
-
-6 problem folders also hold the images I saved while working
-through the problem: `1038`, `1382`, `1552`, `2192`, `2285`, `2751`.
+| Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
+| Matrix Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
 
 ## Regenerating this index
 
-`PROBLEMS.md` is generated. After adding, removing or renaming a problem folder,
-run:
+`PROBLEMS.md` is generated. After adding, removing or renaming a solution, run:
 
 ```bash
 python3 scripts/build_index.py
 ```
 
-The script reads the folders on disk and each folder's `README.md`, so a new
-problem shows up in the right table as soon as it sits in `problems/`. Only the
-standard library is used.
+The script reads the folders on disk, so a new file shows up in the right table as
+soon as it sits in the right folder. Titles come from the file names, difficulty
+from the `leetcode/` subfolder, and the track from the `hackerrank/` subfolder.
+Only the standard library is used.
 
 ## Contributing
 
