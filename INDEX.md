@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 86 LeetCode
-problems in Python, 67 HackerRank problems (58 in Python and
+problems in Python, 68 HackerRank problems (59 in Python and
 9 older ones in C++ kept for reference), and 3 Deep-ML problems.
 Each file is one complete solution.
 
@@ -17,8 +17,8 @@ always matches what is on disk.
   - [Easy (29)](#easy-29)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (67)](#hackerrank-solutions)
-  - [Python track (48)](#python-track-48)
+- [HackerRank solutions (68)](#hackerrank-solutions)
+  - [Python track (49)](#python-track-49)
   - [Problem Solving in Python (10)](#problem-solving-in-python-10)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
 - [Deep-ML solutions (3)](#deep-ml-solutions)
@@ -200,9 +200,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
-67 solutions, split by the track each problem comes from.
+68 solutions, split by the track each problem comes from.
 
-### Python track (48)
+### Python track (49)
 
 | Problem | Solution |
 | --- | --- |
@@ -217,6 +217,7 @@ python3 hackerrank/python/py-hello-world.py
 | Find Second Maximum Number in a List | [find-second-maximum-number-in-a-list.py](hackerrank/python/find-second-maximum-number-in-a-list.py) |
 | Finding the Percentage | [finding-the-percentage.py](hackerrank/python/finding-the-percentage.py) |
 | Input | [input.py](hackerrank/python/input.py) |
+| Itertools Combinations | [itertools-combinations.py](hackerrank/python/itertools-combinations.py) |
 | Itertools Combinations with Replacement | [itertools-combinations-with-replacement.py](hackerrank/python/itertools-combinations-with-replacement.py) |
 | Itertools Permutations | [itertools-permutations.py](hackerrank/python/itertools-permutations.py) |
 | Itertools Product | [itertools-product.py](hackerrank/python/itertools-product.py) |
