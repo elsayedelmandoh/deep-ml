@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 86 LeetCode
-problems in Python, 68 HackerRank problems (59 in Python and
+problems in Python, 69 HackerRank problems (60 in Python and
 9 older ones in C++ kept for reference), and 3 Deep-ML problems.
 Each file is one complete solution.
 
@@ -17,9 +17,9 @@ always matches what is on disk.
   - [Easy (29)](#easy-29)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (68)](#hackerrank-solutions)
+- [HackerRank solutions (69)](#hackerrank-solutions)
   - [Python track (49)](#python-track-49)
-  - [Problem Solving in Python (10)](#problem-solving-in-python-10)
+  - [Problem Solving in Python (11)](#problem-solving-in-python-11)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
 - [Deep-ML solutions (3)](#deep-ml-solutions)
 - [Regenerating this index](#regenerating-this-index)
@@ -200,7 +200,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
-68 solutions, split by the track each problem comes from.
+69 solutions, split by the track each problem comes from.
 
 ### Python track (49)
 
@@ -256,12 +256,13 @@ python3 hackerrank/python/py-hello-world.py
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (10)
+### Problem Solving in Python (11)
 
 | Problem | Solution |
 | --- | --- |
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
+| Grading | [grading.py](hackerrank/problem-solving/python/grading.py) |
 | Migratory Birds | [migratory-birds.py](hackerrank/problem-solving/python/migratory-birds.py) |
 | One Week Preparation Kit Countingsort1 | [one-week-preparation-kit-countingsort1.py](hackerrank/problem-solving/python/one-week-preparation-kit-countingsort1.py) |
 | One Week Preparation Kit Diagonal Difference | [one-week-preparation-kit-diagonal-difference.py](hackerrank/problem-solving/python/one-week-preparation-kit-diagonal-difference.py) |
