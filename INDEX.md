@@ -2,7 +2,7 @@
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 86 LeetCode
 problems in Python, 69 HackerRank problems (60 in Python and
-9 older ones in C++ kept for reference), and 3 Deep-ML problems.
+9 older ones in C++ kept for reference), and 6 Deep-ML problems.
 Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -21,7 +21,7 @@ always matches what is on disk.
   - [Python track (49)](#python-track-49)
   - [Problem Solving in Python (11)](#problem-solving-in-python-11)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-- [Deep-ML solutions (3)](#deep-ml-solutions)
+- [Deep-ML solutions (6)](#deep-ml-solutions)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -42,13 +42,13 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  27 files
+  easy/                  29 files
   medium/                47 files
-  hard/                  9 files
+  hard/                  10 files
 hackerrank/
-  python/                48 files, HackerRank Python track
+  python/                49 files, HackerRank Python track
   problem-solving/
-    python/              10 files, algorithm problems in Python
+    python/              11 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
 problems/              platform-managed Deep-ML folders, one per problem
 scripts/
@@ -288,14 +288,17 @@ python3 hackerrank/python/py-hello-world.py
 
 ## Deep-ML solutions
 
-3 solutions from Deep-ML, one folder per problem under
+6 solutions from Deep-ML, one folder per problem under
 `problems/`, each with its own `solution.py`.
 
 | Problem | Solution |
 | --- | --- |
 | Batch Iterator for Dataset | [solution.py](problems/0030-batch-iterator-for-dataset/solution.py) |
+| Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
 | Matrix Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
+| Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
+| Transpose of a Matrix | [solution.py](problems/0002-transpose-of-a-matrix/solution.py) |
 
 ## Regenerating this index
 
