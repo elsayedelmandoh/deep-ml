@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:32:47.258Z",
+  "generated_at": "2026-12-18T00:35:33.497Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -13,6 +13,32 @@
       "last_pushed_at": "2026-12-18T00:32:42.443Z",
       "language": "python",
       "lines": 62
+    },
+    "problem:30": {
+      "kind": "problem",
+      "id": "30",
+      "title": "Batch Iterator for Dataset",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/30",
+      "path": "problems/0030-batch-iterator-for-dataset",
+      "first_solved_at": "2026-12-18T00:26:29.779Z",
+      "last_pushed_at": "2026-12-18T00:26:29.779Z",
+      "language": "python",
+      "lines": 56
+    },
+    "problem:60": {
+      "kind": "problem",
+      "id": "60",
+      "title": "Implement TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/60",
+      "path": "problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency",
+      "first_solved_at": "2026-12-18T00:26:56.227Z",
+      "last_pushed_at": "2026-12-18T00:26:56.227Z",
+      "language": "python",
+      "lines": 81
     }
   }
 }
