@@ -1,6 +1,6 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 86 LeetCode
+My solutions to LeetCode, HackerRank and Deep-ML problems: 87 LeetCode
 problems in Python, 69 HackerRank problems (60 in Python and
 9 older ones in C++ kept for reference), and 6 Deep-ML problems.
 Each file is one complete solution.
@@ -13,8 +13,8 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (86)](#leetcode-solutions)
-  - [Easy (29)](#easy-29)
+- [LeetCode solutions (87)](#leetcode-solutions)
+  - [Easy (30)](#easy-30)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
 - [HackerRank solutions (69)](#hackerrank-solutions)
@@ -42,7 +42,7 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  29 files
+  easy/                  30 files
   medium/                47 files
   hard/                  10 files
 hackerrank/
@@ -95,9 +95,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-86 solutions, split by the difficulty LeetCode lists for each problem.
+87 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (29)
+### Easy (30)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -128,6 +128,7 @@ python3 hackerrank/python/py-hello-world.py
 | 1556 | Thousand Separator | [1556-thousand-separator.py](leetcode/easy/1556-thousand-separator.py) |
 | 1791 | Find Center of Star Graph | [1791-find-center-of-star-graph.py](leetcode/easy/1791-find-center-of-star-graph.py) |
 | 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
+| 1961 | Check If String Is a Prefix of Array | [1961-check-if-string-is-a-prefix-of-array.py](leetcode/easy/1961-check-if-string-is-a-prefix-of-array.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
