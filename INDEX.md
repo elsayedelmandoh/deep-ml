@@ -1,8 +1,8 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
-in Python, 4 LeetCode contest solutions from 1 contest, 74 HackerRank problems
-(65 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
+in Python, 4 LeetCode contest solutions from 1 contest, 75 HackerRank problems
+(66 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
 problems plus 1 lab and 1 math problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -18,9 +18,9 @@ always matches what is on disk.
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (74)](#hackerrank-solutions)
+- [HackerRank solutions (75)](#hackerrank-solutions)
   - [Python track (50)](#python-track-50)
-  - [Problem Solving in Python (13)](#problem-solving-in-python-13)
+  - [Problem Solving in Python (14)](#problem-solving-in-python-14)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (2)](#ai-2)
 - [Deep-ML solutions (13)](#deep-ml-solutions)
@@ -57,7 +57,7 @@ leetcode/
 hackerrank/
   python/                50 files, HackerRank Python track
   problem-solving/
-    python/              13 files, algorithm problems in Python
+    python/              14 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
   ai/                    2 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
@@ -237,7 +237,7 @@ the contest was running.
 
 ## HackerRank solutions
 
-74 solutions, split by the track each problem comes from.
+75 solutions, split by the track each problem comes from.
 
 ### Python track (50)
 
@@ -294,11 +294,12 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (13)
+### Problem Solving in Python (14)
 
 | Problem | Solution |
 | --- | --- |
 | Apple and Orange | [apple-and-orange.py](hackerrank/problem-solving/python/apple-and-orange.py) |
+| Between Two Sets | [between-two-sets.py](hackerrank/problem-solving/python/between-two-sets.py) |
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Grading | [grading.py](hackerrank/problem-solving/python/grading.py) |
