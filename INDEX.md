@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
-in Python, 4 LeetCode contest solutions from 1 contest, 73 HackerRank problems
-(64 in Python and 9 older ones in C++ kept for reference) and 8 Deep-ML problems
-plus 1 lab and 1 math problem. Each file is one complete solution.
+in Python, 4 LeetCode contest solutions from 1 contest, 74 HackerRank problems
+(65 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
+problems plus 1 lab and 1 math problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -18,13 +18,13 @@ always matches what is on disk.
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (73)](#hackerrank-solutions)
+- [HackerRank solutions (74)](#hackerrank-solutions)
   - [Python track (50)](#python-track-50)
-  - [Problem Solving in Python (12)](#problem-solving-in-python-12)
+  - [Problem Solving in Python (13)](#problem-solving-in-python-13)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (2)](#ai-2)
-- [Deep-ML solutions (10)](#deep-ml-solutions)
-  - [Problems (8)](#problems-8)
+- [Deep-ML solutions (13)](#deep-ml-solutions)
+  - [Problems (11)](#problems-11)
   - [Labs (1)](#labs-1)
   - [Math (1)](#math-1)
 - [Regenerating this index](#regenerating-this-index)
@@ -57,7 +57,7 @@ leetcode/
 hackerrank/
   python/                50 files, HackerRank Python track
   problem-solving/
-    python/              12 files, algorithm problems in Python
+    python/              13 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
   ai/                    2 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
@@ -237,7 +237,7 @@ the contest was running.
 
 ## HackerRank solutions
 
-73 solutions, split by the track each problem comes from.
+74 solutions, split by the track each problem comes from.
 
 ### Python track (50)
 
@@ -294,7 +294,7 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (12)
+### Problem Solving in Python (13)
 
 | Problem | Solution |
 | --- | --- |
@@ -303,6 +303,7 @@ the contest was running.
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Grading | [grading.py](hackerrank/problem-solving/python/grading.py) |
 | Migratory Birds | [migratory-birds.py](hackerrank/problem-solving/python/migratory-birds.py) |
+| Number Line Jumps | [number-line-jumps.py](hackerrank/problem-solving/python/number-line-jumps.py) |
 | One Week Preparation Kit Countingsort1 | [one-week-preparation-kit-countingsort1.py](hackerrank/problem-solving/python/one-week-preparation-kit-countingsort1.py) |
 | One Week Preparation Kit Diagonal Difference | [one-week-preparation-kit-diagonal-difference.py](hackerrank/problem-solving/python/one-week-preparation-kit-diagonal-difference.py) |
 | One Week Preparation Kit Lonely Integer | [one-week-preparation-kit-lonely-integer.py](hackerrank/problem-solving/python/one-week-preparation-kit-lonely-integer.py) |
@@ -334,17 +335,20 @@ the contest was running.
 
 ## Deep-ML solutions
 
-8 problems, 1 lab and 1 math problem from Deep-ML, one folder each under
+11 problems, 1 lab and 1 math problem from Deep-ML, one folder each under
 `problems/`, `labs/` and `math/`.
 
-### Problems (8)
+### Problems (11)
 
 | Problem | Solution |
 | --- | --- |
 | Batch Iterator for Dataset | [solution.py](problems/0030-batch-iterator-for-dataset/solution.py) |
+| Calculate 2 X2 Matrix Inverse | [solution.py](problems/0008-calculate-2x2-matrix-inverse/solution.py) |
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
+| Calculate Eigenvalues of a Matrix | [solution.py](problems/0006-calculate-eigenvalues-of-a-matrix/solution.py) |
 | Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
+| Linear Regression Using Normal Equation | [solution.py](problems/0014-linear-regression-using-normal-equation/solution.py) |
 | Matrix Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
