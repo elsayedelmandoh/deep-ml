@@ -1,6 +1,6 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 87 LeetCode
+My solutions to LeetCode, HackerRank and Deep-ML problems: 88 LeetCode
 problems in Python, 69 HackerRank problems (60 in Python and
 9 older ones in C++ kept for reference), and 6 Deep-ML problems.
 Each file is one complete solution.
@@ -13,8 +13,8 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (87)](#leetcode-solutions)
-  - [Easy (30)](#easy-30)
+- [LeetCode solutions (88)](#leetcode-solutions)
+  - [Easy (31)](#easy-31)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
 - [HackerRank solutions (69)](#hackerrank-solutions)
@@ -42,7 +42,7 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  30 files
+  easy/                  31 files
   medium/                47 files
   hard/                  10 files
 hackerrank/
@@ -95,9 +95,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-87 solutions, split by the difficulty LeetCode lists for each problem.
+88 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (30)
+### Easy (31)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -109,6 +109,7 @@ python3 hackerrank/python/py-hello-world.py
 | 21 | Merge Two Sorted Lists | [21-merge-two-sorted-lists.py](leetcode/easy/21-merge-two-sorted-lists.py) |
 | 26 | Remove Duplicates from Sorted Array | [26-remove-duplicates-from-sorted-array.py](leetcode/easy/26-remove-duplicates-from-sorted-array.py) |
 | 27 | Remove Element | [27-remove-element.py](leetcode/easy/27-remove-element.py) |
+| 28 | Find the Index of the First Occurrence in a String | [28-find-the-index-of-the-first-occurrence-in-a-string.py](leetcode/easy/28-find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 35 | Search Insert Position | [35-search-insert-position.py](leetcode/easy/35-search-insert-position.py) |
 | 70 | Climbing Stairs | [70-climbing-stairs.py](leetcode/easy/70-climbing-stairs.py) |
 | 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
