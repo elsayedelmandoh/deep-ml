@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
-in Python, 73 HackerRank problems (64 in Python and 9 older ones in C++ kept for
-reference) and 8 Deep-ML problems plus 1 lab and 1 math problem. Each file is
-one complete solution.
+in Python, 4 LeetCode contest solutions from 1 contest, 73 HackerRank problems
+(64 in Python and 9 older ones in C++ kept for reference) and 8 Deep-ML problems
+plus 1 lab and 1 math problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -14,6 +14,7 @@ always matches what is on disk.
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
 - [LeetCode solutions (89)](#leetcode-solutions)
+  - [Contests (4)](#contests-4)
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
@@ -52,7 +53,7 @@ leetcode/
   easy/                  32 files
   medium/                47 files
   hard/                  10 files
-  contests/              empty until the first contest lands
+  contests/              1 contest folder, 4 files, newest first
 hackerrank/
   python/                50 files, HackerRank Python track
   problem-solving/
@@ -114,6 +115,21 @@ python3 hackerrank/python/py-hello-world.py
 ## LeetCode solutions
 
 89 solutions, split by the difficulty LeetCode lists for each problem.
+
+### Contests (4)
+
+4 solutions from 1 LeetCode contest, one folder per contest under
+`leetcode/contests/`, newest first. A row is a solution that was accepted while
+the contest was running.
+
+**Biweekly Contest 198 - 2026-12-19**
+
+| # | Problem | Difficulty | Solution |
+| --- | --- | --- | --- |
+| 4144 | Sum of Subarray Extremum Ratios I | - | [4144-sum-of-subarray-extremum-ratios-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4144-sum-of-subarray-extremum-ratios-i.py) |
+| 4145 | Count Subarrays with Exactly Two Equal Endpoints | - | [4145-count-subarrays-with-exactly-two-equal-endpoints.py](leetcode/contests/2026-12-19-biweekly-contest-198/4145-count-subarrays-with-exactly-two-equal-endpoints.py) |
+| 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
+| 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
 ### Easy (32)
 
