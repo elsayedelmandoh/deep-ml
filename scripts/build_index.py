@@ -245,13 +245,13 @@ def build():
 
     contests_block = ""
     if contests:
-        intro = textwrap.fill(
+        contests_intro = textwrap.fill(
             f"{contest_total} {contest_word} from {len(contests)} LeetCode {contest_holder}, "
             "one folder per contest under `leetcode/contests/`, newest first. A row is a "
             "solution that was accepted while the contest was running.",
             width=80,
         )
-        blocks = [f"### Contests ({contest_total})", intro]
+        blocks = [f"### Contests ({contest_total})", contests_intro]
         for _, date, title, entries in contests:
             label = f"**{title}{f' - {date}' if date else ''}**"
             rows = [
@@ -263,7 +263,8 @@ def build():
         contests_block = "\n" + "\n\n".join(blocks) + "\n"
 
     contests_tree = (
-        f"{len(contests)} contest folders, {contest_total} files, newest first"
+        f"{len(contests)} contest {'folder' if len(contests) == 1 else 'folders'}, "
+        f"{contest_total} files, newest first"
         if contests else "empty until the first contest lands"
     )
 
