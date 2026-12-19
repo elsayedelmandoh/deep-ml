@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode
-problems in Python, 70 HackerRank problems (61 in Python and
+problems in Python, 71 HackerRank problems (62 in Python and
 9 older ones in C++ kept for reference), and 6 Deep-ML problems.
 Each file is one complete solution.
 
@@ -17,9 +17,9 @@ always matches what is on disk.
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (70)](#hackerrank-solutions)
+- [HackerRank solutions (71)](#hackerrank-solutions)
   - [Python track (50)](#python-track-50)
-  - [Problem Solving in Python (11)](#problem-solving-in-python-11)
+  - [Problem Solving in Python (12)](#problem-solving-in-python-12)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
 - [Deep-ML solutions (6)](#deep-ml-solutions)
 - [Regenerating this index](#regenerating-this-index)
@@ -48,7 +48,7 @@ leetcode/
 hackerrank/
   python/                50 files, HackerRank Python track
   problem-solving/
-    python/              11 files, algorithm problems in Python
+    python/              12 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
 problems/              platform-managed Deep-ML folders, one per problem
 scripts/
@@ -203,7 +203,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
-70 solutions, split by the track each problem comes from.
+71 solutions, split by the track each problem comes from.
 
 ### Python track (50)
 
@@ -260,10 +260,11 @@ python3 hackerrank/python/py-hello-world.py
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (11)
+### Problem Solving in Python (12)
 
 | Problem | Solution |
 | --- | --- |
+| Apple and Orange | [apple-and-orange.py](hackerrank/problem-solving/python/apple-and-orange.py) |
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Grading | [grading.py](hackerrank/problem-solving/python/grading.py) |
