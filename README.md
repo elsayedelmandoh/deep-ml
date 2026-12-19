@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 6 problems · 1 labs · 0 math · 0 intuition
+**8** solved · 6 problems · 1 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Best Node Classifier with 20 Labels per Class](https://www.deep-ml.com/labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02) | hard | 2026-12-18 | [solution](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Inverting a Classifier: the Langevin Update under a Gaussian Prior](https://www.deep-ml.com/math-problems/481) | hard | 2026-12-19 | [solution](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior) |
 
 ---
 
