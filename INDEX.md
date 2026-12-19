@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode
-problems in Python, 71 HackerRank problems (62 in Python and
-9 older ones in C++ kept for reference), and 6 Deep-ML problems.
-Each file is one complete solution.
+My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
+in Python, 73 HackerRank problems (64 in Python and 9 older ones in C++ kept for
+reference) and 8 Deep-ML problems plus 1 lab and 1 math problem. Each file is
+one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -17,11 +17,15 @@ always matches what is on disk.
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (71)](#hackerrank-solutions)
+- [HackerRank solutions (73)](#hackerrank-solutions)
   - [Python track (50)](#python-track-50)
   - [Problem Solving in Python (12)](#problem-solving-in-python-12)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-- [Deep-ML solutions (6)](#deep-ml-solutions)
+  - [AI (2)](#ai-2)
+- [Deep-ML solutions (10)](#deep-ml-solutions)
+  - [Problems (8)](#problems-8)
+  - [Labs (1)](#labs-1)
+  - [Math (1)](#math-1)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -34,6 +38,9 @@ their input from standard input. The older C++ files are the same kind of
 HackerRank algorithm problems, written before I moved to Python, and they stay in
 the repository as a record of that work.
 
+The LeetCode contest solutions are the same thing under time pressure: one folder
+per contest, holding the solutions I had accepted when the contest closed.
+
 The point of the repository is practice and reference: a clear, commented
 solution for each problem, easy to read later and easy to compare against a
 different approach.
@@ -45,12 +52,16 @@ leetcode/
   easy/                  32 files
   medium/                47 files
   hard/                  10 files
+  contests/              empty until the first contest lands
 hackerrank/
   python/                50 files, HackerRank Python track
   problem-solving/
     python/              12 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
+  ai/                    2 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
+labs/                  platform-managed Deep-ML labs
+math/                  platform-managed Deep-ML math problems
 scripts/
   build_index.py         regenerates INDEX.md
 ```
@@ -59,14 +70,21 @@ scripts/
   `leetcode/medium/` or `leetcode/hard/` to match the difficulty LeetCode lists,
   and the file is named `<number>-<kebab-slug>.py`, for example
   `1482-minimum-number-of-days-to-make-m-bouquets.py`.
+- `leetcode/contests/` holds contest work, one folder per contest named
+  `<yyyy-mm-dd>-<contest-slug>`, for example
+  `leetcode/contests/2026-12-19-biweekly-contest-198/`. The date prefix sorts the
+  folders newest first on disk and in the index. Inside a contest folder the files
+  use the same `<number>-<kebab-slug>.py` name, where the number is the problem's
+  position in that contest.
 - `hackerrank/` is split by track. A Python solution goes in `hackerrank/python/`
-  when it comes from the Python track and in `hackerrank/problem-solving/python/`
-  when it is an algorithm problem, named `<kebab-slug>.py`. The older C++ ones
-  are the same kind of algorithm problem in `hackerrank/problem-solving/cpp/`,
-  named `<kebab-slug>.cpp`, kept apart from the Python solutions.
-- `problems/` is written by Deep-ML itself: one folder per solved problem, each
-  with its own `solution.py` and problem `README.md`. Nothing else in the
-  repository should write there.
+  when it comes from the Python track, in `hackerrank/problem-solving/python/`
+  when it is an algorithm problem, and in `hackerrank/ai/` when it comes from the
+  AI track, named `<kebab-slug>.py`. The older C++ ones are the same kind of
+  algorithm problem in `hackerrank/problem-solving/cpp/`, named `<kebab-slug>.cpp`,
+  kept apart from the Python solutions.
+- `problems/`, `labs/` and `math/` are written by Deep-ML itself: one folder per
+  solved item, each with its own `solution.py` and problem `README.md`. Nothing
+  else in the repository should write there.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
@@ -203,7 +221,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## HackerRank solutions
 
-71 solutions, split by the track each problem comes from.
+73 solutions, split by the track each problem comes from.
 
 ### Python track (50)
 
@@ -291,19 +309,42 @@ python3 hackerrank/python/py-hello-world.py
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
+### AI (Python) (2)
+
+| Problem | Solution |
+| --- | --- |
+| Predicting Office Space Price | [predicting-office-space-price.py](hackerrank/ai/predicting-office-space-price.py) |
+| Stat Warmup | [stat-warmup.py](hackerrank/ai/stat-warmup.py) |
+
 ## Deep-ML solutions
 
-6 solutions from Deep-ML, one folder per problem under
-`problems/`, each with its own `solution.py`.
+8 problems, 1 lab and 1 math problem from Deep-ML, one folder each under
+`problems/`, `labs/` and `math/`.
+
+### Problems (8)
 
 | Problem | Solution |
 | --- | --- |
 | Batch Iterator for Dataset | [solution.py](problems/0030-batch-iterator-for-dataset/solution.py) |
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
+| Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
 | Matrix Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
+| Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
 | Transpose of a Matrix | [solution.py](problems/0002-transpose-of-a-matrix/solution.py) |
+
+### Labs (1)
+
+| Problem | Solution |
+| --- | --- |
+| Best Node Classifier with 20 Labels Per Class | [solution.py](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class/solution.py) |
+
+### Math (1)
+
+| Problem | Solution |
+| --- | --- |
+| Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
 
 ## Regenerating this index
 
@@ -315,8 +356,8 @@ python3 scripts/build_index.py
 
 The script reads the folders on disk, so a new file shows up in the right table as
 soon as it sits in the right folder. Titles come from the file names, difficulty
-from the `leetcode/` subfolder, and the track from the `hackerrank/` subfolder.
-Only the standard library is used.
+from the `leetcode/` subfolder or the solution's own header, and the track from
+the `hackerrank/` subfolder. Only the standard library is used.
 
 ## Contributing
 

@@ -11,15 +11,17 @@ not the generated README. Standard library only.
 """
 
 import re
+import textwrap
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
 LEETCODE_DIFFICULTIES = ["easy", "medium", "hard"]
 HACKERANK_TRACKS = [
-    ("python", "Python track", "Python track"),
+    ("python", "python", "Python track"),
     ("problem-solving/python", "problem-solving-python", "Problem Solving in Python"),
     ("problem-solving/cpp", "problem-solving-cpp", "Problem Solving in C++"),
+    ("ai", "ai", "AI (Python)"),
 ]
 
 DEEP_ML = "deep-ml"
@@ -32,6 +34,8 @@ SMALL_WORDS = {
 }
 
 NUMBERED = re.compile(r"^(\d+)-(.+)$")
+CONTEST_DIR = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
+SOLUTION_SUFFIXES = (".py", ".cpp", ".java", ".ts", ".js")
 
 
 def humanise(slug):
@@ -84,6 +88,49 @@ def leetcode_rows():
     return rows
 
 
+def leetcode_difficulty(path):
+    """Read the difficulty out of a solution's docstring header, if it is there."""
+    try:
+        head = path.read_text(encoding="utf-8", errors="ignore")[:400]
+    except OSError:
+        return ""
+    match = re.search(r"LeetCode\s*-\s*(Easy|Medium|Hard)", head, re.IGNORECASE)
+    return match.group(1) if match else ""
+
+
+def contest_rows():
+    """Contest folders under leetcode/contests/, newest first."""
+    folder = ROOT / "leetcode" / "contests"
+    if not folder.is_dir():
+        return []
+    contests = []
+    for directory in sorted(
+        (p for p in folder.iterdir() if p.is_dir()),
+        key=lambda p: p.name,
+        reverse=True,
+    ):
+        files = sorted(
+            (p for p in directory.iterdir() if p.is_file() and p.suffix in SOLUTION_SUFFIXES),
+            key=lambda p: (
+                int(NUMBERED.match(p.stem).group(1)) if NUMBERED.match(p.stem) else float("inf"),
+                p.stem.lower(),
+            ),
+        )
+        if not files:
+            continue
+        match = CONTEST_DIR.match(directory.name)
+        date = match.group(1) if match else ""
+        title = humanise(match.group(2) if match else directory.name)
+        entries = []
+        for path in files:
+            numbered = NUMBERED.match(path.stem)
+            number = numbered.group(1) if numbered else ""
+            problem = humanise(numbered.group(2) if numbered else path.stem)
+            entries.append((number, problem, leetcode_difficulty(path), path))
+        contests.append((directory, date, title, entries))
+    return contests
+
+
 def hackerank_rows():
     rows = []
     for relative_dir, key, heading in HACKERANK_TRACKS:
@@ -94,13 +141,14 @@ def hackerank_rows():
     return rows
 
 
-def deep_ml_rows():
-    folder = ROOT / "problems"
+def deep_ml_rows(folder_name, suffix):
+    folder = ROOT / folder_name
     if not folder.is_dir():
         return []
     entries = []
-    for path in sorted(folder.glob("*/solution.py")):
-        slug = re.sub(r"^\d+-", "", path.parent.name)
+    for path in sorted(folder.glob(f"*/{suffix}")):
+        slug = re.sub(r"^[0-9a-f]{8}-[0-9a-f-]{27}-", "", path.parent.name)
+        slug = re.sub(r"^\d+-", "", slug)
         entries.append((humanise(slug), path))
     entries.sort(key=lambda e: e[0].lower())
     return entries
@@ -120,18 +168,26 @@ def link(path):
 def build():
     lc = leetcode_rows()
     hr = hackerank_rows()
-    deep = deep_ml_rows()
+    contests = contest_rows()
+    deep = deep_ml_rows("problems", "solution.py")
+    labs = deep_ml_rows("labs", "solution.py")
+    math_rows = deep_ml_rows("math", "README.md")
 
     lc_total = sum(len(entries) for _, entries in lc)
     lc_counts = {difficulty: len(entries) for difficulty, entries in lc}
     hr_counts = {key: len(entries) for _, key, _, entries in hr}
-    hr_python = hr_counts["Python track"] + hr_counts["problem-solving-python"]
+    hr_python = hr_counts["python"] + hr_counts["problem-solving-python"] + hr_counts["ai"]
     hr_cpp = hr_counts["problem-solving-cpp"]
     hr_total = hr_python + hr_cpp
+    contest_total = sum(len(entries) for _, _, _, entries in contests)
     deep_total = len(deep)
+    labs_total = len(labs)
+    math_total = len(math_rows)
     deep_word = "problem" if deep_total == 1 else "problems"
-    deep_solution_word = "solution" if deep_total == 1 else "solutions"
-    deep_file_word = "file" if deep_total == 1 else "files"
+    lab_word = "lab" if labs_total == 1 else "labs"
+    math_word = "math problem" if math_total == 1 else "math problems"
+    contest_word = "solution" if contest_total == 1 else "solutions"
+    contest_holder = "contest" if len(contests) == 1 else "contests"
 
     unnumbered = [p for _, entries in lc for number, _, p in entries if not number]
 
@@ -140,31 +196,81 @@ def build():
         ("How it is organised", 2),
         ("Getting started", 2),
         (f"LeetCode solutions ({lc_total})", 2, "LeetCode solutions"),
+    ]
+    if contests:
+        toc.append((f"Contests ({contest_total})", 3))
+    toc.extend([
         (f"Easy ({lc_counts['easy']})", 3),
         (f"Medium ({lc_counts['medium']})", 3),
         (f"Hard ({lc_counts['hard']})", 3),
         (f"HackerRank solutions ({hr_total})", 2, "HackerRank solutions"),
-        (f"Python track ({hr_counts['Python track']})", 3),
+        (f"Python track ({hr_counts['python']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
-        (f"Deep-ML solutions ({deep_total})", 2, "Deep-ML solutions"),
+        (f"AI ({hr_counts['ai']})", 3),
+        (f"Deep-ML solutions ({deep_total + labs_total + math_total})", 2, "Deep-ML solutions"),
+        (f"Problems ({deep_total})", 3),
+        (f"Labs ({labs_total})", 3),
+        (f"Math ({math_total})", 3),
         ("Regenerating this index", 2),
         ("Contributing", 2),
         ("Author", 2),
-    ]
+    ])
     toc_lines = []
     for entry in toc:
         text, level = entry[0], entry[1]
         target = entry[2] if len(entry) > 2 else text
         toc_lines.append(("- " if level == 2 else "  - ") + f"[{text}](#{anchor(target)})")
 
+    phrases = [f"{lc_total} LeetCode problems in Python"]
+    if contests:
+        phrases.append(
+            f"{contest_total} LeetCode contest {contest_word} from {len(contests)} {contest_holder}"
+        )
+    phrases.append(
+        f"{hr_total} HackerRank problems ({hr_python} in Python and {hr_cpp} older ones "
+        "in C++ kept for reference)"
+    )
+    phrases.append(
+        f"{deep_total} Deep-ML {deep_word} plus {labs_total} {lab_word} and {math_total} {math_word}"
+    )
+    intro = textwrap.fill(
+        "My solutions to LeetCode, HackerRank and Deep-ML problems: "
+        + ", ".join(phrases[:-1])
+        + " and "
+        + phrases[-1]
+        + ". Each file is one complete solution.",
+        width=80,
+    )
+
+    contests_block = ""
+    if contests:
+        intro = textwrap.fill(
+            f"{contest_total} {contest_word} from {len(contests)} LeetCode {contest_holder}, "
+            "one folder per contest under `leetcode/contests/`, newest first. A row is a "
+            "solution that was accepted while the contest was running.",
+            width=80,
+        )
+        blocks = [f"### Contests ({contest_total})", intro]
+        for _, date, title, entries in contests:
+            label = f"**{title}{f' - {date}' if date else ''}**"
+            rows = [
+                (number or "-", problem, difficulty or "-", link(path))
+                for number, problem, difficulty, path in entries
+            ]
+            blocks.append(label)
+            blocks.append(table(['#', 'Problem', 'Difficulty', 'Solution'], rows))
+        contests_block = "\n" + "\n\n".join(blocks) + "\n"
+
+    contests_tree = (
+        f"{len(contests)} contest folders, {contest_total} files, newest first"
+        if contests else "empty until the first contest lands"
+    )
+
     parts = []
     parts.append(f"""# Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: {lc_total} LeetCode
-problems in Python, {hr_total} HackerRank problems ({hr_python} in Python and
-{hr_cpp} older ones in C++ kept for reference), and {deep_total} Deep-ML {deep_word}.
-Each file is one complete solution.
+{intro}
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -181,6 +287,9 @@ their input from standard input. The older C++ files are the same kind of
 HackerRank algorithm problems, written before I moved to Python, and they stay in
 the repository as a record of that work.
 
+The LeetCode contest solutions are the same thing under time pressure: one folder
+per contest, holding the solutions I had accepted when the contest closed.
+
 The point of the repository is practice and reference: a clear, commented
 solution for each problem, easy to read later and easy to compare against a
 different approach.
@@ -192,12 +301,16 @@ leetcode/
   easy/                  {lc_counts['easy']} files
   medium/                {lc_counts['medium']} files
   hard/                  {lc_counts['hard']} files
+  contests/              {contests_tree}
 hackerrank/
-  python/                {hr_counts['Python track']} files, HackerRank Python track
+  python/                {hr_counts['python']} files, HackerRank Python track
   problem-solving/
     python/              {hr_counts['problem-solving-python']} files, algorithm problems in Python
     cpp/                 {hr_counts['problem-solving-cpp']} files, algorithm problems in C++
+  ai/                    {hr_counts['ai']} files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
+labs/                  platform-managed Deep-ML labs
+math/                  platform-managed Deep-ML math problems
 scripts/
   build_index.py         regenerates INDEX.md
 ```
@@ -206,14 +319,21 @@ scripts/
   `leetcode/medium/` or `leetcode/hard/` to match the difficulty LeetCode lists,
   and the file is named `<number>-<kebab-slug>.py`, for example
   `1482-minimum-number-of-days-to-make-m-bouquets.py`.
+- `leetcode/contests/` holds contest work, one folder per contest named
+  `<yyyy-mm-dd>-<contest-slug>`, for example
+  `leetcode/contests/2026-12-19-biweekly-contest-198/`. The date prefix sorts the
+  folders newest first on disk and in the index. Inside a contest folder the files
+  use the same `<number>-<kebab-slug>.py` name, where the number is the problem's
+  position in that contest.
 - `hackerrank/` is split by track. A Python solution goes in `hackerrank/python/`
-  when it comes from the Python track and in `hackerrank/problem-solving/python/`
-  when it is an algorithm problem, named `<kebab-slug>.py`. The older C++ ones
-  are the same kind of algorithm problem in `hackerrank/problem-solving/cpp/`,
-  named `<kebab-slug>.cpp`, kept apart from the Python solutions.
-- `problems/` is written by Deep-ML itself: one folder per solved problem, each
-  with its own `solution.py` and problem `README.md`. Nothing else in the
-  repository should write there.
+  when it comes from the Python track, in `hackerrank/problem-solving/python/`
+  when it is an algorithm problem, and in `hackerrank/ai/` when it comes from the
+  AI track, named `<kebab-slug>.py`. The older C++ ones are the same kind of
+  algorithm problem in `hackerrank/problem-solving/cpp/`, named `<kebab-slug>.cpp`,
+  kept apart from the Python solutions.
+- `problems/`, `labs/` and `math/` are written by Deep-ML itself: one folder per
+  solved item, each with its own `solution.py` and problem `README.md`. Nothing
+  else in the repository should write there.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
@@ -243,7 +363,7 @@ python3 hackerrank/python/py-hello-world.py
 ## LeetCode solutions
 
 {lc_total} solutions, split by the difficulty LeetCode lists for each problem.
-""")
+{contests_block}""")
 
     for difficulty, entries in lc:
         heading = f"{difficulty.capitalize()} ({len(entries)})"
@@ -275,12 +395,28 @@ files in their table.
 """)
 
     deep_rows = [(title, link(path)) for title, path in deep]
+    lab_rows = [(title, link(path)) for title, path in labs]
+    math_table_rows = [(title, link(path)) for title, path in math_rows]
+    deep_intro = textwrap.fill(
+        f"{deep_total} {deep_word}, {labs_total} {lab_word} and {math_total} {math_word} "
+        "from Deep-ML, one folder each under `problems/`, `labs/` and `math/`.",
+        width=80,
+    )
     parts.append(f"""## Deep-ML solutions
 
-{deep_total} {deep_solution_word} from Deep-ML, one folder per problem under
-`problems/`, each with its own `solution.py`.
+{deep_intro}
+""")
+    parts.append(f"""### Problems ({deep_total})
 
 {table(['Problem', 'Solution'], deep_rows)}
+""")
+    parts.append(f"""### Labs ({labs_total})
+
+{table(['Problem', 'Solution'], lab_rows)}
+""")
+    parts.append(f"""### Math ({math_total})
+
+{table(['Problem', 'Solution'], math_table_rows)}
 """)
 
     parts.append("""## Regenerating this index
@@ -293,8 +429,8 @@ python3 scripts/build_index.py
 
 The script reads the folders on disk, so a new file shows up in the right table as
 soon as it sits in the right folder. Titles come from the file names, difficulty
-from the `leetcode/` subfolder, and the track from the `hackerrank/` subfolder.
-Only the standard library is used.
+from the `leetcode/` subfolder or the solution's own header, and the track from
+the `hackerrank/` subfolder. Only the standard library is used.
 
 ## Contributing
 
@@ -308,9 +444,13 @@ Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsaye
 
     return "\n".join(parts).rstrip() + "\n", {
         "leetcode": lc_total,
+        "contests": contest_total,
         "hackerrank": hr_total,
         "hackerrank_python": hr_python,
         "hackerrank_cpp": hr_cpp,
+        "deep_ml": deep_total,
+        "labs": labs_total,
+        "math": math_total,
         "counts": lc_counts,
         "tracks": hr_counts,
     }
@@ -320,7 +460,9 @@ def main():
     text, stats = build()
     (ROOT / "INDEX.md").write_text(text, encoding="utf-8")
     print(f"leetcode: {stats['leetcode']} files {stats['counts']}")
+    print(f"leetcode contests: {stats['contests']} files")
     print(f"hackerrank: {stats['hackerrank']} files {stats['tracks']}")
+    print(f"deep-ml: {stats['deep_ml']} problems, {stats['labs']} labs, {stats['math']} math")
     print("wrote INDEX.md")
 
 
