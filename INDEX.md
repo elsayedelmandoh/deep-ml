@@ -1,8 +1,8 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
-in Python, 4 LeetCode contest solutions from 1 contest, 75 HackerRank problems
-(66 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
+in Python, 4 LeetCode contest solutions from 1 contest, 76 HackerRank problems
+(67 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
 problems plus 1 lab and 1 math problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -18,11 +18,11 @@ always matches what is on disk.
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (75)](#hackerrank-solutions)
+- [HackerRank solutions (76)](#hackerrank-solutions)
   - [Python track (50)](#python-track-50)
   - [Problem Solving in Python (14)](#problem-solving-in-python-14)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (2)](#ai-2)
+  - [AI (3)](#ai-3)
 - [Deep-ML solutions (13)](#deep-ml-solutions)
   - [Problems (11)](#problems-11)
   - [Labs (1)](#labs-1)
@@ -59,7 +59,7 @@ hackerrank/
   problem-solving/
     python/              14 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    2 files, AI track
+  ai/                    3 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -237,7 +237,7 @@ the contest was running.
 
 ## HackerRank solutions
 
-75 solutions, split by the track each problem comes from.
+76 solutions, split by the track each problem comes from.
 
 ### Python track (50)
 
@@ -327,10 +327,11 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (2)
+### AI (Python) (3)
 
 | Problem | Solution |
 | --- | --- |
+| Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
 | Predicting Office Space Price | [predicting-office-space-price.py](hackerrank/ai/predicting-office-space-price.py) |
 | Stat Warmup | [stat-warmup.py](hackerrank/ai/stat-warmup.py) |
 
