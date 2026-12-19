@@ -1,6 +1,6 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 88 LeetCode
+My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode
 problems in Python, 69 HackerRank problems (60 in Python and
 9 older ones in C++ kept for reference), and 6 Deep-ML problems.
 Each file is one complete solution.
@@ -13,8 +13,8 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (88)](#leetcode-solutions)
-  - [Easy (31)](#easy-31)
+- [LeetCode solutions (89)](#leetcode-solutions)
+  - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
 - [HackerRank solutions (69)](#hackerrank-solutions)
@@ -42,7 +42,7 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  31 files
+  easy/                  32 files
   medium/                47 files
   hard/                  10 files
 hackerrank/
@@ -95,9 +95,9 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-88 solutions, split by the difficulty LeetCode lists for each problem.
+89 solutions, split by the difficulty LeetCode lists for each problem.
 
-### Easy (31)
+### Easy (32)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -111,6 +111,7 @@ python3 hackerrank/python/py-hello-world.py
 | 27 | Remove Element | [27-remove-element.py](leetcode/easy/27-remove-element.py) |
 | 28 | Find the Index of the First Occurrence in a String | [28-find-the-index-of-the-first-occurrence-in-a-string.py](leetcode/easy/28-find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 35 | Search Insert Position | [35-search-insert-position.py](leetcode/easy/35-search-insert-position.py) |
+| 66 | Plus One | [66-plus-one.py](leetcode/easy/66-plus-one.py) |
 | 70 | Climbing Stairs | [70-climbing-stairs.py](leetcode/easy/70-climbing-stairs.py) |
 | 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
 | 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
