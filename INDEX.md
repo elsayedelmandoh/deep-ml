@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 93 LeetCode, 81 HackerRank and 15 Deep-ML problems solved, 189 in all; the
+count 96 LeetCode, 81 HackerRank and 15 Deep-ML problems solved, 192 in all; the
 tables below list what is in this repository: 92 LeetCode solutions plus 4
 contest solutions, 82 HackerRank files and 11 Deep-ML problems plus 1 lab and 1
 math problem. Each file is one complete solution.
