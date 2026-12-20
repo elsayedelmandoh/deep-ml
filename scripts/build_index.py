@@ -203,7 +203,7 @@ def build():
         (f"Easy ({lc_counts['easy']})", 3),
         (f"Medium ({lc_counts['medium']})", 3),
         (f"Hard ({lc_counts['hard']})", 3),
-        (f"HackerRank solutions ({hr_total})", 2, "HackerRank solutions"),
+        (f"HackerRank solutions ({hr_python})", 2, "HackerRank solutions"),
         (f"Python track ({hr_counts['python']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
@@ -228,8 +228,10 @@ def build():
             f"{contest_total} LeetCode contest {contest_word} from {len(contests)} {contest_holder}"
         )
     phrases.append(
-        f"{hr_total} HackerRank problems ({hr_python} in Python and {hr_cpp} older ones "
-        "in C++ kept for reference)"
+        f"{hr_python} HackerRank problems solved on the platform "
+        f"({hr_counts['python']} in the Python track, {hr_counts['problem-solving-python']} "
+        f"in Problem Solving in Python and {hr_counts['ai']} in AI), plus {hr_cpp} older "
+        "C++ solutions kept for reference and not counted,"
     )
     phrases.append(
         f"{deep_total} Deep-ML {deep_word} plus {labs_total} {lab_word} and {math_total} {math_word}"
@@ -386,7 +388,7 @@ files in their table.
 
     parts.append(f"""## HackerRank solutions
 
-{hr_total} solutions, split by the track each problem comes from.
+{hr_python} solutions counted on HackerRank, plus {hr_cpp} older C++ solutions kept for reference and not counted; split by the track each problem comes from.
 """)
     for relative_dir, key, heading, entries in hr:
         rows = [(title, link(path)) for title, path in entries]
@@ -469,3 +471,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
