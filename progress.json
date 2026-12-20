@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:15:04.779Z",
+  "generated_at": "2026-12-20T18:53:09.428Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -23,9 +23,9 @@
       "url": "https://www.deep-ml.com/problems/30",
       "path": "problems/0030-batch-iterator-for-dataset",
       "first_solved_at": "2026-12-18T00:26:29.779Z",
-      "last_pushed_at": "2026-12-18T00:26:29.779Z",
+      "last_pushed_at": "2026-12-20T18:53:08.545Z",
       "language": "python",
-      "lines": 56
+      "lines": 19
     },
     "problem:60": {
       "kind": "problem",
