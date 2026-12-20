@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 11 problems · 1 labs · 1 math · 1 intuition
+**15** solved · 12 problems · 1 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-18 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-19 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [Implement TF-IDF (Term Frequency-Inverse Document Frequency)](https://www.deep-ml.com/problems/60) | medium | 2026-12-18 | [solution](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency) |
+| [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-12-20 | [solution](problems/0007-matrix-transformation) |
 
 ## Labs
 
