@@ -1,11 +1,9 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
-in Python, 4 LeetCode contest solutions from 1 contest, 69 HackerRank problems
-solved on the platform (50 in the Python track, 14 in Problem Solving in Python
-and 5 in AI), plus 9 older C++ solutions kept for reference and not counted, and
-11 Deep-ML problems plus 1 lab and 1 math problem. Each file is one complete
-solution.
+My solutions to LeetCode, HackerRank and Deep-ML problems: 92 LeetCode problems
+in Python, 4 LeetCode contest solutions from 1 contest, 81 HackerRank problems
+(72 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
+problems plus 1 lab and 1 math problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -15,16 +13,16 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (89)](#leetcode-solutions)
+- [LeetCode solutions (92)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (32)](#easy-32)
-  - [Medium (47)](#medium-47)
+  - [Easy (34)](#easy-34)
+  - [Medium (48)](#medium-48)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (69)](#hackerrank-solutions)
-  - [Python track (50)](#python-track-50)
-  - [Problem Solving in Python (14)](#problem-solving-in-python-14)
+- [HackerRank solutions (81)](#hackerrank-solutions)
+  - [Python track (51)](#python-track-51)
+  - [Problem Solving in Python (15)](#problem-solving-in-python-15)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (5)](#ai-5)
+  - [AI (6)](#ai-6)
 - [Deep-ML solutions (13)](#deep-ml-solutions)
   - [Problems (11)](#problems-11)
   - [Labs (1)](#labs-1)
@@ -52,16 +50,16 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  32 files
-  medium/                47 files
+  easy/                  34 files
+  medium/                48 files
   hard/                  10 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                50 files, HackerRank Python track
+  python/                51 files, HackerRank Python track
   problem-solving/
-    python/              14 files, algorithm problems in Python
+    python/              15 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    5 files, AI track
+  ai/                    6 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -116,7 +114,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-89 solutions, split by the difficulty LeetCode lists for each problem.
+92 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -133,7 +131,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (32)
+### Easy (34)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -147,8 +145,10 @@ the contest was running.
 | 27 | Remove Element | [27-remove-element.py](leetcode/easy/27-remove-element.py) |
 | 28 | Find the Index of the First Occurrence in a String | [28-find-the-index-of-the-first-occurrence-in-a-string.py](leetcode/easy/28-find-the-index-of-the-first-occurrence-in-a-string.py) |
 | 35 | Search Insert Position | [35-search-insert-position.py](leetcode/easy/35-search-insert-position.py) |
+| 58 | Length of Last Word | [58-length-of-last-word.py](leetcode/easy/58-length-of-last-word.py) |
 | 66 | Plus One | [66-plus-one.py](leetcode/easy/66-plus-one.py) |
 | 70 | Climbing Stairs | [70-climbing-stairs.py](leetcode/easy/70-climbing-stairs.py) |
+| 83 | Remove Duplicates from Sorted List | [83-remove-duplicates-from-sorted-list.py](leetcode/easy/83-remove-duplicates-from-sorted-list.py) |
 | 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
 | 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
 | 125 | Valid Palindrome | [125-valid-palindrome.py](leetcode/easy/125-valid-palindrome.py) |
@@ -170,7 +170,7 @@ the contest was running.
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
-### Medium (47)
+### Medium (48)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -210,6 +210,7 @@ the contest was running.
 | 1910 | Remove All Occurrences of a Substring | [1910-remove-all-occurrences-of-a-substring.py](leetcode/medium/1910-remove-all-occurrences-of-a-substring.py) |
 | 1992 | Find All Groups of Farmland | [1992-find-all-groups-of-farmland.py](leetcode/medium/1992-find-all-groups-of-farmland.py) |
 | 2086 | Minimum Number of Food Buckets to Feed the Hamsters | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py](leetcode/medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) |
+| 2104 | Sum of Subarray Ranges | [2104-sum-of-subarray-ranges.py](leetcode/medium/2104-sum-of-subarray-ranges.py) |
 | 2192 | All Ancestors of a Node in a Directed Acyclic Graph | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph.py](leetcode/medium/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph.py) |
 | 2256 | Minimum Average Difference | [2256-minimum-average-difference.py](leetcode/medium/2256-minimum-average-difference.py) |
 | 2285 | Maximum Total Importance of Roads | [2285-maximum-total-importance-of-roads.py](leetcode/medium/2285-maximum-total-importance-of-roads.py) |
@@ -239,9 +240,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-69 solutions counted on HackerRank, plus 9 older C++ solutions kept for reference and not counted; split by the track each problem comes from.
+81 solutions, split by the track each problem comes from.
 
-### Python track (50)
+### Python track (51)
 
 | Problem | Solution |
 | --- | --- |
@@ -286,6 +287,7 @@ the contest was running.
 | Python String Formatting | [python-string-formatting.py](hackerrank/python/python-string-formatting.py) |
 | Python String Split and Join | [python-string-split-and-join.py](hackerrank/python/python-string-split-and-join.py) |
 | Python Tuples | [python-tuples.py](hackerrank/python/python-tuples.py) |
+| Set Union Operation | [set-union-operation.py](hackerrank/python/set-union-operation.py) |
 | String Validators | [string-validators.py](hackerrank/python/string-validators.py) |
 | Swap Case | [swap-case.py](hackerrank/python/swap-case.py) |
 | Symmetric Difference | [symmetric-difference.py](hackerrank/python/symmetric-difference.py) |
@@ -296,12 +298,13 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (14)
+### Problem Solving in Python (15)
 
 | Problem | Solution |
 | --- | --- |
 | Apple and Orange | [apple-and-orange.py](hackerrank/problem-solving/python/apple-and-orange.py) |
 | Between Two Sets | [between-two-sets.py](hackerrank/problem-solving/python/between-two-sets.py) |
+| Breaking the Records | [breaking-the-records.py](hackerrank/problem-solving/python/breaking-the-records.py) |
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Grading | [grading.py](hackerrank/problem-solving/python/grading.py) |
@@ -329,10 +332,11 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (5)
+### AI (Python) (6)
 
 | Problem | Solution |
 | --- | --- |
+| Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
 | Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
 | Predicting Office Space Price | [predicting-office-space-price.py](hackerrank/ai/predicting-office-space-price.py) |
 | Standard Deviation | [standard-deviation.py](hackerrank/ai/standard-deviation.py) |
@@ -393,4 +397,3 @@ solution worth adding, open an issue or send a pull request.
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
-
