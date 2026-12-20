@@ -16,6 +16,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# Solved counts as the three platforms report them. The files cannot tell you
+# this: a problem can be solved on the platform and stored here in two
+# languages, or not stored yet. Update these three numbers from the platforms
+# (LeetCode profile, HackerRank solved list, Deep-ML profile).
+PLATFORM = {"leetcode": 93, "hackerrank": 81, "deep_ml": 15}
+
 LEETCODE_DIFFICULTIES = ["easy", "medium", "hard"]
 HACKERANK_TRACKS = [
     ("python", "python", "Python track"),
@@ -203,7 +209,7 @@ def build():
         (f"Easy ({lc_counts['easy']})", 3),
         (f"Medium ({lc_counts['medium']})", 3),
         (f"Hard ({lc_counts['hard']})", 3),
-        (f"HackerRank solutions ({hr_python})", 2, "HackerRank solutions"),
+        (f"HackerRank solutions ({hr_total} files)", 2, "HackerRank solutions"),
         (f"Python track ({hr_counts['python']})", 3),
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
@@ -222,26 +228,15 @@ def build():
         target = entry[2] if len(entry) > 2 else text
         toc_lines.append(("- " if level == 2 else "  - ") + f"[{text}](#{anchor(target)})")
 
-    phrases = [f"{lc_total} LeetCode problems in Python"]
-    if contests:
-        phrases.append(
-            f"{contest_total} LeetCode contest {contest_word} from {len(contests)} {contest_holder}"
-        )
-    phrases.append(
-        f"{hr_python} HackerRank problems solved on the platform "
-        f"({hr_counts['python']} in the Python track, {hr_counts['problem-solving-python']} "
-        f"in Problem Solving in Python and {hr_counts['ai']} in AI), plus {hr_cpp} older "
-        "C++ solutions kept for reference and not counted,"
-    )
-    phrases.append(
-        f"{deep_total} Deep-ML {deep_word} plus {labs_total} {lab_word} and {math_total} {math_word}"
-    )
+    platform_total = sum(PLATFORM.values())
     intro = textwrap.fill(
-        "My solutions to LeetCode, HackerRank and Deep-ML problems: "
-        + ", ".join(phrases[:-1])
-        + " and "
-        + phrases[-1]
-        + ". Each file is one complete solution.",
+        "My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms "
+        f"count {PLATFORM['leetcode']} LeetCode, {PLATFORM['hackerrank']} HackerRank and "
+        f"{PLATFORM['deep_ml']} Deep-ML problems solved, {platform_total} in all; the tables "
+        "below list what is in this repository: "
+        f"{lc_total} LeetCode solutions plus {contest_total} contest {contest_word}, "
+        f"{hr_total} HackerRank files and {deep_total} Deep-ML {deep_word} plus {labs_total} "
+        f"{lab_word} and {math_total} {math_word}. Each file is one complete solution.",
         width=80,
     )
 
@@ -388,7 +383,7 @@ files in their table.
 
     parts.append(f"""## HackerRank solutions
 
-{hr_python} solutions counted on HackerRank, plus {hr_cpp} older C++ solutions kept for reference and not counted; split by the track each problem comes from.
+{hr_total} files, split by the track each problem comes from: {hr_python} Python solutions and {hr_cpp} older C++ ones, covering the {PLATFORM['hackerrank']} problems solved on the platform (four problems are kept in two languages).
 """)
     for relative_dir, key, heading, entries in hr:
         rows = [(title, link(path)) for title, path in entries]
