@@ -1,9 +1,10 @@
 # Problem Solving in Python
 
-My solutions to LeetCode, HackerRank and Deep-ML problems: 92 LeetCode problems
-in Python, 4 LeetCode contest solutions from 1 contest, 81 HackerRank problems
-(72 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
-problems plus 1 lab and 1 math problem. Each file is one complete solution.
+My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
+count 93 LeetCode, 81 HackerRank and 15 Deep-ML problems solved, 189 in all; the
+tables below list what is in this repository: 92 LeetCode solutions plus 4
+contest solutions, 82 HackerRank files and 11 Deep-ML problems plus 1 lab and 1
+math problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -18,9 +19,9 @@ always matches what is on disk.
   - [Easy (34)](#easy-34)
   - [Medium (48)](#medium-48)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (81)](#hackerrank-solutions)
+- [HackerRank solutions (82 files)](#hackerrank-solutions)
   - [Python track (51)](#python-track-51)
-  - [Problem Solving in Python (15)](#problem-solving-in-python-15)
+  - [Problem Solving in Python (16)](#problem-solving-in-python-16)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (6)](#ai-6)
 - [Deep-ML solutions (13)](#deep-ml-solutions)
@@ -240,7 +241,7 @@ the contest was running.
 
 ## HackerRank solutions
 
-81 solutions, split by the track each problem comes from.
+82 files, split by the track each problem comes from: 73 Python solutions and 9 older C++ ones, covering the 81 problems solved on the platform (four problems are kept in two languages).
 
 ### Python track (51)
 
@@ -298,7 +299,7 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (15)
+### Problem Solving in Python (16)
 
 | Problem | Solution |
 | --- | --- |
@@ -315,6 +316,7 @@ the contest was running.
 | One Week Preparation Kit Lonely Integer | [one-week-preparation-kit-lonely-integer.py](hackerrank/problem-solving/python/one-week-preparation-kit-lonely-integer.py) |
 | One Week Preparation Kit Mini Max Sum | [one-week-preparation-kit-mini-max-sum.py](hackerrank/problem-solving/python/one-week-preparation-kit-mini-max-sum.py) |
 | One Week Preparation Kit Plus Minus | [one-week-preparation-kit-plus-minus.py](hackerrank/problem-solving/python/one-week-preparation-kit-plus-minus.py) |
+| One Week Preparation Kit Time Conversion | [one-week-preparation-kit-time-conversion.py](hackerrank/problem-solving/python/one-week-preparation-kit-time-conversion.py) |
 | Simple Array Sum | [simple-array-sum.py](hackerrank/problem-solving/python/simple-array-sum.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
