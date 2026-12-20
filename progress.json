@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:56:22.132Z",
+  "generated_at": "2026-12-20T18:57:04.910Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -36,9 +36,9 @@
       "url": "https://www.deep-ml.com/problems/60",
       "path": "problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency",
       "first_solved_at": "2026-12-18T00:26:56.227Z",
-      "last_pushed_at": "2026-12-18T00:26:56.227Z",
+      "last_pushed_at": "2026-12-20T18:57:04.165Z",
       "language": "python",
-      "lines": 81
+      "lines": 33
     },
     "lab:80ecfc34-f1fb-4216-8dd0-a9c24d764e02": {
       "kind": "lab",
