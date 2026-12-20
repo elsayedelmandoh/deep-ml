@@ -1,9 +1,11 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems: 89 LeetCode problems
-in Python, 4 LeetCode contest solutions from 1 contest, 78 HackerRank problems
-(69 in Python and 9 older ones in C++ kept for reference) and 11 Deep-ML
-problems plus 1 lab and 1 math problem. Each file is one complete solution.
+in Python, 4 LeetCode contest solutions from 1 contest, 69 HackerRank problems
+solved on the platform (50 in the Python track, 14 in Problem Solving in Python
+and 5 in AI), plus 9 older C++ solutions kept for reference and not counted, and
+11 Deep-ML problems plus 1 lab and 1 math problem. Each file is one complete
+solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -18,7 +20,7 @@ always matches what is on disk.
   - [Easy (32)](#easy-32)
   - [Medium (47)](#medium-47)
   - [Hard (10)](#hard-10)
-- [HackerRank solutions (78)](#hackerrank-solutions)
+- [HackerRank solutions (69)](#hackerrank-solutions)
   - [Python track (50)](#python-track-50)
   - [Problem Solving in Python (14)](#problem-solving-in-python-14)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
@@ -237,7 +239,7 @@ the contest was running.
 
 ## HackerRank solutions
 
-78 solutions, split by the track each problem comes from.
+69 solutions counted on HackerRank, plus 9 older C++ solutions kept for reference and not counted; split by the track each problem comes from.
 
 ### Python track (50)
 
@@ -391,3 +393,4 @@ solution worth adding, open an issue or send a pull request.
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+
