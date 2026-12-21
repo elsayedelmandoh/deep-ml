@@ -24,7 +24,7 @@ always matches what is on disk.
   - [Problem Solving in Python (17)](#problem-solving-in-python-17)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (7)](#ai-7)
-- [Deep-ML solutions (19)](#deep-ml-solutions)
+- [Deep-ML solutions (18)](#deep-ml-solutions)
   - [Problems (16)](#problems-16)
   - [Labs (1)](#labs-1)
   - [Math (1)](#math-1)
@@ -356,7 +356,9 @@ the contest was running.
 ## Deep-ML solutions
 
 16 problems, 1 lab, 1 math problem and 1 intuition problem from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`.
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 19
+items on disk; the platform counts 18 solved, so the extra folder is kept as a
+record and not counted.
 
 ### Problems (16)
 
