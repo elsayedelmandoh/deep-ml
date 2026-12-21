@@ -178,6 +178,7 @@ def build():
     deep = deep_ml_rows("problems", "solution.py")
     labs = deep_ml_rows("labs", "solution.py")
     math_rows = deep_ml_rows("math", "README.md")
+    intuition_rows = deep_ml_rows("intuition", "solution.py")
 
     lc_total = sum(len(entries) for _, entries in lc)
     lc_counts = {difficulty: len(entries) for difficulty, entries in lc}
@@ -189,9 +190,12 @@ def build():
     deep_total = len(deep)
     labs_total = len(labs)
     math_total = len(math_rows)
+    intuition_total = len(intuition_rows)
     deep_word = "problem" if deep_total == 1 else "problems"
     lab_word = "lab" if labs_total == 1 else "labs"
     math_word = "math problem" if math_total == 1 else "math problems"
+    intuition_word = ("intuition problem" if intuition_total == 1
+                      else "intuition problems")
     contest_word = "solution" if contest_total == 1 else "solutions"
     contest_holder = "contest" if len(contests) == 1 else "contests"
 
@@ -214,10 +218,12 @@ def build():
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
         (f"AI ({hr_counts['ai']})", 3),
-        (f"Deep-ML solutions ({deep_total + labs_total + math_total})", 2, "Deep-ML solutions"),
+        (f"Deep-ML solutions ({deep_total + labs_total + math_total + intuition_total})", 2,
+         "Deep-ML solutions"),
         (f"Problems ({deep_total})", 3),
         (f"Labs ({labs_total})", 3),
         (f"Math ({math_total})", 3),
+        (f"Intuition ({intuition_total})", 3),
         ("Regenerating this index", 2),
         ("Contributing", 2),
         ("Author", 2),
@@ -236,7 +242,8 @@ def build():
         "below list what is in this repository: "
         f"{lc_total} LeetCode solutions plus {contest_total} contest {contest_word}, "
         f"{hr_total} HackerRank files and {deep_total} Deep-ML {deep_word} plus {labs_total} "
-        f"{lab_word} and {math_total} {math_word}. Each file is one complete solution.",
+        f"{lab_word}, {math_total} {math_word} and {intuition_total} {intuition_word}. "
+        "Each file is one complete solution.",
         width=80,
     )
 
@@ -309,6 +316,7 @@ hackerrank/
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
+intuition/             platform-managed Deep-ML intuition problems
 scripts/
   build_index.py         regenerates INDEX.md
 ```
@@ -329,9 +337,9 @@ scripts/
   AI track, named `<kebab-slug>.py`. The older C++ ones are the same kind of
   algorithm problem in `hackerrank/problem-solving/cpp/`, named `<kebab-slug>.cpp`,
   kept apart from the Python solutions.
-- `problems/`, `labs/` and `math/` are written by Deep-ML itself: one folder per
-  solved item, each with its own `solution.py` and problem `README.md`. Nothing
-  else in the repository should write there.
+- `problems/`, `labs/`, `math/` and `intuition/` are written by Deep-ML itself:
+  one folder per solved item, each with its own `solution.py` and problem
+  `README.md`. Nothing else in the repository should write there.
 - The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
   problems and sit with the other algorithm problems.
 - There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
@@ -395,9 +403,11 @@ files in their table.
     deep_rows = [(title, link(path)) for title, path in deep]
     lab_rows = [(title, link(path)) for title, path in labs]
     math_table_rows = [(title, link(path)) for title, path in math_rows]
+    intuition_table_rows = [(title, link(path)) for title, path in intuition_rows]
     deep_intro = textwrap.fill(
-        f"{deep_total} {deep_word}, {labs_total} {lab_word} and {math_total} {math_word} "
-        "from Deep-ML, one folder each under `problems/`, `labs/` and `math/`.",
+        f"{deep_total} {deep_word}, {labs_total} {lab_word}, {math_total} {math_word} "
+        f"and {intuition_total} {intuition_word} from Deep-ML, one folder each under "
+        "`problems/`, `labs/`, `math/` and `intuition/`.",
         width=80,
     )
     parts.append(f"""## Deep-ML solutions
@@ -415,6 +425,10 @@ files in their table.
     parts.append(f"""### Math ({math_total})
 
 {table(['Problem', 'Solution'], math_table_rows)}
+""")
+    parts.append(f"""### Intuition ({intuition_total})
+
+{table(['Problem', 'Solution'], intuition_table_rows)}
 """)
 
     parts.append("""## Regenerating this index
@@ -449,6 +463,7 @@ Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsaye
         "deep_ml": deep_total,
         "labs": labs_total,
         "math": math_total,
+        "intuition": intuition_total,
         "counts": lc_counts,
         "tracks": hr_counts,
     }
@@ -460,7 +475,8 @@ def main():
     print(f"leetcode: {stats['leetcode']} files {stats['counts']}")
     print(f"leetcode contests: {stats['contests']} files")
     print(f"hackerrank: {stats['hackerrank']} files {stats['tracks']}")
-    print(f"deep-ml: {stats['deep_ml']} problems, {stats['labs']} labs, {stats['math']} math")
+    print(f"deep-ml: {stats['deep_ml']} problems, {stats['labs']} labs, "
+          f"{stats['math']} math, {stats['intuition']} intuition")
     print("wrote INDEX.md")
 
 
