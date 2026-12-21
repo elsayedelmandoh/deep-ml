@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:00:01.943Z",
+  "generated_at": "2026-12-21T04:01:39.837Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -217,6 +217,19 @@
       "path": "problems/0793-aspect-ratio-preserving-image-tiling-for-vision-transformers",
       "first_solved_at": "2026-12-21T04:00:01.017Z",
       "last_pushed_at": "2026-12-21T04:00:01.017Z",
+      "language": "python",
+      "lines": 3
+    },
+    "problem:100": {
+      "kind": "problem",
+      "id": "100",
+      "title": "Implement the Softsign Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/100",
+      "path": "problems/0100-implement-the-softsign-activation-function",
+      "first_solved_at": "2026-12-21T04:01:38.950Z",
+      "last_pushed_at": "2026-12-21T04:01:38.950Z",
       "language": "python",
       "lines": 3
     }
