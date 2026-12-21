@@ -3,8 +3,8 @@
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
 count 99 LeetCode, 84 HackerRank and 18 Deep-ML problems solved, 201 in all; the
 tables below list what is in this repository: 95 LeetCode solutions plus 4
-contest solutions, 85 HackerRank files and 16 Deep-ML problems plus 1 lab and 1
-math problem. Each file is one complete solution.
+contest solutions, 85 HackerRank files and 16 Deep-ML problems plus 1 lab, 1
+math problem and 1 intuition problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -15,19 +15,20 @@ always matches what is on disk.
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
 - [LeetCode solutions (95)](#leetcode-solutions)
- - [Contests (4)](#contests-4)
- - [Easy (36)](#easy-36)
- - [Medium (48)](#medium-48)
- - [Hard (11)](#hard-11)
+  - [Contests (4)](#contests-4)
+  - [Easy (36)](#easy-36)
+  - [Medium (48)](#medium-48)
+  - [Hard (11)](#hard-11)
 - [HackerRank solutions (85 files)](#hackerrank-solutions)
- - [Python track (52)](#python-track-52)
- - [Problem Solving in Python (17)](#problem-solving-in-python-17)
- - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
- - [AI (7)](#ai-7)
-- [Deep-ML solutions (18)](#deep-ml-solutions)
- - [Problems (16)](#problems-16)
- - [Labs (1)](#labs-1)
- - [Math (1)](#math-1)
+  - [Python track (52)](#python-track-52)
+  - [Problem Solving in Python (17)](#problem-solving-in-python-17)
+  - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
+  - [AI (7)](#ai-7)
+- [Deep-ML solutions (19)](#deep-ml-solutions)
+  - [Problems (16)](#problems-16)
+  - [Labs (1)](#labs-1)
+  - [Math (1)](#math-1)
+  - [Intuition (1)](#intuition-1)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -35,7 +36,7 @@ always matches what is on disk.
 ## What this repository is
 
 Solutions I wrote while practising data structures and algorithms. The LeetCode
-files are Python classes in the usual \`Solution\` shape; the HackerRank files read
+files are Python classes in the usual `Solution` shape; the HackerRank files read
 their input from standard input. The older C++ files are the same kind of
 HackerRank algorithm problems, written before I moved to Python, and they stay in
 the repository as a record of that work.
@@ -49,69 +50,70 @@ different approach.
 
 ## How it is organised
 
-\`\`\`text
+```text
 leetcode/
- easy/ 36 files
- medium/ 48 files
- hard/ 11 files
- contests/ 1 contest folder, 4 files, newest first
+  easy/                  36 files
+  medium/                48 files
+  hard/                  11 files
+  contests/              1 contest folder, 4 files, newest first
 hackerrank/
- python/ 52 files, HackerRank Python track
- problem-solving/
- python/ 17 files, algorithm problems in Python
- cpp/ 9 files, algorithm problems in C++
- ai/ 7 files, AI track
-problems/ platform-managed Deep-ML folders, one per problem
-labs/ platform-managed Deep-ML labs
-math/ platform-managed Deep-ML math problems
+  python/                52 files, HackerRank Python track
+  problem-solving/
+    python/              17 files, algorithm problems in Python
+    cpp/                 9 files, algorithm problems in C++
+  ai/                    7 files, AI track
+problems/              platform-managed Deep-ML folders, one per problem
+labs/                  platform-managed Deep-ML labs
+math/                  platform-managed Deep-ML math problems
+intuition/             platform-managed Deep-ML intuition problems
 scripts/
- build_index.py regenerates INDEX.md
-\`\`\`
+  build_index.py         regenerates INDEX.md
+```
 
-- \`leetcode/\` is split by difficulty. A solution goes in \`leetcode/easy/\`,
- \`leetcode/medium/\` or \`leetcode/hard/\` to match the difficulty LeetCode lists,
- and the file is named \` -.py\`, for example
- \`1482-minimum-number-of-days-to-make-m-bouquets.py\`.
-- \`leetcode/contests/\` holds contest work, one folder per contest named
- \` - \`, for example
- \`leetcode/contests/2026-12-19-biweekly-contest-198/\`. The date prefix sorts the
- folders newest first on disk and in the index. Inside a contest folder the files
- use the same \` -.py\` name, where the number is the problem's
- position in that contest.
-- \`hackerrank/\` is split by track. A Python solution goes in \`hackerrank/python/\`
- when it comes from the Python track, in \`hackerrank/problem-solving/python/\`
- when it is an algorithm problem, and in \`hackerrank/ai/\` when it comes from the
- AI track, named \`.py\`. The older C++ ones are the same kind of
- algorithm problem in \`hackerrank/problem-solving/cpp/\`, named \`.cpp\`,
- kept apart from the Python solutions.
-- \`problems/\`, \`labs/\` and \`math/\` are written by Deep-ML itself: one folder per
- solved item, each with its own \`solution.py\` and problem \`README.md\`. Nothing
- else in the repository should write there.
-- The \`one-week-preparation-kit-*\` files are HackerRank's 1 Week Preparation Kit
- problems and sit with the other algorithm problems.
-- There are no SQL solutions yet, so there is no \`hackerrank/sql/\` folder.
+- `leetcode/` is split by difficulty. A solution goes in `leetcode/easy/`,
+  `leetcode/medium/` or `leetcode/hard/` to match the difficulty LeetCode lists,
+  and the file is named `<number>-<kebab-slug>.py`, for example
+  `1482-minimum-number-of-days-to-make-m-bouquets.py`.
+- `leetcode/contests/` holds contest work, one folder per contest named
+  `<yyyy-mm-dd>-<contest-slug>`, for example
+  `leetcode/contests/2026-12-19-biweekly-contest-198/`. The date prefix sorts the
+  folders newest first on disk and in the index. Inside a contest folder the files
+  use the same `<number>-<kebab-slug>.py` name, where the number is the problem's
+  position in that contest.
+- `hackerrank/` is split by track. A Python solution goes in `hackerrank/python/`
+  when it comes from the Python track, in `hackerrank/problem-solving/python/`
+  when it is an algorithm problem, and in `hackerrank/ai/` when it comes from the
+  AI track, named `<kebab-slug>.py`. The older C++ ones are the same kind of
+  algorithm problem in `hackerrank/problem-solving/cpp/`, named `<kebab-slug>.cpp`,
+  kept apart from the Python solutions.
+- `problems/`, `labs/`, `math/` and `intuition/` are written by Deep-ML itself:
+  one folder per solved item, each with its own `solution.py` and problem
+  `README.md`. Nothing else in the repository should write there.
+- The `one-week-preparation-kit-*` files are HackerRank's 1 Week Preparation Kit
+  problems and sit with the other algorithm problems.
+- There are no SQL solutions yet, so there is no `hackerrank/sql/` folder.
 - The same rules hold for every file. One problem per file, never two. The
- explanation goes in the module docstring at the top, with the statement, the
- approach and the reasoning, so a file makes sense without the problem page
- open. Annotations come from \`typing\`, so \`List\` is imported at the top of the
- file instead of being written as \`list\`.
-- \`INDEX.md\` is generated by \`scripts/build_index.py\` and never edited by
- hand. Add, rename or delete a solution and run the script; the section below
- has the command. \`README.md\` is not ours: Deep-ML regenerates it on every
- push, so it is left alone.
+  explanation goes in the module docstring at the top, with the statement, the
+  approach and the reasoning, so a file makes sense without the problem page
+  open. Annotations come from `typing`, so `List` is imported at the top of the
+  file instead of being written as `list`.
+- `INDEX.md` is generated by `scripts/build_index.py` and never edited by
+  hand. Add, rename or delete a solution and run the script; the section below
+  has the command. `README.md` is not ours: Deep-ML regenerates it on every
+  push, so it is left alone.
 
 ## Getting started
 
-\`\`\`bash
+```bash
 git clone https://github.com/elsayedelmandoh/deep-ml.git
 cd deep-ml
-\`\`\`
+```
 
 Open any file directly, or run one of the HackerRank scripts:
 
-\`\`\`bash
+```bash
 python3 hackerrank/python/py-hello-world.py
-\`\`\`
+```
 
 ## LeetCode solutions
 
@@ -120,7 +122,7 @@ python3 hackerrank/python/py-hello-world.py
 ### Contests (4)
 
 4 solutions from 1 LeetCode contest, one folder per contest under
-\`leetcode/contests/\`, newest first. A row is a solution that was accepted while
+`leetcode/contests/`, newest first. A row is a solution that was accepted while
 the contest was running.
 
 **Biweekly Contest 198 - 2026-12-19**
@@ -353,8 +355,8 @@ the contest was running.
 
 ## Deep-ML solutions
 
-16 problems, 1 lab and 1 math problem from Deep-ML, one folder each under
-\`problems/\`, \`labs/\` and \`math/\`.
+16 problems, 1 lab, 1 math problem and 1 intuition problem from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`.
 
 ### Problems (16)
 
@@ -389,18 +391,24 @@ the contest was running.
 | --- | --- |
 | Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
 
+### Intuition (1)
+
+| Problem | Solution |
+| --- | --- |
+| Ask a Hundred Judges Ask 25 Bad Judges | [solution.py](intuition/ask-a-hundred-judges-ask-25-bad-judges/solution.py) |
+
 ## Regenerating this index
 
-\`INDEX.md\` is generated. After adding, removing or renaming a solution, run:
+`INDEX.md` is generated. After adding, removing or renaming a solution, run:
 
-\`\`\`bash
+```bash
 python3 scripts/build_index.py
-\`\`\`
+```
 
 The script reads the folders on disk, so a new file shows up in the right table as
 soon as it sits in the right folder. Titles come from the file names, difficulty
-from the \`leetcode/\` subfolder or the solution's own header, and the track from
-the \`hackerrank/\` subfolder. Only the standard library is used.
+from the `leetcode/` subfolder or the solution's own header, and the track from
+the `hackerrank/` subfolder. Only the standard library is used.
 
 ## Contributing
 
@@ -410,4 +418,3 @@ solution worth adding, open an issue or send a pull request.
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
-
