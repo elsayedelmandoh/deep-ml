@@ -218,8 +218,7 @@ def build():
         (f"Problem Solving in Python ({hr_counts['problem-solving-python']})", 3),
         (f"Problem Solving in C++ ({hr_counts['problem-solving-cpp']})", 3),
         (f"AI ({hr_counts['ai']})", 3),
-        (f"Deep-ML solutions ({deep_total + labs_total + math_total + intuition_total})", 2,
-         "Deep-ML solutions"),
+        (f"Deep-ML solutions ({PLATFORM['deep_ml']})", 2, "Deep-ML solutions"),
         (f"Problems ({deep_total})", 3),
         (f"Labs ({labs_total})", 3),
         (f"Math ({math_total})", 3),
@@ -407,7 +406,10 @@ files in their table.
     deep_intro = textwrap.fill(
         f"{deep_total} {deep_word}, {labs_total} {lab_word}, {math_total} {math_word} "
         f"and {intuition_total} {intuition_word} from Deep-ML, one folder each under "
-        "`problems/`, `labs/`, `math/` and `intuition/`.",
+        "`problems/`, `labs/`, `math/` and `intuition/`. That is "
+        f"{deep_total + labs_total + math_total + intuition_total} items on disk; the "
+        f"platform counts {PLATFORM['deep_ml']} solved, so the extra folder is kept as "
+        "a record and not counted.",
         width=80,
     )
     parts.append(f"""## Deep-ML solutions
