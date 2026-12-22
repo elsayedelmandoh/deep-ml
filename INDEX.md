@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 102 LeetCode, 87 HackerRank and 18 Deep-ML problems solved, 207 in all; the
-tables below list what is in this repository: 98 LeetCode solutions plus 4
-contest solutions, 88 HackerRank files and 16 Deep-ML problems plus 1 lab, 1
+count 102 LeetCode, 87 HackerRank and 20 Deep-ML problems solved, 209 in all;
+the tables below list what is in this repository: 98 LeetCode solutions plus 4
+contest solutions, 88 HackerRank files and 18 Deep-ML problems plus 2 labs, 1
 math problem and 1 intuition problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -24,9 +24,9 @@ always matches what is on disk.
   - [Problem Solving in Python (18)](#problem-solving-in-python-18)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (8)](#ai-8)
-- [Deep-ML solutions (18)](#deep-ml-solutions)
-  - [Problems (16)](#problems-16)
-  - [Labs (1)](#labs-1)
+- [Deep-ML solutions (20)](#deep-ml-solutions)
+  - [Problems (18)](#problems-18)
+  - [Labs (2)](#labs-2)
   - [Math (1)](#math-1)
   - [Intuition (1)](#intuition-1)
 - [Regenerating this index](#regenerating-this-index)
@@ -156,7 +156,7 @@ the contest was running.
 | 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
 | 100 | Same Tree | [100-same-tree.py](leetcode/easy/100-same-tree.py) |
 | 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
-| 118 | Pascal's Triangle | [118-pascals-triangle.py](leetcode/easy/118-pascals-triangle.py) |
+| 118 | Pascals Triangle | [118-pascals-triangle.py](leetcode/easy/118-pascals-triangle.py) |
 | 121 | Best Time to Buy and Sell Stock | [121-best-time-to-buy-and-sell-stock.py](leetcode/easy/121-best-time-to-buy-and-sell-stock.py) |
 | 125 | Valid Palindrome | [125-valid-palindrome.py](leetcode/easy/125-valid-palindrome.py) |
 | 136 | Single Number | [136-single-number.py](leetcode/easy/136-single-number.py) |
@@ -175,7 +175,7 @@ the contest was running.
 | 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
 | 1961 | Check If String Is a Prefix of Array | [1961-check-if-string-is-a-prefix-of-array.py](leetcode/easy/1961-check-if-string-is-a-prefix-of-array.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
-| 3545 | Minimum Deletions for At Most K Distinct Characters | [3545-minimum-deletions-for-at-most-k-distinct-characters.py](leetcode/easy/3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
+| 3545 | Minimum Deletions for at Most K Distinct Characters | [3545-minimum-deletions-for-at-most-k-distinct-characters.py](leetcode/easy/3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
 ### Medium (48)
@@ -361,12 +361,12 @@ the contest was running.
 
 ## Deep-ML solutions
 
-16 problems, 1 lab, 1 math problem and 1 intuition problem from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 19
-items on disk; the platform counts 18 solved, so the extra folder is kept as a
-record and not counted.
+18 problems, 2 labs, 1 math problem and 1 intuition problem from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 22
+items on disk; the platform counts 20 solved, so the extra folders are kept as
+records and not counted.
 
-### Problems (16)
+### Problems (18)
 
 | Problem | Solution |
 | --- | --- |
@@ -376,6 +376,7 @@ record and not counted.
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
 | Calculate Eigenvalues of a Matrix | [solution.py](problems/0006-calculate-eigenvalues-of-a-matrix/solution.py) |
 | Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
+| Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
 | Implement the Softsign Activation Function | [solution.py](problems/0100-implement-the-softsign-activation-function/solution.py) |
 | Linear Regression Using Gradient Descent | [solution.py](problems/0015-linear-regression-using-gradient-descent/solution.py) |
@@ -385,13 +386,15 @@ record and not counted.
 | Matrix Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
+| Sigmoid Activation Function Understanding | [solution.py](problems/0022-sigmoid-activation-function-understanding/solution.py) |
 | Transpose of a Matrix | [solution.py](problems/0002-transpose-of-a-matrix/solution.py) |
 
-### Labs (1)
+### Labs (2)
 
 | Problem | Solution |
 | --- | --- |
 | Best Node Classifier with 20 Labels Per Class | [solution.py](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class/solution.py) |
+| Fastest Cpu Gemm | [solution.py](labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm/solution.py) |
 
 ### Math (1)
 
