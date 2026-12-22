@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # this: a problem can be solved on the platform and stored here in two
 # languages, or not stored yet. Update these three numbers from the platforms
 # (LeetCode profile, HackerRank solved list, Deep-ML profile).
-PLATFORM = {"leetcode": 99, "hackerrank": 84, "deep_ml": 18}
+PLATFORM = {"leetcode": 102, "hackerrank": 87, "deep_ml": 20}
 
 LEETCODE_DIFFICULTIES = ["easy", "medium", "hard"]
 HACKERANK_TRACKS = [
@@ -408,8 +408,8 @@ files in their table.
         f"and {intuition_total} {intuition_word} from Deep-ML, one folder each under "
         "`problems/`, `labs/`, `math/` and `intuition/`. That is "
         f"{deep_total + labs_total + math_total + intuition_total} items on disk; the "
-        f"platform counts {PLATFORM['deep_ml']} solved, so the extra folder is kept as "
-        "a record and not counted.",
+        f"platform counts {PLATFORM['deep_ml']} solved, so the extra folders are kept "
+        "as records and not counted.",
         width=80,
     )
     parts.append(f"""## Deep-ML solutions
