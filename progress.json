@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:03:38.279Z",
+  "generated_at": "2026-12-22T04:19:41.686Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -245,6 +245,19 @@
       "last_pushed_at": "2026-12-21T04:03:37.478Z",
       "language": "python",
       "lines": 3
+    },
+    "lab:83139444-71ac-4336-b380-eb36f8427753": {
+      "kind": "lab",
+      "id": "83139444-71ac-4336-b380-eb36f8427753",
+      "title": "Fastest CPU GEMM",
+      "difficulty": "hard",
+      "category": "Compilers",
+      "url": "https://www.deep-ml.com/labs/83139444-71ac-4336-b380-eb36f8427753",
+      "path": "labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm",
+      "first_solved_at": "2026-12-22T04:19:40.393Z",
+      "last_pushed_at": "2026-12-22T04:19:40.393Z",
+      "language": "python",
+      "lines": 235
     }
   }
 }
