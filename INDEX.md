@@ -1,10 +1,10 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 105 LeetCode, 90 HackerRank and 20 Deep-ML problems solved, 215 in all;
+count 105 LeetCode, 90 HackerRank and 27 Deep-ML problems solved, 222 in all;
 the tables below list what is in this repository: 101 LeetCode solutions plus 4
-contest solutions, 91 HackerRank files and 18 Deep-ML problems plus 2 labs, 1
-math problem and 1 intuition problem. Each file is one complete solution.
+contest solutions, 91 HackerRank files and 20 Deep-ML problems plus 2 labs, 2
+math problems and 1 intuition problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -24,10 +24,10 @@ always matches what is on disk.
   - [Problem Solving in Python (19)](#problem-solving-in-python-19)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (9)](#ai-9)
-- [Deep-ML solutions (20)](#deep-ml-solutions)
-  - [Problems (18)](#problems-18)
+- [Deep-ML solutions (27)](#deep-ml-solutions)
+  - [Problems (20)](#problems-20)
   - [Labs (2)](#labs-2)
-  - [Math (1)](#math-1)
+  - [Math (2)](#math-2)
   - [Intuition (1)](#intuition-1)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
@@ -52,16 +52,16 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  39 files
+  easy/                  41 files
   medium/                48 files
-  hard/                  11 files
+  hard/                  12 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                53 files, HackerRank Python track
+  python/                54 files, HackerRank Python track
   problem-solving/
-    python/              18 files, algorithm problems in Python
+    python/              19 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    8 files, AI track
+  ai/                    9 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -367,12 +367,12 @@ the contest was running.
 
 ## Deep-ML solutions
 
-18 problems, 2 labs, 1 math problem and 1 intuition problem from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 22
-items on disk; the platform counts 20 solved, so the extra folders are kept as
-records and not counted.
+20 problems, 2 labs, 2 math problems and 1 intuition problem from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 25
+items on disk; the platform counts 27 solved, so 2 solved items are not in the
+repository yet.
 
-### Problems (18)
+### Problems (20)
 
 | Problem | Solution |
 | --- | --- |
@@ -382,6 +382,7 @@ records and not counted.
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
 | Calculate Eigenvalues of a Matrix | [solution.py](problems/0006-calculate-eigenvalues-of-a-matrix/solution.py) |
 | Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
+| Feature Scaling Implementation | [solution.py](problems/0016-feature-scaling-implementation/solution.py) |
 | Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
 | Implement the Softsign Activation Function | [solution.py](problems/0100-implement-the-softsign-activation-function/solution.py) |
@@ -393,6 +394,7 @@ records and not counted.
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
 | Sigmoid Activation Function Understanding | [solution.py](problems/0022-sigmoid-activation-function-understanding/solution.py) |
+| Softmax Activation Function Implementation | [solution.py](problems/0023-softmax-activation-function-implementation/solution.py) |
 | Transpose of a Matrix | [solution.py](problems/0002-transpose-of-a-matrix/solution.py) |
 
 ### Labs (2)
@@ -402,10 +404,11 @@ records and not counted.
 | Best Node Classifier with 20 Labels Per Class | [solution.py](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class/solution.py) |
 | Fastest Cpu Gemm | [solution.py](labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm/solution.py) |
 
-### Math (1)
+### Math (2)
 
 | Problem | Solution |
 | --- | --- |
+| Bayes Factor for a Fair Coin and the Bayesian Occam S Razor | [README.md](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor/README.md) |
 | Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
 
 ### Intuition (1)
