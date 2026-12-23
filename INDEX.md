@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 102 LeetCode, 87 HackerRank and 20 Deep-ML problems solved, 209 in all;
-the tables below list what is in this repository: 98 LeetCode solutions plus 4
-contest solutions, 88 HackerRank files and 18 Deep-ML problems plus 2 labs, 1
+count 105 LeetCode, 90 HackerRank and 20 Deep-ML problems solved, 215 in all;
+the tables below list what is in this repository: 101 LeetCode solutions plus 4
+contest solutions, 91 HackerRank files and 18 Deep-ML problems plus 2 labs, 1
 math problem and 1 intuition problem. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,16 +14,16 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (98)](#leetcode-solutions)
+- [LeetCode solutions (101)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (39)](#easy-39)
+  - [Easy (41)](#easy-41)
   - [Medium (48)](#medium-48)
-  - [Hard (11)](#hard-11)
-- [HackerRank solutions (88 files)](#hackerrank-solutions)
-  - [Python track (53)](#python-track-53)
-  - [Problem Solving in Python (18)](#problem-solving-in-python-18)
+  - [Hard (12)](#hard-12)
+- [HackerRank solutions (91 files)](#hackerrank-solutions)
+  - [Python track (54)](#python-track-54)
+  - [Problem Solving in Python (19)](#problem-solving-in-python-19)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (8)](#ai-8)
+  - [AI (9)](#ai-9)
 - [Deep-ML solutions (20)](#deep-ml-solutions)
   - [Problems (18)](#problems-18)
   - [Labs (2)](#labs-2)
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-98 solutions, split by the difficulty LeetCode lists for each problem.
+101 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (39)
+### Easy (41)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -175,7 +175,9 @@ the contest was running.
 | 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
 | 1961 | Check If String Is a Prefix of Array | [1961-check-if-string-is-a-prefix-of-array.py](leetcode/easy/1961-check-if-string-is-a-prefix-of-array.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
+| 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py](leetcode/easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) |
 | 3545 | Minimum Deletions for at Most K Distinct Characters | [3545-minimum-deletions-for-at-most-k-distinct-characters.py](leetcode/easy/3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
+| 3731 | Find Missing Elements | [3731-find-missing-elements.py](leetcode/easy/3731-find-missing-elements.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
 ### Medium (48)
@@ -231,7 +233,7 @@ the contest was running.
 | 4130 | Time Needed to Receive Candy | [4130-time-needed-to-receive-candy.py](leetcode/medium/4130-time-needed-to-receive-candy.py) |
 | 4131 | Decrypt the Message | [4131-decrypt-the-message.py](leetcode/medium/4131-decrypt-the-message.py) |
 
-### Hard (11)
+### Hard (12)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -243,15 +245,16 @@ the contest was running.
 | 2076 | Process Restricted Friend Requests | [2076-process-restricted-friend-requests.py](leetcode/hard/2076-process-restricted-friend-requests.py) |
 | 2088 | Count Fertile Pyramids in a Land | [2088-count-fertile-pyramids-in-a-land.py](leetcode/hard/2088-count-fertile-pyramids-in-a-land.py) |
 | 2097 | Valid Arrangement of Pairs | [2097-valid-arrangement-of-pairs.py](leetcode/hard/2097-valid-arrangement-of-pairs.py) |
+| 2262 | Total Appeal of a String | [2262-total-appeal-of-a-string.py](leetcode/hard/2262-total-appeal-of-a-string.py) |
 | 2301 | Match Substring After Replacement | [2301-match-substring-after-replacement.py](leetcode/hard/2301-match-substring-after-replacement.py) |
 | 2751 | Robot Collisions | [2751-robot-collisions.py](leetcode/hard/2751-robot-collisions.py) |
 | 3500 | Minimum Cost to Divide Array Into Subarrays | [3500-minimum-cost-to-divide-array-into-subarrays.py](leetcode/hard/3500-minimum-cost-to-divide-array-into-subarrays.py) |
 
 ## HackerRank solutions
 
-88 files, split by the track each problem comes from: 79 Python solutions and 9 older C++ ones, covering the 87 problems solved on the platform (four problems are kept in two languages).
+91 files, split by the track each problem comes from: 82 Python solutions and 9 older C++ ones, covering the 90 problems solved on the platform (four problems are kept in two languages).
 
-### Python track (53)
+### Python track (54)
 
 | Problem | Solution |
 | --- | --- |
@@ -262,6 +265,7 @@ the contest was running.
 | Collections Ordereddict | [collections-ordereddict.py](hackerrank/python/collections-ordereddict.py) |
 | Defaultdict Tutorial | [defaultdict-tutorial.py](hackerrank/python/defaultdict-tutorial.py) |
 | Designer Door Mat | [designer-door-mat.py](hackerrank/python/designer-door-mat.py) |
+| Exceptions | [exceptions.py](hackerrank/python/exceptions.py) |
 | Find a String | [find-a-string.py](hackerrank/python/find-a-string.py) |
 | Find Second Maximum Number in a List | [find-second-maximum-number-in-a-list.py](hackerrank/python/find-second-maximum-number-in-a-list.py) |
 | Finding the Percentage | [finding-the-percentage.py](hackerrank/python/finding-the-percentage.py) |
@@ -309,12 +313,13 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (18)
+### Problem Solving in Python (19)
 
 | Problem | Solution |
 | --- | --- |
 | Apple and Orange | [apple-and-orange.py](hackerrank/problem-solving/python/apple-and-orange.py) |
 | Between Two Sets | [between-two-sets.py](hackerrank/problem-solving/python/between-two-sets.py) |
+| Bon Appetit | [bon-appetit.py](hackerrank/problem-solving/python/bon-appetit.py) |
 | Breaking the Records | [breaking-the-records.py](hackerrank/problem-solving/python/breaking-the-records.py) |
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
@@ -346,10 +351,11 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (8)
+### AI (Python) (9)
 
 | Problem | Solution |
 | --- | --- |
+| Basic Probability Puzzles 1 | [basic-probability-puzzles-1.py](hackerrank/ai/basic-probability-puzzles-1.py) |
 | Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
 | Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
 | Nlp Compute the Cross Entropy | [nlp-compute-the-cross-entropy.py](hackerrank/ai/nlp-compute-the-cross-entropy.py) |
