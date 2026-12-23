@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:29:49.979Z",
+  "generated_at": "2026-12-23T04:31:37.130Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -295,6 +295,19 @@
       "path": "math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor",
       "first_solved_at": "2026-12-23T04:29:49.609Z",
       "last_pushed_at": "2026-12-23T04:29:49.609Z"
+    },
+    "problem:23": {
+      "kind": "problem",
+      "id": "23",
+      "title": "Softmax Activation Function Implementation ",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/23",
+      "path": "problems/0023-softmax-activation-function-implementation",
+      "first_solved_at": "2026-12-23T04:31:36.472Z",
+      "last_pushed_at": "2026-12-23T04:31:36.472Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
