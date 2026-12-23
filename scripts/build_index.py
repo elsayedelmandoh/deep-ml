@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # this: a problem can be solved on the platform and stored here in two
 # languages, or not stored yet. Update these three numbers from the platforms
 # (LeetCode profile, HackerRank solved list, Deep-ML profile).
-PLATFORM = {"leetcode": 102, "hackerrank": 87, "deep_ml": 20}
+PLATFORM = {"leetcode": 105, "hackerrank": 90, "deep_ml": 27}
 
 LEETCODE_DIFFICULTIES = ["easy", "medium", "hard"]
 HACKERANK_TRACKS = [
@@ -403,13 +403,28 @@ files in their table.
     lab_rows = [(title, link(path)) for title, path in labs]
     math_table_rows = [(title, link(path)) for title, path in math_rows]
     intuition_table_rows = [(title, link(path)) for title, path in intuition_rows]
+    deep_items = deep_total + labs_total + math_total + intuition_total
+    if deep_items > PLATFORM["deep_ml"]:
+        deep_gap = (
+            f"the platform counts {PLATFORM['deep_ml']} solved, so the extra folders "
+            "are kept as records and not counted."
+        )
+    elif deep_items < PLATFORM["deep_ml"]:
+        deep_gap = (
+            f"the platform counts {PLATFORM['deep_ml']} solved, so "
+            f"{PLATFORM['deep_ml'] - deep_items} solved items are not in the "
+            "repository yet."
+        )
+    else:
+        deep_gap = (
+            f"the platform counts {PLATFORM['deep_ml']} solved, the same as the "
+            "folders here."
+        )
     deep_intro = textwrap.fill(
         f"{deep_total} {deep_word}, {labs_total} {lab_word}, {math_total} {math_word} "
         f"and {intuition_total} {intuition_word} from Deep-ML, one folder each under "
-        "`problems/`, `labs/`, `math/` and `intuition/`. That is "
-        f"{deep_total + labs_total + math_total + intuition_total} items on disk; the "
-        f"platform counts {PLATFORM['deep_ml']} solved, so the extra folders are kept "
-        "as records and not counted.",
+        f"`problems/`, `labs/`, `math/` and `intuition/`. That is {deep_items} items on "
+        f"disk; {deep_gap}",
         width=80,
     )
     parts.append(f"""## Deep-ML solutions
