@@ -3,4 +3,5 @@ for _ in range(int(input())):
     try:
         print(int(a) // int(b))
     except Exception as e:
-        print("Error Code:", e)
+        msg = str(e).replace("division by zero", "integer division or modulo by zero")
+        print("Error Code:", msg)
