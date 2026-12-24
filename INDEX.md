@@ -3,8 +3,8 @@
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
 count 108 LeetCode, 93 HackerRank and 30 Deep-ML problems solved, 231 in all;
 the tables below list what is in this repository: 104 LeetCode solutions plus 4
-contest solutions, 94 HackerRank files and 20 Deep-ML problems plus 2 labs, 2
-math problems and 1 intuition problem. Each file is one complete solution.
+contest solutions, 94 HackerRank files and 22 Deep-ML problems plus 2 labs, 2
+math problems and 2 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -25,10 +25,10 @@ always matches what is on disk.
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (10)](#ai-10)
 - [Deep-ML solutions (30)](#deep-ml-solutions)
-  - [Problems (20)](#problems-20)
+  - [Problems (22)](#problems-22)
   - [Labs (2)](#labs-2)
   - [Math (2)](#math-2)
-  - [Intuition (1)](#intuition-1)
+  - [Intuition (2)](#intuition-2)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -373,12 +373,12 @@ the contest was running.
 
 ## Deep-ML solutions
 
-20 problems, 2 labs, 2 math problems and 1 intuition problem from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 25
-items on disk; the platform counts 30 solved, so 5 solved items are not in the
+22 problems, 2 labs, 2 math problems and 2 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 28
+items on disk; the platform counts 30 solved, so 2 solved items are not in the
 repository yet.
 
-### Problems (20)
+### Problems (22)
 
 | Problem | Solution |
 | --- | --- |
@@ -400,7 +400,9 @@ repository yet.
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
 | Sigmoid Activation Function Understanding | [solution.py](problems/0022-sigmoid-activation-function-understanding/solution.py) |
+| Single Neuron | [solution.py](problems/0024-single-neuron/solution.py) |
 | Softmax Activation Function Implementation | [solution.py](problems/0023-softmax-activation-function-implementation/solution.py) |
+| Transformation Matrix from Basis B to C | [solution.py](problems/0027-transformation-matrix-from-basis-b-to-c/solution.py) |
 | Transpose of a Matrix | [solution.py](problems/0002-transpose-of-a-matrix/solution.py) |
 
 ### Labs (2)
@@ -417,11 +419,12 @@ repository yet.
 | Bayes Factor for a Fair Coin and the Bayesian Occam S Razor | [README.md](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor/README.md) |
 | Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
 
-### Intuition (1)
+### Intuition (2)
 
 | Problem | Solution |
 | --- | --- |
 | Ask a Hundred Judges Ask 25 Bad Judges | [solution.py](intuition/ask-a-hundred-judges-ask-25-bad-judges/solution.py) |
+| Ask the Wrong Crowd Ask the Wrong Crowd | [solution.py](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd/solution.py) |
 
 ## Regenerating this index
 
