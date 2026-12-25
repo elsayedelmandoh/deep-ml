@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 108 LeetCode, 93 HackerRank and 30 Deep-ML problems solved, 231 in all;
-the tables below list what is in this repository: 104 LeetCode solutions plus 4
-contest solutions, 94 HackerRank files and 22 Deep-ML problems plus 2 labs, 2
+count 111 LeetCode, 96 HackerRank and 33 Deep-ML problems solved, 240 in all;
+the tables below list what is in this repository: 107 LeetCode solutions plus 4
+contest solutions, 97 HackerRank files and 22 Deep-ML problems plus 2 labs, 2
 math problems and 2 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,17 +14,17 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (104)](#leetcode-solutions)
+- [LeetCode solutions (107)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (41)](#easy-41)
-  - [Medium (51)](#medium-51)
+  - [Easy (43)](#easy-43)
+  - [Medium (52)](#medium-52)
   - [Hard (12)](#hard-12)
-- [HackerRank solutions (94 files)](#hackerrank-solutions)
-  - [Python track (55)](#python-track-55)
-  - [Problem Solving in Python (20)](#problem-solving-in-python-20)
+- [HackerRank solutions (97 files)](#hackerrank-solutions)
+  - [Python track (56)](#python-track-56)
+  - [Problem Solving in Python (21)](#problem-solving-in-python-21)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (10)](#ai-10)
-- [Deep-ML solutions (30)](#deep-ml-solutions)
+  - [AI (11)](#ai-11)
+- [Deep-ML solutions (33)](#deep-ml-solutions)
   - [Problems (22)](#problems-22)
   - [Labs (2)](#labs-2)
   - [Math (2)](#math-2)
@@ -52,16 +52,16 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  41 files
-  medium/                51 files
+  easy/                  43 files
+  medium/                52 files
   hard/                  12 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                55 files, HackerRank Python track
+  python/                56 files, HackerRank Python track
   problem-solving/
-    python/              20 files, algorithm problems in Python
+    python/              21 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    10 files, AI track
+  ai/                    11 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-104 solutions, split by the difficulty LeetCode lists for each problem.
+107 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (41)
+### Easy (43)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -154,7 +154,9 @@ the contest was running.
 | 70 | Climbing Stairs | [70-climbing-stairs.py](leetcode/easy/70-climbing-stairs.py) |
 | 83 | Remove Duplicates from Sorted List | [83-remove-duplicates-from-sorted-list.py](leetcode/easy/83-remove-duplicates-from-sorted-list.py) |
 | 88 | Merge Sorted Array | [88-merge-sorted-array.py](leetcode/easy/88-merge-sorted-array.py) |
+| 94 | Binary Tree Inorder Traversal | [94-binary-tree-inorder-traversal.py](leetcode/easy/94-binary-tree-inorder-traversal.py) |
 | 100 | Same Tree | [100-same-tree.py](leetcode/easy/100-same-tree.py) |
+| 101 | Symmetric Tree | [101-symmetric-tree.py](leetcode/easy/101-symmetric-tree.py) |
 | 112 | Path Sum | [112-path-sum.py](leetcode/easy/112-path-sum.py) |
 | 118 | Pascals Triangle | [118-pascals-triangle.py](leetcode/easy/118-pascals-triangle.py) |
 | 121 | Best Time to Buy and Sell Stock | [121-best-time-to-buy-and-sell-stock.py](leetcode/easy/121-best-time-to-buy-and-sell-stock.py) |
@@ -180,7 +182,7 @@ the contest was running.
 | 3731 | Find Missing Elements | [3731-find-missing-elements.py](leetcode/easy/3731-find-missing-elements.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 
-### Medium (51)
+### Medium (52)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -205,6 +207,7 @@ the contest was running.
 | 347 | Top K Frequent Elements | [347-top-k-frequent-elements.py](leetcode/medium/347-top-k-frequent-elements.py) |
 | 378 | Kth Smallest Element in a Sorted Matrix | [378-kth-smallest-element-in-a-sorted-matrix.py](leetcode/medium/378-kth-smallest-element-in-a-sorted-matrix.py) |
 | 633 | Sum of Square Numbers | [633-sum-of-square-numbers.py](leetcode/medium/633-sum-of-square-numbers.py) |
+| 672 | Bulb Switcher II | [672-bulb-switcher-ii.py](leetcode/medium/672-bulb-switcher-ii.py) |
 | 720 | Longest Word in Dictionary | [720-longest-word-in-dictionary.py](leetcode/medium/720-longest-word-in-dictionary.py) |
 | 729 | My Calendar I | [729-my-calendar-i.py](leetcode/medium/729-my-calendar-i.py) |
 | 826 | Most Profit Assigning Work | [826-most-profit-assigning-work.py](leetcode/medium/826-most-profit-assigning-work.py) |
@@ -255,9 +258,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-94 files, split by the track each problem comes from: 85 Python solutions and 9 older C++ ones, covering the 93 problems solved on the platform (four problems are kept in two languages).
+97 files, split by the track each problem comes from: 88 Python solutions and 9 older C++ ones, covering the 96 problems solved on the platform (four problems are kept in two languages).
 
-### Python track (55)
+### Python track (56)
 
 | Problem | Solution |
 | --- | --- |
@@ -293,6 +296,7 @@ the contest was running.
 | Py Set Discard Remove Pop | [py-set-discard-remove-pop.py](hackerrank/python/py-set-discard-remove-pop.py) |
 | Py Set Intersection Operation | [py-set-intersection-operation.py](hackerrank/python/py-set-intersection-operation.py) |
 | Py Set Mutations | [py-set-mutations.py](hackerrank/python/py-set-mutations.py) |
+| Py Set Symmetric Difference Operation | [py-set-symmetric-difference-operation.py](hackerrank/python/py-set-symmetric-difference-operation.py) |
 | Python Arithmetic Operators | [python-arithmetic-operators.py](hackerrank/python/python-arithmetic-operators.py) |
 | Python Division | [python-division.py](hackerrank/python/python-division.py) |
 | Python Eval | [python-eval.py](hackerrank/python/python-eval.py) |
@@ -317,7 +321,7 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (20)
+### Problem Solving in Python (21)
 
 | Problem | Solution |
 | --- | --- |
@@ -339,6 +343,7 @@ the contest was running.
 | One Week Preparation Kit Plus Minus | [one-week-preparation-kit-plus-minus.py](hackerrank/problem-solving/python/one-week-preparation-kit-plus-minus.py) |
 | One Week Preparation Kit Time Conversion | [one-week-preparation-kit-time-conversion.py](hackerrank/problem-solving/python/one-week-preparation-kit-time-conversion.py) |
 | Simple Array Sum | [simple-array-sum.py](hackerrank/problem-solving/python/simple-array-sum.py) |
+| Sock Merchant | [sock-merchant.py](hackerrank/problem-solving/python/sock-merchant.py) |
 | The Birthday Bar | [the-birthday-bar.py](hackerrank/problem-solving/python/the-birthday-bar.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
@@ -356,12 +361,13 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (10)
+### AI (Python) (11)
 
 | Problem | Solution |
 | --- | --- |
 | Basic Probability Puzzles 1 | [basic-probability-puzzles-1.py](hackerrank/ai/basic-probability-puzzles-1.py) |
 | Basic Probability Puzzles 2 | [basic-probability-puzzles-2.py](hackerrank/ai/basic-probability-puzzles-2.py) |
+| Basic Probability Puzzles 3 | [basic-probability-puzzles-3.py](hackerrank/ai/basic-probability-puzzles-3.py) |
 | Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
 | Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
 | Nlp Compute the Cross Entropy | [nlp-compute-the-cross-entropy.py](hackerrank/ai/nlp-compute-the-cross-entropy.py) |
@@ -375,7 +381,7 @@ the contest was running.
 
 22 problems, 2 labs, 2 math problems and 2 intuition problems from Deep-ML, one
 folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 28
-items on disk; the platform counts 30 solved, so 2 solved items are not in the
+items on disk; the platform counts 33 solved, so 5 solved items are not in the
 repository yet.
 
 ### Problems (22)
