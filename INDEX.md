@@ -3,7 +3,7 @@
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
 count 111 LeetCode, 96 HackerRank and 33 Deep-ML problems solved, 240 in all;
 the tables below list what is in this repository: 107 LeetCode solutions plus 4
-contest solutions, 97 HackerRank files and 22 Deep-ML problems plus 2 labs, 2
+contest solutions, 97 HackerRank files and 25 Deep-ML problems plus 2 labs, 2
 math problems and 2 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -25,7 +25,7 @@ always matches what is on disk.
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (11)](#ai-11)
 - [Deep-ML solutions (33)](#deep-ml-solutions)
-  - [Problems (22)](#problems-22)
+  - [Problems (25)](#problems-25)
   - [Labs (2)](#labs-2)
   - [Math (2)](#math-2)
   - [Intuition (2)](#intuition-2)
@@ -379,12 +379,12 @@ the contest was running.
 
 ## Deep-ML solutions
 
-22 problems, 2 labs, 2 math problems and 2 intuition problems from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 28
-items on disk; the platform counts 33 solved, so 5 solved items are not in the
+25 problems, 2 labs, 2 math problems and 2 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 31
+items on disk; the platform counts 33 solved, so 2 solved items are not in the
 repository yet.
 
-### Problems (22)
+### Problems (25)
 
 | Problem | Solution |
 | --- | --- |
@@ -403,6 +403,9 @@ repository yet.
 | Matrix Times Matrix | [solution.py](problems/0009-matrix-times-matrix/solution.py) |
 | Matrix Transformation | [solution.py](problems/0007-matrix-transformation/solution.py) |
 | Matrix Vector Dot Product | [solution.py](problems/0001-matrix-vector-dot-product/solution.py) |
+| One Hot Encoding of Nominal Values | [solution.py](problems/0034-one-hot-encoding-of-nominal-values/solution.py) |
+| Quaternion Slerp Interpolation | [solution.py](problems/1212-quaternion-slerp-interpolation/solution.py) |
+| Random Shuffle of Dataset | [solution.py](problems/0029-random-shuffle-of-dataset/solution.py) |
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
 | Sigmoid Activation Function Understanding | [solution.py](problems/0022-sigmoid-activation-function-understanding/solution.py) |
