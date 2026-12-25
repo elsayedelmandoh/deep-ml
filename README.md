@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**29** solved · 23 problems · 2 labs · 2 math · 2 intuition
+**30** solved · 24 problems · 2 labs · 2 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement TF-IDF (Term Frequency-Inverse Document Frequency)](https://www.deep-ml.com/problems/60) | medium | 2026-12-18 | [solution](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-20 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-12-20 | [solution](problems/0007-matrix-transformation) |
+| [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-12-25 | [solution](problems/1212-quaternion-slerp-interpolation) |
 
 ## Labs
 
