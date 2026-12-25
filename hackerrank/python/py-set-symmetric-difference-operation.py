@@ -7,9 +7,9 @@ def main():
         return
     it = iter(data)
     n = int(next(it))
-    english = {next(it) for _ in range(n)}
+    english = {int(next(it)) for _ in range(n)}
     b = int(next(it))
-    french = {next(it) for _ in range(b)}
+    french = {int(next(it)) for _ in range(b)}
     print(len(english ^ french))
 
 
