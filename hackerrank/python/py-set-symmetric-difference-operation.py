@@ -1,17 +1,5 @@
-import sys
-
-
-def main():
-    data = sys.stdin.read().strip().split()
-    if not data:
-        return
-    it = iter(data)
-    n = int(next(it))
-    english = {int(next(it)) for _ in range(n)}
-    b = int(next(it))
-    french = {int(next(it)) for _ in range(b)}
-    print(len(english ^ french))
-
-
-if __name__ == "__main__":
-    main()
+n = int(input())
+english = set(map(int, input().split()))
+b = int(input())
+french = set(map(int, input().split()))
+print(len(english.symmetric_difference(french)))
