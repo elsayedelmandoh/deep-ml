@@ -1,18 +1,19 @@
 """Correlation and Regression Lines - A Quick Recap #2
 HackerRank - AI (Statistics and Machine Learning), Medium
 
-Correlation between Physics (X) and History (Y) scores is 0.8; both
-means are 70 and the standard deviations are 12 (Physics) and 15
-(History). Print the regression line of Y on X as Y=a+bX with a and b
-rounded to two decimal places and no spaces.
+Given Physics and History scores for ten students, print the slope of
+the regression line with Physics as the independent variable, rounded
+to three decimal places.
 
-Approach: b = r * sd_y / sd_x = 0.8 * 15 / 12 = 1.00 and
-a = mean_y - b * mean_x = 70 - 70 = 0.00.
+Approach: slope = covariance(x, y) / variance(x), computed directly
+from the two score lists.
 """
 
-r = 0.8
-mean_x = mean_y = 70
-sd_x, sd_y = 12, 15
-b = r * sd_y / sd_x
-a = mean_y - b * mean_x
-print(f"Y={a:.2f}+{b:.2f}X")
+physics = [15, 12, 8, 8, 7, 7, 7, 6, 5, 3]
+history = [10, 25, 17, 11, 13, 17, 20, 13, 9, 15]
+mean_x = sum(physics) / len(physics)
+mean_y = sum(history) / len(history)
+slope = sum((x - mean_x) * (y - mean_y) for x, y in zip(physics, history)) / sum(
+    (x - mean_x) ** 2 for x in physics
+)
+print(f"{slope:.3f}")
