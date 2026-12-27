@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 117 LeetCode, 102 HackerRank and 39 Deep-ML problems solved, 258 in all;
+count 117 LeetCode, 102 HackerRank and 40 Deep-ML problems solved, 259 in all;
 the tables below list what is in this repository: 113 LeetCode solutions plus 4
-contest solutions, 103 HackerRank files and 25 Deep-ML problems plus 2 labs, 2
+contest solutions, 103 HackerRank files and 29 Deep-ML problems plus 3 labs, 3
 math problems and 2 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -24,10 +24,10 @@ always matches what is on disk.
   - [Problem Solving in Python (23)](#problem-solving-in-python-23)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (13)](#ai-13)
-- [Deep-ML solutions (39)](#deep-ml-solutions)
-  - [Problems (25)](#problems-25)
-  - [Labs (2)](#labs-2)
-  - [Math (2)](#math-2)
+- [Deep-ML solutions (40)](#deep-ml-solutions)
+  - [Problems (29)](#problems-29)
+  - [Labs (3)](#labs-3)
+  - [Math (3)](#math-3)
   - [Intuition (2)](#intuition-2)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
@@ -391,12 +391,12 @@ the contest was running.
 
 ## Deep-ML solutions
 
-25 problems, 2 labs, 2 math problems and 2 intuition problems from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 31
-items on disk; the platform counts 39 solved, so 8 solved items are not in the
+29 problems, 3 labs, 3 math problems and 2 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 37
+items on disk; the platform counts 40 solved, so 3 solved items are not in the
 repository yet.
 
-### Problems (25)
+### Problems (29)
 
 | Problem | Solution |
 | --- | --- |
@@ -406,6 +406,8 @@ repository yet.
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
 | Calculate Eigenvalues of a Matrix | [solution.py](problems/0006-calculate-eigenvalues-of-a-matrix/solution.py) |
 | Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
+| Convert Vector to Diagonal Matrix | [solution.py](problems/0035-convert-vector-to-diagonal-matrix/solution.py) |
+| Determinant of a 4 X4 Matrix Using Laplace S Expansion Hard | [solution.py](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard/solution.py) |
 | Feature Scaling Implementation | [solution.py](problems/0016-feature-scaling-implementation/solution.py) |
 | Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
@@ -422,23 +424,27 @@ repository yet.
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
 | Sigmoid Activation Function Understanding | [solution.py](problems/0022-sigmoid-activation-function-understanding/solution.py) |
 | Single Neuron | [solution.py](problems/0024-single-neuron/solution.py) |
+| Singular Value Decomposition Svd of 2 X2 Matrix | [solution.py](problems/0012-singular-value-decomposition-svd-of-2x2-matrix/solution.py) |
 | Softmax Activation Function Implementation | [solution.py](problems/0023-softmax-activation-function-implementation/solution.py) |
+| Solve Linear Equations Using Jacobi Method | [solution.py](problems/0011-solve-linear-equations-using-jacobi-method/solution.py) |
 | Transformation Matrix from Basis B to C | [solution.py](problems/0027-transformation-matrix-from-basis-b-to-c/solution.py) |
 | Transpose of a Matrix | [solution.py](problems/0002-transpose-of-a-matrix/solution.py) |
 
-### Labs (2)
+### Labs (3)
 
 | Problem | Solution |
 | --- | --- |
 | Best Node Classifier with 20 Labels Per Class | [solution.py](labs/80ecfc34-f1fb-4216-8dd0-a9c24d764e02-best-node-classifier-with-20-labels-per-class/solution.py) |
 | Fastest Cpu Gemm | [solution.py](labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm/solution.py) |
+| Mnist Design Your Own Tinygrad Optimizer | [solution.py](labs/0032-mnist-design-your-own-tinygrad-optimizer/solution.py) |
 
-### Math (2)
+### Math (3)
 
 | Problem | Solution |
 | --- | --- |
 | Bayes Factor for a Fair Coin and the Bayesian Occam S Razor | [README.md](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor/README.md) |
 | Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
+| Yarn Which Rope Frequencies to Stretch and by How Much | [README.md](math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much/README.md) |
 
 ### Intuition (2)
 
