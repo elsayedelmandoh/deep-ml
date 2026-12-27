@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 27 problems · 3 labs · 2 math · 2 intuition
+**35** solved · 27 problems · 3 labs · 3 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Bayes Factor for a Fair Coin and the Bayesian Occam's Razor](https://www.deep-ml.com/math-problems/395) | medium | 2026-12-23 | [solution](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor) |
 | [Inverting a Classifier: the Langevin Update under a Gaussian Prior](https://www.deep-ml.com/math-problems/481) | hard | 2026-12-19 | [solution](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior) |
+| [YaRN: Which RoPE Frequencies to Stretch, and by How Much](https://www.deep-ml.com/math-problems/339) | hard | 2026-12-27 | [solution](math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much) |
 
 ## Intuition
 
