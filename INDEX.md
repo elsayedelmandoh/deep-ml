@@ -1,7 +1,7 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 117 LeetCode, 102 HackerRank and 40 Deep-ML problems solved, 259 in all;
+count 117 LeetCode, 102 HackerRank and 39 Deep-ML problems solved, 258 in all;
 the tables below list what is in this repository: 113 LeetCode solutions plus 4
 contest solutions, 103 HackerRank files and 29 Deep-ML problems plus 3 labs, 3
 math problems and 2 intuition problems. Each file is one complete solution.
@@ -24,7 +24,7 @@ always matches what is on disk.
   - [Problem Solving in Python (23)](#problem-solving-in-python-23)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (13)](#ai-13)
-- [Deep-ML solutions (40)](#deep-ml-solutions)
+- [Deep-ML solutions (39)](#deep-ml-solutions)
   - [Problems (29)](#problems-29)
   - [Labs (3)](#labs-3)
   - [Math (3)](#math-3)
@@ -393,7 +393,7 @@ the contest was running.
 
 29 problems, 3 labs, 3 math problems and 2 intuition problems from Deep-ML, one
 folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 37
-items on disk; the platform counts 40 solved, so 3 solved items are not in the
+items on disk; the platform counts 39 solved, so 2 solved items are not in the
 repository yet.
 
 ### Problems (29)
