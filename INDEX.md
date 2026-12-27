@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 114 LeetCode, 99 HackerRank and 36 Deep-ML problems solved, 249 in all;
-the tables below list what is in this repository: 110 LeetCode solutions plus 4
-contest solutions, 100 HackerRank files and 25 Deep-ML problems plus 2 labs, 2
+count 117 LeetCode, 102 HackerRank and 39 Deep-ML problems solved, 258 in all;
+the tables below list what is in this repository: 113 LeetCode solutions plus 4
+contest solutions, 103 HackerRank files and 25 Deep-ML problems plus 2 labs, 2
 math problems and 2 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,17 +14,17 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (110)](#leetcode-solutions)
+- [LeetCode solutions (113)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (44)](#easy-44)
-  - [Medium (54)](#medium-54)
+  - [Easy (45)](#easy-45)
+  - [Medium (56)](#medium-56)
   - [Hard (12)](#hard-12)
-- [HackerRank solutions (100 files)](#hackerrank-solutions)
-  - [Python track (57)](#python-track-57)
-  - [Problem Solving in Python (22)](#problem-solving-in-python-22)
+- [HackerRank solutions (103 files)](#hackerrank-solutions)
+  - [Python track (58)](#python-track-58)
+  - [Problem Solving in Python (23)](#problem-solving-in-python-23)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (12)](#ai-12)
-- [Deep-ML solutions (36)](#deep-ml-solutions)
+  - [AI (13)](#ai-13)
+- [Deep-ML solutions (39)](#deep-ml-solutions)
   - [Problems (25)](#problems-25)
   - [Labs (2)](#labs-2)
   - [Math (2)](#math-2)
@@ -52,16 +52,16 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  44 files
-  medium/                54 files
+  easy/                  45 files
+  medium/                56 files
   hard/                  12 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                57 files, HackerRank Python track
+  python/                58 files, HackerRank Python track
   problem-solving/
-    python/              22 files, algorithm problems in Python
+    python/              23 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    12 files, AI track
+  ai/                    13 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-110 solutions, split by the difficulty LeetCode lists for each problem.
+113 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (44)
+### Easy (45)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -182,8 +182,9 @@ the contest was running.
 | 3731 | Find Missing Elements | [3731-find-missing-elements.py](leetcode/easy/3731-find-missing-elements.py) |
 | 3842 | Toggle Light Bulbs | [3842-toggle-light-bulbs.py](leetcode/easy/3842-toggle-light-bulbs.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
+| 3894 | Traffic Signal Color | [3894-traffic-signal-color.py](leetcode/easy/3894-traffic-signal-color.py) |
 
-### Medium (54)
+### Medium (56)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -194,7 +195,9 @@ the contest was running.
 | 7 | Reverse Integer | [7-reverse-integer.py](leetcode/medium/7-reverse-integer.py) |
 | 8 | String to Integer Atoi | [8-string-to-integer-atoi.py](leetcode/medium/8-string-to-integer-atoi.py) |
 | 11 | Container with Most Water | [11-container-with-most-water.py](leetcode/medium/11-container-with-most-water.py) |
+| 12 | Integer to Roman | [12-integer-to-roman.py](leetcode/medium/12-integer-to-roman.py) |
 | 15 | 3 Sum | [15-3sum.py](leetcode/medium/15-3sum.py) |
+| 16 | 3 Sum Closest | [16-3sum-closest.py](leetcode/medium/16-3sum-closest.py) |
 | 48 | Rotate Image | [48-rotate-image.py](leetcode/medium/48-rotate-image.py) |
 | 49 | Group Anagrams | [49-group-anagrams.py](leetcode/medium/49-group-anagrams.py) |
 | 56 | Merge Intervals | [56-merge-intervals.py](leetcode/medium/56-merge-intervals.py) |
@@ -261,9 +264,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-100 files, split by the track each problem comes from: 91 Python solutions and 9 older C++ ones, covering the 99 problems solved on the platform (four problems are kept in two languages).
+103 files, split by the track each problem comes from: 94 Python solutions and 9 older C++ ones, covering the 102 problems solved on the platform (four problems are kept in two languages).
 
-### Python track (57)
+### Python track (58)
 
 | Problem | Solution |
 | --- | --- |
@@ -288,6 +291,7 @@ the contest was running.
 | List Comprehensions | [list-comprehensions.py](hackerrank/python/list-comprehensions.py) |
 | Merge the Tools | [merge-the-tools.py](hackerrank/python/merge-the-tools.py) |
 | Nested List | [nested-list.py](hackerrank/python/nested-list.py) |
+| No Idea | [no-idea.py](hackerrank/python/no-idea.py) |
 | Np Dot and Cross | [np-dot-and-cross.py](hackerrank/python/np-dot-and-cross.py) |
 | Polar Coordinates | [polar-coordinates.py](hackerrank/python/polar-coordinates.py) |
 | Py Collections Deque | [py-collections-deque.py](hackerrank/python/py-collections-deque.py) |
@@ -325,7 +329,7 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (22)
+### Problem Solving in Python (23)
 
 | Problem | Solution |
 | --- | --- |
@@ -338,6 +342,7 @@ the contest was running.
 | Day of the Programmer | [day-of-the-programmer.py](hackerrank/problem-solving/python/day-of-the-programmer.py) |
 | Divisible Sum Pairs | [divisible-sum-pairs.py](hackerrank/problem-solving/python/divisible-sum-pairs.py) |
 | Drawing Book | [drawing-book.py](hackerrank/problem-solving/python/drawing-book.py) |
+| Electronics Shop | [electronics-shop.py](hackerrank/problem-solving/python/electronics-shop.py) |
 | Grading | [grading.py](hackerrank/problem-solving/python/grading.py) |
 | Migratory Birds | [migratory-birds.py](hackerrank/problem-solving/python/migratory-birds.py) |
 | Number Line Jumps | [number-line-jumps.py](hackerrank/problem-solving/python/number-line-jumps.py) |
@@ -366,7 +371,7 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (12)
+### AI (Python) (13)
 
 | Problem | Solution |
 | --- | --- |
@@ -374,6 +379,7 @@ the contest was running.
 | Basic Probability Puzzles 2 | [basic-probability-puzzles-2.py](hackerrank/ai/basic-probability-puzzles-2.py) |
 | Basic Probability Puzzles 3 | [basic-probability-puzzles-3.py](hackerrank/ai/basic-probability-puzzles-3.py) |
 | Correlation and Regression Lines a Quick Recap 2 | [correlation-and-regression-lines-a-quick-recap-2.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-2.py) |
+| Correlation and Regression Lines a Quick Recap 3 | [correlation-and-regression-lines-a-quick-recap-3.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-3.py) |
 | Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
 | Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
 | Nlp Compute the Cross Entropy | [nlp-compute-the-cross-entropy.py](hackerrank/ai/nlp-compute-the-cross-entropy.py) |
@@ -387,7 +393,7 @@ the contest was running.
 
 25 problems, 2 labs, 2 math problems and 2 intuition problems from Deep-ML, one
 folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 31
-items on disk; the platform counts 36 solved, so 5 solved items are not in the
+items on disk; the platform counts 39 solved, so 8 solved items are not in the
 repository yet.
 
 ### Problems (25)
