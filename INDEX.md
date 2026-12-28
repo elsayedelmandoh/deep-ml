@@ -1,10 +1,10 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 117 LeetCode, 102 HackerRank and 40 Deep-ML problems solved, 259 in all;
-the tables below list what is in this repository: 113 LeetCode solutions plus 4
-contest solutions, 103 HackerRank files and 29 Deep-ML problems plus 3 labs, 3
-math problems and 2 intuition problems. Each file is one complete solution.
+count 120 LeetCode, 105 HackerRank and 41 Deep-ML problems solved, 266 in all;
+the tables below list what is in this repository: 116 LeetCode solutions plus 4
+contest solutions, 106 HackerRank files and 31 Deep-ML problems plus 3 labs, 3
+math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
 always matches what is on disk.
@@ -14,21 +14,21 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (113)](#leetcode-solutions)
+- [LeetCode solutions (116)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
   - [Easy (45)](#easy-45)
-  - [Medium (56)](#medium-56)
+  - [Medium (59)](#medium-59)
   - [Hard (12)](#hard-12)
-- [HackerRank solutions (103 files)](#hackerrank-solutions)
-  - [Python track (58)](#python-track-58)
-  - [Problem Solving in Python (23)](#problem-solving-in-python-23)
+- [HackerRank solutions (106 files)](#hackerrank-solutions)
+  - [Python track (59)](#python-track-59)
+  - [Problem Solving in Python (24)](#problem-solving-in-python-24)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (13)](#ai-13)
-- [Deep-ML solutions (40)](#deep-ml-solutions)
-  - [Problems (29)](#problems-29)
+  - [AI (14)](#ai-14)
+- [Deep-ML solutions (41)](#deep-ml-solutions)
+  - [Problems (31)](#problems-31)
   - [Labs (3)](#labs-3)
   - [Math (3)](#math-3)
-  - [Intuition (2)](#intuition-2)
+  - [Intuition (3)](#intuition-3)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
 - [Author](#author)
@@ -53,15 +53,15 @@ different approach.
 ```text
 leetcode/
   easy/                  45 files
-  medium/                56 files
+  medium/                59 files
   hard/                  12 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                58 files, HackerRank Python track
+  python/                59 files, HackerRank Python track
   problem-solving/
-    python/              23 files, algorithm problems in Python
+    python/              24 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    13 files, AI track
+  ai/                    14 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-113 solutions, split by the difficulty LeetCode lists for each problem.
+116 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -184,7 +184,7 @@ the contest was running.
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 | 3894 | Traffic Signal Color | [3894-traffic-signal-color.py](leetcode/easy/3894-traffic-signal-color.py) |
 
-### Medium (56)
+### Medium (59)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -198,6 +198,8 @@ the contest was running.
 | 12 | Integer to Roman | [12-integer-to-roman.py](leetcode/medium/12-integer-to-roman.py) |
 | 15 | 3 Sum | [15-3sum.py](leetcode/medium/15-3sum.py) |
 | 16 | 3 Sum Closest | [16-3sum-closest.py](leetcode/medium/16-3sum-closest.py) |
+| 17 | Letter Combinations of a Phone Number | [17-letter-combinations-of-a-phone-number.py](leetcode/medium/17-letter-combinations-of-a-phone-number.py) |
+| 22 | Generate Parentheses | [22-generate-parentheses.py](leetcode/medium/22-generate-parentheses.py) |
 | 48 | Rotate Image | [48-rotate-image.py](leetcode/medium/48-rotate-image.py) |
 | 49 | Group Anagrams | [49-group-anagrams.py](leetcode/medium/49-group-anagrams.py) |
 | 56 | Merge Intervals | [56-merge-intervals.py](leetcode/medium/56-merge-intervals.py) |
@@ -241,6 +243,7 @@ the contest was running.
 | 3732 | Maximum Product of Three Elements After One Replacement | [3732-maximum-product-of-three-elements-after-one-replacement.py](leetcode/medium/3732-maximum-product-of-three-elements-after-one-replacement.py) |
 | 3738 | Longest Non Decreasing Subarray After Replacing at Most One Element | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py](leetcode/medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) |
 | 3872 | Longest Arithmetic Sequence After Changing at Most One Element | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py](leetcode/medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) |
+| 3964 | Minimum Lights to Illuminate a Road | [3964-minimum-lights-to-illuminate-a-road.py](leetcode/medium/3964-minimum-lights-to-illuminate-a-road.py) |
 | 3983 | Subsequence After One Replacement | [3983-subsequence-after-one-replacement.py](leetcode/medium/3983-subsequence-after-one-replacement.py) |
 | 4130 | Time Needed to Receive Candy | [4130-time-needed-to-receive-candy.py](leetcode/medium/4130-time-needed-to-receive-candy.py) |
 | 4131 | Decrypt the Message | [4131-decrypt-the-message.py](leetcode/medium/4131-decrypt-the-message.py) |
@@ -264,9 +267,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-103 files, split by the track each problem comes from: 94 Python solutions and 9 older C++ ones, covering the 102 problems solved on the platform (four problems are kept in two languages).
+106 files, split by the track each problem comes from: 97 Python solutions and 9 older C++ ones, covering the 105 problems solved on the platform (four problems are kept in two languages).
 
-### Python track (58)
+### Python track (59)
 
 | Problem | Solution |
 | --- | --- |
@@ -327,9 +330,10 @@ the contest was running.
 | The Minion Game | [the-minion-game.py](hackerrank/python/the-minion-game.py) |
 | Time Delta | [time-delta.py](hackerrank/python/time-delta.py) |
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
+| Word Order | [word-order.py](hackerrank/python/word-order.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (23)
+### Problem Solving in Python (24)
 
 | Problem | Solution |
 | --- | --- |
@@ -337,6 +341,7 @@ the contest was running.
 | Between Two Sets | [between-two-sets.py](hackerrank/problem-solving/python/between-two-sets.py) |
 | Bon Appetit | [bon-appetit.py](hackerrank/problem-solving/python/bon-appetit.py) |
 | Breaking the Records | [breaking-the-records.py](hackerrank/problem-solving/python/breaking-the-records.py) |
+| Cats and a Mouse | [cats-and-a-mouse.py](hackerrank/problem-solving/python/cats-and-a-mouse.py) |
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Day of the Programmer | [day-of-the-programmer.py](hackerrank/problem-solving/python/day-of-the-programmer.py) |
@@ -371,13 +376,14 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (13)
+### AI (Python) (14)
 
 | Problem | Solution |
 | --- | --- |
 | Basic Probability Puzzles 1 | [basic-probability-puzzles-1.py](hackerrank/ai/basic-probability-puzzles-1.py) |
 | Basic Probability Puzzles 2 | [basic-probability-puzzles-2.py](hackerrank/ai/basic-probability-puzzles-2.py) |
 | Basic Probability Puzzles 3 | [basic-probability-puzzles-3.py](hackerrank/ai/basic-probability-puzzles-3.py) |
+| Correlation and Regression Lines 4 | [correlation-and-regression-lines-4.py](hackerrank/ai/correlation-and-regression-lines-4.py) |
 | Correlation and Regression Lines a Quick Recap 2 | [correlation-and-regression-lines-a-quick-recap-2.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-2.py) |
 | Correlation and Regression Lines a Quick Recap 3 | [correlation-and-regression-lines-a-quick-recap-3.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-3.py) |
 | Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
@@ -391,18 +397,19 @@ the contest was running.
 
 ## Deep-ML solutions
 
-29 problems, 3 labs, 3 math problems and 2 intuition problems from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 37
-items on disk; the platform counts 40 solved, so 3 solved items are not in the
+31 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 40
+items on disk; the platform counts 41 solved, so 1 solved items are not in the
 repository yet.
 
-### Problems (29)
+### Problems (31)
 
 | Problem | Solution |
 | --- | --- |
 | Aspect Ratio Preserving Image Tiling for Vision Transformers | [solution.py](problems/0793-aspect-ratio-preserving-image-tiling-for-vision-transformers/solution.py) |
 | Batch Iterator for Dataset | [solution.py](problems/0030-batch-iterator-for-dataset/solution.py) |
 | Calculate 2 X2 Matrix Inverse | [solution.py](problems/0008-calculate-2x2-matrix-inverse/solution.py) |
+| Calculate Accuracy Score | [solution.py](problems/0036-calculate-accuracy-score/solution.py) |
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
 | Calculate Eigenvalues of a Matrix | [solution.py](problems/0006-calculate-eigenvalues-of-a-matrix/solution.py) |
 | Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
@@ -412,6 +419,7 @@ repository yet.
 | Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
 | Implement the Softsign Activation Function | [solution.py](problems/0100-implement-the-softsign-activation-function/solution.py) |
+| Implementation of Log Softmax Function | [solution.py](problems/0039-implementation-of-log-softmax-function/solution.py) |
 | Linear Regression Using Gradient Descent | [solution.py](problems/0015-linear-regression-using-gradient-descent/solution.py) |
 | Linear Regression Using Normal Equation | [solution.py](problems/0014-linear-regression-using-normal-equation/solution.py) |
 | Matrix Times Matrix | [solution.py](problems/0009-matrix-times-matrix/solution.py) |
@@ -446,12 +454,13 @@ repository yet.
 | Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
 | Yarn Which Rope Frequencies to Stretch and by How Much | [README.md](math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much/README.md) |
 
-### Intuition (2)
+### Intuition (3)
 
 | Problem | Solution |
 | --- | --- |
 | Ask a Hundred Judges Ask 25 Bad Judges | [solution.py](intuition/ask-a-hundred-judges-ask-25-bad-judges/solution.py) |
 | Ask the Wrong Crowd Ask the Wrong Crowd | [solution.py](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd/solution.py) |
+| At Least One Right at Least One Right | [solution.py](intuition/at-least-one-right-at-least-one-right/solution.py) |
 
 ## Regenerating this index
 
