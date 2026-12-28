@@ -2,7 +2,7 @@ from typing import List
 
 
 class Solution:
-    def generateParentheses(self, n: int) -> List[str]:
+    def generateParenthesis(self, n: int) -> List[str]:
         result = []
 
         def build(current, opened, closed):
