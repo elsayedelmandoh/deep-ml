@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:23:37.635Z",
+  "generated_at": "2026-12-29T21:24:00.000Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -553,6 +553,45 @@
       "last_pushed_at": "2026-12-29T04:23:36.707Z",
       "language": "python",
       "lines": 3
+    },
+    "problem:339": {
+      "kind": "problem",
+      "id": "339",
+      "title": "Beta Distribution PDF and Statistics",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/339",
+      "path": "problems/0339-beta-distribution-pdf-and-statistics",
+      "first_solved_at": "2026-12-29T00:00:00.000Z",
+      "last_pushed_at": "2026-12-29T00:00:00.000Z",
+      "language": "python",
+      "lines": 24
+    },
+    "problem:395": {
+      "kind": "problem",
+      "id": "395",
+      "title": "DDPM Noise Schedule (Linear Beta Schedule)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/395",
+      "path": "problems/0395-ddpm-noise-schedule-linear-beta-schedule",
+      "first_solved_at": "2026-12-29T00:00:00.000Z",
+      "last_pushed_at": "2026-12-29T00:00:00.000Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:481": {
+      "kind": "problem",
+      "id": "481",
+      "title": "REINFORCE with Baseline: Episode Update",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/481",
+      "path": "problems/0481-reinforce-with-baseline-episode-update",
+      "first_solved_at": "2026-12-29T00:00:00.000Z",
+      "last_pushed_at": "2026-12-29T00:00:00.000Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }

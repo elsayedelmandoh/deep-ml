@@ -3,7 +3,7 @@
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
 count 123 LeetCode, 108 HackerRank and 46 Deep-ML problems solved, 277 in all;
 the tables below list what is in this repository: 119 LeetCode solutions plus 4
-contest solutions, 109 HackerRank files and 34 Deep-ML problems plus 3 labs, 3
+contest solutions, 109 HackerRank files and 37 Deep-ML problems plus 3 labs, 3
 math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -25,7 +25,7 @@ always matches what is on disk.
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (15)](#ai-15)
 - [Deep-ML solutions (46)](#deep-ml-solutions)
-  - [Problems (34)](#problems-34)
+  - [Problems (37)](#problems-37)
   - [Labs (3)](#labs-3)
   - [Math (3)](#math-3)
   - [Intuition (3)](#intuition-3)
@@ -403,27 +403,24 @@ the contest was running.
 
 ## Deep-ML solutions
 
-34 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 43
-items on disk; the platform counts 46 solved, so 3 solved items are not in the
-repository yet. As of 2026-12-29 the missing ones are: 339 (Beta Distribution
-PDF and Statistics), 395 (DDPM Noise Schedule (Linear Beta Schedule)), 481
-(REINFORCE with Baseline: Episode Update). They are solved on the platform but
-their code is not here, so they are not counted in the tables or the totals
-above.
+37 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 46
+items on disk, matching the 46 solved on the platform.
 
-### Problems (34)
+### Problems (37)
 
 | Problem | Solution |
 | --- | --- |
 | Aspect Ratio Preserving Image Tiling for Vision Transformers | [solution.py](problems/0793-aspect-ratio-preserving-image-tiling-for-vision-transformers/solution.py) |
 | Batch Iterator for Dataset | [solution.py](problems/0030-batch-iterator-for-dataset/solution.py) |
+| Beta Distribution Pdf and Statistics | [solution.py](problems/0339-beta-distribution-pdf-and-statistics/solution.py) |
 | Calculate 2 X2 Matrix Inverse | [solution.py](problems/0008-calculate-2x2-matrix-inverse/solution.py) |
 | Calculate Accuracy Score | [solution.py](problems/0036-calculate-accuracy-score/solution.py) |
 | Calculate Covariance Matrix | [solution.py](problems/0010-calculate-covariance-matrix/solution.py) |
 | Calculate Eigenvalues of a Matrix | [solution.py](problems/0006-calculate-eigenvalues-of-a-matrix/solution.py) |
 | Calculate Mean by Row or Column | [solution.py](problems/0004-calculate-mean-by-row-or-column/solution.py) |
 | Convert Vector to Diagonal Matrix | [solution.py](problems/0035-convert-vector-to-diagonal-matrix/solution.py) |
+| Ddpm Noise Schedule Linear Beta Schedule | [solution.py](problems/0395-ddpm-noise-schedule-linear-beta-schedule/solution.py) |
 | Determinant of a 4 X4 Matrix Using Laplace S Expansion Hard | [solution.py](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard/solution.py) |
 | Feature Scaling Implementation | [solution.py](problems/0016-feature-scaling-implementation/solution.py) |
 | Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
@@ -440,6 +437,7 @@ above.
 | One Hot Encoding of Nominal Values | [solution.py](problems/0034-one-hot-encoding-of-nominal-values/solution.py) |
 | Quaternion Slerp Interpolation | [solution.py](problems/1212-quaternion-slerp-interpolation/solution.py) |
 | Random Shuffle of Dataset | [solution.py](problems/0029-random-shuffle-of-dataset/solution.py) |
+| Reinforce with Baseline Episode Update | [solution.py](problems/0481-reinforce-with-baseline-episode-update/solution.py) |
 | Reshape Matrix | [solution.py](problems/0003-reshape-matrix/solution.py) |
 | Scalar Multiplication of a Matrix | [solution.py](problems/0005-scalar-multiplication-of-a-matrix/solution.py) |
 | Sigmoid Activation Function Understanding | [solution.py](problems/0022-sigmoid-activation-function-understanding/solution.py) |
