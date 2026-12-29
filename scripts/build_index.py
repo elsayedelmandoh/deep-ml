@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # this: a problem can be solved on the platform and stored here in two
 # languages, or not stored yet. Update these three numbers from the platforms
 # (LeetCode profile, HackerRank solved list, Deep-ML profile).
-PLATFORM = {"leetcode": 120, "hackerrank": 105, "deep_ml": 41}
+PLATFORM = {"leetcode": 123, "hackerrank": 108, "deep_ml": 44}
 
 LEETCODE_DIFFICULTIES = ["easy", "medium", "hard"]
 HACKERANK_TRACKS = [
