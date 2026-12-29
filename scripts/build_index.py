@@ -400,9 +400,29 @@ name ({names}), so they are listed by title only and sort after the numbered
 files in their table.
 """)
 
+    # A problem solved in two languages is still one problem: the platform counts
+    # distinct challenges, so the count here is distinct slugs, never file count.
+    hr_slugs = {}
+    for _, _, _, entries in hr:
+        for _, path in entries:
+            hr_slugs.setdefault(path.stem, []).append(path)
+    hr_distinct = len(hr_slugs)
+    hr_twice = {slug: paths for slug, paths in hr_slugs.items() if len(paths) > 1}
+    if hr_twice:
+        twice = "; ".join(
+            f"{humanise(slug)} is kept twice, in " + " and ".join(sorted(p.suffix.lstrip(".") for p in paths))
+            for slug, paths in sorted(hr_twice.items())
+        )
+        twice_note = f" {twice}: one problem, {sum(len(p) for p in hr_twice.values())} files, counted once."
+    else:
+        twice_note = ""
+    if hr_distinct != PLATFORM["hackerrank"]:
+        print(f"note: {hr_distinct} distinct HackerRank slugs in the repository, "
+              f"the platform reports {PLATFORM['hackerrank']} solved")
+
     parts.append(f"""## HackerRank solutions
 
-{hr_total} files, split by the track each problem comes from: {hr_python} Python solutions and {hr_cpp} older C++ ones, covering the {PLATFORM['hackerrank']} problems solved on the platform (four problems are kept in two languages).
+{hr_total} files, split by the track each problem comes from: {hr_python} Python solutions and {hr_cpp} older C++ ones, covering the {PLATFORM['hackerrank']} problems solved on the platform.{twice_note} The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
 """)
     for relative_dir, key, heading, entries in hr:
         rows = [(title, link(path)) for title, path in entries]

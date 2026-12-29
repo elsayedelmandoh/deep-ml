@@ -270,7 +270,7 @@ the contest was running.
 
 ## HackerRank solutions
 
-109 files, split by the track each problem comes from: 100 Python solutions and 9 older C++ ones, covering the 108 problems solved on the platform (four problems are kept in two languages).
+109 files, split by the track each problem comes from: 100 Python solutions and 9 older C++ ones, covering the 108 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
 
 ### Python track (60)
 
@@ -405,7 +405,7 @@ the contest was running.
 
 37 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
 folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 46
-items on disk, matching the 46 solved on the platform.
+items on disk; the platform counts 46 solved, the same as the folders here.
 
 ### Problems (37)
 
