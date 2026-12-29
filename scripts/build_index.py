@@ -20,7 +20,19 @@ ROOT = Path(__file__).resolve().parent.parent
 # this: a problem can be solved on the platform and stored here in two
 # languages, or not stored yet. Update these three numbers from the platforms
 # (LeetCode profile, HackerRank solved list, Deep-ML profile).
-PLATFORM = {"leetcode": 123, "hackerrank": 108, "deep_ml": 44}
+PLATFORM = {"leetcode": 123, "hackerrank": 108, "deep_ml": 46}
+
+# Deep-ML problems that are solved on the platform but whose code is not in this
+# repository yet. Read from the platform's own solved list on the date below.
+# Nothing here is counted anywhere: a problem enters the tables and the totals
+# only when its solution file exists under problems/, labs/, math/ or
+# intuition/. Keep the list current when the platform moves.
+PENDING_DEEP_ML = [
+    (339, "Beta Distribution PDF and Statistics"),
+    (395, "DDPM Noise Schedule (Linear Beta Schedule)"),
+    (481, "REINFORCE with Baseline: Episode Update"),
+]
+PENDING_READ_ON = "2026-12-29"
 
 LEETCODE_DIFFICULTIES = ["easy", "medium", "hard"]
 HACKERANK_TRACKS = [
@@ -410,11 +422,19 @@ files in their table.
             "are kept as records and not counted."
         )
     elif deep_items < PLATFORM["deep_ml"]:
+        missing = PLATFORM["deep_ml"] - deep_items
         deep_gap = (
-            f"the platform counts {PLATFORM['deep_ml']} solved, so "
-            f"{PLATFORM['deep_ml'] - deep_items} solved items are not in the "
-            "repository yet."
+            f"the platform counts {PLATFORM['deep_ml']} solved, so {missing} "
+            f"solved item{'' if missing == 1 else 's'} "
+            f"{'is' if missing == 1 else 'are'} not in the repository yet."
         )
+        if PENDING_DEEP_ML:
+            named = ", ".join(f"{number} ({title})" for number, title in PENDING_DEEP_ML)
+            deep_gap += (
+                f" As of {PENDING_READ_ON} the missing ones are: {named}. They are "
+                "solved on the platform but their code is not here, so they are "
+                "not counted in the tables or the totals above."
+            )
     else:
         deep_gap = (
             f"the platform counts {PLATFORM['deep_ml']} solved, the same as the "
