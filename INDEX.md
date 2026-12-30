@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 123 LeetCode, 108 HackerRank and 46 Deep-ML problems solved, 277 in all;
-the tables below list what is in this repository: 119 LeetCode solutions plus 4
-contest solutions, 109 HackerRank files and 37 Deep-ML problems plus 3 labs, 3
+count 126 LeetCode, 111 HackerRank and 46 Deep-ML problems solved, 283 in all;
+the tables below list what is in this repository: 122 LeetCode solutions plus 4
+contest solutions, 112 HackerRank files and 37 Deep-ML problems plus 3 labs, 3
 math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,16 +14,16 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (119)](#leetcode-solutions)
+- [LeetCode solutions (122)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (47)](#easy-47)
+  - [Easy (50)](#easy-50)
   - [Medium (59)](#medium-59)
   - [Hard (13)](#hard-13)
-- [HackerRank solutions (109 files)](#hackerrank-solutions)
-  - [Python track (60)](#python-track-60)
-  - [Problem Solving in Python (25)](#problem-solving-in-python-25)
+- [HackerRank solutions (112 files)](#hackerrank-solutions)
+  - [Python track (61)](#python-track-61)
+  - [Problem Solving in Python (26)](#problem-solving-in-python-26)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (15)](#ai-15)
+  - [AI (16)](#ai-16)
 - [Deep-ML solutions (46)](#deep-ml-solutions)
   - [Problems (37)](#problems-37)
   - [Labs (3)](#labs-3)
@@ -52,16 +52,16 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  47 files
+  easy/                  50 files
   medium/                59 files
   hard/                  13 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                60 files, HackerRank Python track
+  python/                61 files, HackerRank Python track
   problem-solving/
-    python/              25 files, algorithm problems in Python
+    python/              26 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    15 files, AI track
+  ai/                    16 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-119 solutions, split by the difficulty LeetCode lists for each problem.
+122 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (47)
+### Easy (50)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -162,6 +162,8 @@ the contest was running.
 | 121 | Best Time to Buy and Sell Stock | [121-best-time-to-buy-and-sell-stock.py](leetcode/easy/121-best-time-to-buy-and-sell-stock.py) |
 | 125 | Valid Palindrome | [125-valid-palindrome.py](leetcode/easy/125-valid-palindrome.py) |
 | 136 | Single Number | [136-single-number.py](leetcode/easy/136-single-number.py) |
+| 169 | Majority Element | [169-majority-element.py](leetcode/easy/169-majority-element.py) |
+| 191 | Number of 1 Bits | [191-number-of-1-bits.py](leetcode/easy/191-number-of-1-bits.py) |
 | 217 | Contains Duplicate | [217-contains-duplicate.py](leetcode/easy/217-contains-duplicate.py) |
 | 242 | Valid Anagram | [242-valid-anagram.py](leetcode/easy/242-valid-anagram.py) |
 | 268 | Missing Number | [268-missing-number.py](leetcode/easy/268-missing-number.py) |
@@ -178,6 +180,7 @@ the contest was running.
 | 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
 | 1929 | Concatenation of Array | [1929-concatenation-of-array.py](leetcode/easy/1929-concatenation-of-array.py) |
 | 1961 | Check If String Is a Prefix of Array | [1961-check-if-string-is-a-prefix-of-array.py](leetcode/easy/1961-check-if-string-is-a-prefix-of-array.py) |
+| 2053 | Kth Distinct String in an Array | [2053-kth-distinct-string-in-an-array.py](leetcode/easy/2053-kth-distinct-string-in-an-array.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py](leetcode/easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) |
 | 3545 | Minimum Deletions for at Most K Distinct Characters | [3545-minimum-deletions-for-at-most-k-distinct-characters.py](leetcode/easy/3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
@@ -270,9 +273,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-109 files, split by the track each problem comes from: 100 Python solutions and 9 older C++ ones, covering the 108 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
+112 files, split by the track each problem comes from: 103 Python solutions and 9 older C++ ones, covering the 111 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
 
-### Python track (60)
+### Python track (61)
 
 | Problem | Solution |
 | --- | --- |
@@ -300,6 +303,7 @@ the contest was running.
 | No Idea | [no-idea.py](hackerrank/python/no-idea.py) |
 | Np Dot and Cross | [np-dot-and-cross.py](hackerrank/python/np-dot-and-cross.py) |
 | Polar Coordinates | [polar-coordinates.py](hackerrank/python/polar-coordinates.py) |
+| Py Check Subset | [py-check-subset.py](hackerrank/python/py-check-subset.py) |
 | Py Collections Deque | [py-collections-deque.py](hackerrank/python/py-collections-deque.py) |
 | Py Collections Namedtuple | [py-collections-namedtuple.py](hackerrank/python/py-collections-namedtuple.py) |
 | Py Hello World | [py-hello-world.py](hackerrank/python/py-hello-world.py) |
@@ -337,7 +341,7 @@ the contest was running.
 | Word Order | [word-order.py](hackerrank/python/word-order.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (25)
+### Problem Solving in Python (26)
 
 | Problem | Solution |
 | --- | --- |
@@ -365,6 +369,7 @@ the contest was running.
 | Simple Array Sum | [simple-array-sum.py](hackerrank/problem-solving/python/simple-array-sum.py) |
 | Sock Merchant | [sock-merchant.py](hackerrank/problem-solving/python/sock-merchant.py) |
 | The Birthday Bar | [the-birthday-bar.py](hackerrank/problem-solving/python/the-birthday-bar.py) |
+| The Hurdle Race | [the-hurdle-race.py](hackerrank/problem-solving/python/the-hurdle-race.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
 
 ### Problem Solving in C++ (9)
@@ -381,7 +386,7 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (15)
+### AI (Python) (16)
 
 | Problem | Solution |
 | --- | --- |
@@ -397,6 +402,7 @@ the contest was running.
 | Nlp Compute the Cross Entropy | [nlp-compute-the-cross-entropy.py](hackerrank/ai/nlp-compute-the-cross-entropy.py) |
 | Predicting Office Space Price | [predicting-office-space-price.py](hackerrank/ai/predicting-office-space-price.py) |
 | Standard Deviation | [standard-deviation.py](hackerrank/ai/standard-deviation.py) |
+| Standard Deviation Puzzles 5 | [standard-deviation-puzzles-5.py](hackerrank/ai/standard-deviation-puzzles-5.py) |
 | Stat Warmup | [stat-warmup.py](hackerrank/ai/stat-warmup.py) |
 | The Trigram | [the-trigram.py](hackerrank/ai/the-trigram.py) |
 | Weighted Mean | [weighted-mean.py](hackerrank/ai/weighted-mean.py) |
