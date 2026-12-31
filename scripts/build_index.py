@@ -10,17 +10,46 @@ The prose lives here too, so edit this file when a section needs to change,
 not the generated README. Standard library only.
 """
 
+import json
+import os
 import re
 import textwrap
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
 # Solved counts as the three platforms report them. The files cannot tell you
 # this: a problem can be solved on the platform and stored here in two
-# languages, or not stored yet. Update these three numbers from the platforms
-# (LeetCode profile, HackerRank solved list, Deep-ML profile).
-PLATFORM = {"leetcode": 128, "hackerrank": 114, "deep_ml": 50}
+# languages, or not stored yet.
+#
+# They are read from the ledger the site publishes, which reads LeetCode,
+# HackerRank and Deep-ML once per run and feeds the site hero and the profile
+# card from the same numbers. Following it here is what keeps the index, the
+# site and the profile from disagreeing. If the ledger cannot be read, the last
+# numbers below are kept and the run says so; they are never guessed.
+LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
+              "elsayedelmandoh.github.io/main/data/ledger.json")
+LAST_KNOWN = {"leetcode": 128, "hackerrank": 114, "deep_ml": 49}
+
+
+def platform_counts():
+    local = os.environ.get("LEDGER_PATH")
+    try:
+        if local:
+            problems = json.loads(Path(local).read_text(encoding="utf-8"))["problems"]
+        else:
+            with urllib.request.urlopen(LEDGER_URL, timeout=25) as r:
+                problems = json.loads(r.read().decode("utf-8"))["problems"]
+        return {"leetcode": int(problems["leetcode"]),
+                "hackerrank": int(problems["hackerrank"]),
+                "deep_ml": int(problems["deepml"])}
+    except Exception as exc:  # noqa: BLE001
+        print(f"ledger unreadable ({exc}); keeping the last known counts {LAST_KNOWN}")
+        return dict(LAST_KNOWN)
+
+
+PLATFORM = platform_counts()
 
 # Deep-ML problems that are solved on the platform but whose code is not in this
 # repository yet. Read from the platform's own solved list on the date below.
@@ -535,4 +564,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
