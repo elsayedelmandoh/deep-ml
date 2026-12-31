@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 126 LeetCode, 111 HackerRank and 46 Deep-ML problems solved, 283 in all;
-the tables below list what is in this repository: 122 LeetCode solutions plus 4
-contest solutions, 112 HackerRank files and 37 Deep-ML problems plus 3 labs, 3
+count 128 LeetCode, 114 HackerRank and 50 Deep-ML problems solved, 292 in all;
+the tables below list what is in this repository: 124 LeetCode solutions plus 4
+contest solutions, 115 HackerRank files and 40 Deep-ML problems plus 3 labs, 3
 math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,18 +14,18 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (122)](#leetcode-solutions)
+- [LeetCode solutions (124)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (50)](#easy-50)
+  - [Easy (52)](#easy-52)
   - [Medium (59)](#medium-59)
   - [Hard (13)](#hard-13)
-- [HackerRank solutions (112 files)](#hackerrank-solutions)
-  - [Python track (61)](#python-track-61)
-  - [Problem Solving in Python (26)](#problem-solving-in-python-26)
+- [HackerRank solutions (115 files)](#hackerrank-solutions)
+  - [Python track (62)](#python-track-62)
+  - [Problem Solving in Python (27)](#problem-solving-in-python-27)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (16)](#ai-16)
-- [Deep-ML solutions (46)](#deep-ml-solutions)
-  - [Problems (37)](#problems-37)
+  - [AI (17)](#ai-17)
+- [Deep-ML solutions (50)](#deep-ml-solutions)
+  - [Problems (40)](#problems-40)
   - [Labs (3)](#labs-3)
   - [Math (3)](#math-3)
   - [Intuition (3)](#intuition-3)
@@ -52,16 +52,16 @@ different approach.
 
 ```text
 leetcode/
-  easy/                  50 files
+  easy/                  52 files
   medium/                59 files
   hard/                  13 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                61 files, HackerRank Python track
+  python/                62 files, HackerRank Python track
   problem-solving/
-    python/              26 files, algorithm problems in Python
+    python/              27 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    16 files, AI track
+  ai/                    17 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-122 solutions, split by the difficulty LeetCode lists for each problem.
+124 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (50)
+### Easy (52)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -181,6 +181,8 @@ the contest was running.
 | 1929 | Concatenation of Array | [1929-concatenation-of-array.py](leetcode/easy/1929-concatenation-of-array.py) |
 | 1961 | Check If String Is a Prefix of Array | [1961-check-if-string-is-a-prefix-of-array.py](leetcode/easy/1961-check-if-string-is-a-prefix-of-array.py) |
 | 2053 | Kth Distinct String in an Array | [2053-kth-distinct-string-in-an-array.py](leetcode/easy/2053-kth-distinct-string-in-an-array.py) |
+| 2413 | Smallest Even Multiple | [2413-smallest-even-multiple.py](leetcode/easy/2413-smallest-even-multiple.py) |
+| 2469 | Convert the Temperature | [2469-convert-the-temperature.py](leetcode/easy/2469-convert-the-temperature.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py](leetcode/easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) |
 | 3545 | Minimum Deletions for at Most K Distinct Characters | [3545-minimum-deletions-for-at-most-k-distinct-characters.py](leetcode/easy/3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
@@ -273,9 +275,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-112 files, split by the track each problem comes from: 103 Python solutions and 9 older C++ ones, covering the 111 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
+115 files, split by the track each problem comes from: 106 Python solutions and 9 older C++ ones, covering the 114 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
 
-### Python track (61)
+### Python track (62)
 
 | Problem | Solution |
 | --- | --- |
@@ -303,6 +305,7 @@ the contest was running.
 | No Idea | [no-idea.py](hackerrank/python/no-idea.py) |
 | Np Dot and Cross | [np-dot-and-cross.py](hackerrank/python/np-dot-and-cross.py) |
 | Polar Coordinates | [polar-coordinates.py](hackerrank/python/polar-coordinates.py) |
+| Py Check Strict Superset | [py-check-strict-superset.py](hackerrank/python/py-check-strict-superset.py) |
 | Py Check Subset | [py-check-subset.py](hackerrank/python/py-check-subset.py) |
 | Py Collections Deque | [py-collections-deque.py](hackerrank/python/py-collections-deque.py) |
 | Py Collections Namedtuple | [py-collections-namedtuple.py](hackerrank/python/py-collections-namedtuple.py) |
@@ -341,7 +344,7 @@ the contest was running.
 | Word Order | [word-order.py](hackerrank/python/word-order.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 
-### Problem Solving in Python (26)
+### Problem Solving in Python (27)
 
 | Problem | Solution |
 | --- | --- |
@@ -371,6 +374,7 @@ the contest was running.
 | The Birthday Bar | [the-birthday-bar.py](hackerrank/problem-solving/python/the-birthday-bar.py) |
 | The Hurdle Race | [the-hurdle-race.py](hackerrank/problem-solving/python/the-hurdle-race.py) |
 | Time Conversion | [time-conversion.py](hackerrank/problem-solving/python/time-conversion.py) |
+| Utopian Tree | [utopian-tree.py](hackerrank/problem-solving/python/utopian-tree.py) |
 
 ### Problem Solving in C++ (9)
 
@@ -386,7 +390,7 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (16)
+### AI (Python) (17)
 
 | Problem | Solution |
 | --- | --- |
@@ -403,17 +407,19 @@ the contest was running.
 | Predicting Office Space Price | [predicting-office-space-price.py](hackerrank/ai/predicting-office-space-price.py) |
 | Standard Deviation | [standard-deviation.py](hackerrank/ai/standard-deviation.py) |
 | Standard Deviation Puzzles 5 | [standard-deviation-puzzles-5.py](hackerrank/ai/standard-deviation-puzzles-5.py) |
+| Standard Deviation Puzzles 6 | [standard-deviation-puzzles-6.py](hackerrank/ai/standard-deviation-puzzles-6.py) |
 | Stat Warmup | [stat-warmup.py](hackerrank/ai/stat-warmup.py) |
 | The Trigram | [the-trigram.py](hackerrank/ai/the-trigram.py) |
 | Weighted Mean | [weighted-mean.py](hackerrank/ai/weighted-mean.py) |
 
 ## Deep-ML solutions
 
-37 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 46
-items on disk; the platform counts 46 solved, the same as the folders here.
+40 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 49
+items on disk; the platform counts 50 solved, so 1 solved item is not in the
+repository yet.
 
-### Problems (37)
+### Problems (40)
 
 | Problem | Solution |
 | --- | --- |
@@ -429,12 +435,15 @@ items on disk; the platform counts 46 solved, the same as the folders here.
 | Ddpm Noise Schedule Linear Beta Schedule | [solution.py](problems/0395-ddpm-noise-schedule-linear-beta-schedule/solution.py) |
 | Determinant of a 4 X4 Matrix Using Laplace S Expansion Hard | [solution.py](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard/solution.py) |
 | Feature Scaling Implementation | [solution.py](problems/0016-feature-scaling-implementation/solution.py) |
+| Implement Precision Metric | [solution.py](problems/0046-implement-precision-metric/solution.py) |
+| Implement Recall Metric in Binary Classification | [solution.py](problems/0052-implement-recall-metric-in-binary-classification/solution.py) |
 | Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
 | Implement Ridge Regression Loss Function | [solution.py](problems/0043-implement-ridge-regression-loss-function/solution.py) |
 | Implement Tf Idf Term Frequency Inverse Document Frequency | [solution.py](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency/solution.py) |
 | Implement the Softsign Activation Function | [solution.py](problems/0100-implement-the-softsign-activation-function/solution.py) |
 | Implementation of Log Softmax Function | [solution.py](problems/0039-implementation-of-log-softmax-function/solution.py) |
 | Leaky Relu Activation Function | [solution.py](problems/0044-leaky-relu-activation-function/solution.py) |
+| Linear Kernel Function | [solution.py](problems/0045-linear-kernel-function/solution.py) |
 | Linear Regression Using Gradient Descent | [solution.py](problems/0015-linear-regression-using-gradient-descent/solution.py) |
 | Linear Regression Using Normal Equation | [solution.py](problems/0014-linear-regression-using-normal-equation/solution.py) |
 | Matrix Times Matrix | [solution.py](problems/0009-matrix-times-matrix/solution.py) |
