@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # site and the profile from disagreeing. If the ledger cannot be read, the last
 # numbers below are kept and the run says so; they are never guessed.
 LEDGER_URL = ("https://raw.githubusercontent.com/elsayedelmandoh/"
-              "elsayedelmandoh.github.io/main/data/ledger.json")
+              "elsayedelmandoh/main/data/ledger.json")
 LAST_KNOWN = {"leetcode": 128, "hackerrank": 114, "deep_ml": 49}
 
 
