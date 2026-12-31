@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # this: a problem can be solved on the platform and stored here in two
 # languages, or not stored yet.
 #
-# They are read from the ledger the site publishes, which reads LeetCode,
+# They are read from the ledger the profile repository publishes, which reads LeetCode,
 # HackerRank and Deep-ML once per run and feeds the site hero and the profile
 # card from the same numbers. Following it here is what keeps the index, the
 # site and the profile from disagreeing. If the ledger cannot be read, the last
