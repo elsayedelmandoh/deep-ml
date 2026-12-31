@@ -1,3 +1,2 @@
-# No input for this challenge; the corrected standard deviation
-# to two decimal places is 11.86.
-print("11.86")
+# Doubling every score doubles the standard deviation: 10 * 2 = 20.0.
+print("20.0")
