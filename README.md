@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**51** solved · 41 problems · 3 labs · 4 math · 3 intuition
+**52** solved · 42 problems · 3 labs · 4 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -44,6 +44,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Aspect-Ratio Preserving Image Tiling for Vision Transformers](https://www.deep-ml.com/problems/793) | medium | 2026-12-21 | [solution](problems/0793-aspect-ratio-preserving-image-tiling-for-vision-transformers) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-19 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
 | [DDPM Noise Schedule (Linear Beta Schedule)](https://www.deep-ml.com/problems/395) | medium | 2026-12-29 | [solution](problems/0395-ddpm-noise-schedule-linear-beta-schedule) |
+| [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-31 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Implement TF-IDF (Term Frequency-Inverse Document Frequency)](https://www.deep-ml.com/problems/60) | medium | 2026-12-18 | [solution](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-20 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-12-20 | [solution](problems/0007-matrix-transformation) |
