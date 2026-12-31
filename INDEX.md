@@ -1,9 +1,9 @@
 # Problem Solving in Python
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
-count 128 LeetCode, 114 HackerRank and 50 Deep-ML problems solved, 292 in all;
+count 128 LeetCode, 114 HackerRank and 49 Deep-ML problems solved, 291 in all;
 the tables below list what is in this repository: 124 LeetCode solutions plus 4
-contest solutions, 115 HackerRank files and 40 Deep-ML problems plus 3 labs, 3
+contest solutions, 115 HackerRank files and 42 Deep-ML problems plus 3 labs, 4
 math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -24,10 +24,10 @@ always matches what is on disk.
   - [Problem Solving in Python (27)](#problem-solving-in-python-27)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
   - [AI (17)](#ai-17)
-- [Deep-ML solutions (50)](#deep-ml-solutions)
-  - [Problems (40)](#problems-40)
+- [Deep-ML solutions (49)](#deep-ml-solutions)
+  - [Problems (42)](#problems-42)
   - [Labs (3)](#labs-3)
-  - [Math (3)](#math-3)
+  - [Math (4)](#math-4)
   - [Intuition (3)](#intuition-3)
 - [Regenerating this index](#regenerating-this-index)
 - [Contributing](#contributing)
@@ -414,12 +414,12 @@ the contest was running.
 
 ## Deep-ML solutions
 
-40 problems, 3 labs, 3 math problems and 3 intuition problems from Deep-ML, one
-folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 49
-items on disk; the platform counts 50 solved, so 1 solved item is not in the
-repository yet.
+42 problems, 3 labs, 4 math problems and 3 intuition problems from Deep-ML, one
+folder each under `problems/`, `labs/`, `math/` and `intuition/`. That is 52
+items on disk; the platform counts 49 solved, so the extra folders are kept as
+records and not counted.
 
-### Problems (40)
+### Problems (42)
 
 | Problem | Solution |
 | --- | --- |
@@ -435,6 +435,8 @@ repository yet.
 | Ddpm Noise Schedule Linear Beta Schedule | [solution.py](problems/0395-ddpm-noise-schedule-linear-beta-schedule/solution.py) |
 | Determinant of a 4 X4 Matrix Using Laplace S Expansion Hard | [solution.py](problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard/solution.py) |
 | Feature Scaling Implementation | [solution.py](problems/0016-feature-scaling-implementation/solution.py) |
+| Implement K Fold Cross Validation | [solution.py](problems/0018-implement-k-fold-cross-validation/solution.py) |
+| Implement Orthogonal Projection of a Vector Onto a Line | [solution.py](problems/0066-implement-orthogonal-projection-of-a-vector-onto-a-line/solution.py) |
 | Implement Precision Metric | [solution.py](problems/0046-implement-precision-metric/solution.py) |
 | Implement Recall Metric in Binary Classification | [solution.py](problems/0052-implement-recall-metric-in-binary-classification/solution.py) |
 | Implement Relu Activation Function | [solution.py](problems/0042-implement-relu-activation-function/solution.py) |
@@ -472,12 +474,13 @@ repository yet.
 | Fastest Cpu Gemm | [solution.py](labs/83139444-71ac-4336-b380-eb36f8427753-fastest-cpu-gemm/solution.py) |
 | Mnist Design Your Own Tinygrad Optimizer | [solution.py](labs/0032-mnist-design-your-own-tinygrad-optimizer/solution.py) |
 
-### Math (3)
+### Math (4)
 
 | Problem | Solution |
 | --- | --- |
 | Bayes Factor for a Fair Coin and the Bayesian Occam S Razor | [README.md](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor/README.md) |
 | Inverting a Classifier the Langevin Update Under a Gaussian Prior | [README.md](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior/README.md) |
+| Least Squares and the Normal Equations | [README.md](math/0034-least-squares-and-the-normal-equations/README.md) |
 | Yarn Which Rope Frequencies to Stretch and by How Much | [README.md](math/0339-yarn-which-rope-frequencies-to-stretch-and-by-how-much/README.md) |
 
 ### Intuition (3)
