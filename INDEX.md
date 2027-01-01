@@ -2,8 +2,8 @@
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
 count 128 LeetCode, 114 HackerRank and 49 Deep-ML problems solved, 291 in all;
-the tables below list what is in this repository: 124 LeetCode solutions plus 4
-contest solutions, 115 HackerRank files and 42 Deep-ML problems plus 3 labs, 4
+the tables below list what is in this repository: 127 LeetCode solutions plus 4
+contest solutions, 118 HackerRank files and 42 Deep-ML problems plus 3 labs, 4
 math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,16 +14,16 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (124)](#leetcode-solutions)
+- [LeetCode solutions (127)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (52)](#easy-52)
+  - [Easy (55)](#easy-55)
   - [Medium (59)](#medium-59)
   - [Hard (13)](#hard-13)
-- [HackerRank solutions (115 files)](#hackerrank-solutions)
-  - [Python track (62)](#python-track-62)
-  - [Problem Solving in Python (27)](#problem-solving-in-python-27)
+- [HackerRank solutions (118 files)](#hackerrank-solutions)
+  - [Python track (63)](#python-track-63)
+  - [Problem Solving in Python (28)](#problem-solving-in-python-28)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (17)](#ai-17)
+  - [AI (18)](#ai-18)
 - [Deep-ML solutions (49)](#deep-ml-solutions)
   - [Problems (42)](#problems-42)
   - [Labs (3)](#labs-3)
@@ -57,11 +57,11 @@ leetcode/
   hard/                  13 files
   contests/              1 contest folder, 4 files, newest first
 hackerrank/
-  python/                62 files, HackerRank Python track
+  python/                63 files, HackerRank Python track
   problem-solving/
-    python/              27 files, algorithm problems in Python
+    python/              28 files, algorithm problems in Python
     cpp/                 9 files, algorithm problems in C++
-  ai/                    17 files, AI track
+  ai/                    18 files, AI track
 problems/              platform-managed Deep-ML folders, one per problem
 labs/                  platform-managed Deep-ML labs
 math/                  platform-managed Deep-ML math problems
@@ -117,7 +117,7 @@ python3 hackerrank/python/py-hello-world.py
 
 ## LeetCode solutions
 
-124 solutions, split by the difficulty LeetCode lists for each problem.
+127 solutions, split by the difficulty LeetCode lists for each problem.
 
 ### Contests (4)
 
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (52)
+### Easy (55)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -167,6 +167,7 @@ the contest was running.
 | 217 | Contains Duplicate | [217-contains-duplicate.py](leetcode/easy/217-contains-duplicate.py) |
 | 242 | Valid Anagram | [242-valid-anagram.py](leetcode/easy/242-valid-anagram.py) |
 | 268 | Missing Number | [268-missing-number.py](leetcode/easy/268-missing-number.py) |
+| 278 | First Bad Version | [278-first-bad-version.py](leetcode/easy/278-first-bad-version.py) |
 | 283 | Move Zeroes | [283-move-zeroes.py](leetcode/easy/283-move-zeroes.py) |
 | 344 | Reverse String | [344-reverse-string.py](leetcode/easy/344-reverse-string.py) |
 | 404 | Sum of Left Leaves | [404-sum-of-left-leaves.py](leetcode/easy/404-sum-of-left-leaves.py) |
@@ -190,6 +191,8 @@ the contest was running.
 | 3842 | Toggle Light Bulbs | [3842-toggle-light-bulbs.py](leetcode/easy/3842-toggle-light-bulbs.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 | 3894 | Traffic Signal Color | [3894-traffic-signal-color.py](leetcode/easy/3894-traffic-signal-color.py) |
+| 4148 | Total Character Score | [4148-total-character-score.py](leetcode/easy/4148-total-character-score.py) |
+| 4153 | Maximum Reachable Level | [4153-maximum-reachable-level.py](leetcode/easy/4153-maximum-reachable-level.py) |
 
 ### Medium (59)
 
@@ -275,9 +278,9 @@ the contest was running.
 
 ## HackerRank solutions
 
-115 files, split by the track each problem comes from: 106 Python solutions and 9 older C++ ones, covering the 114 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
+118 files, split by the track each problem comes from: 109 Python solutions and 9 older C++ ones, covering the 114 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
 
-### Python track (62)
+### Python track (63)
 
 | Problem | Solution |
 | --- | --- |
@@ -343,8 +346,9 @@ the contest was running.
 | Whats Your Name | [whats-your-name.py](hackerrank/python/whats-your-name.py) |
 | Word Order | [word-order.py](hackerrank/python/word-order.py) |
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
+| Zipped | [zipped.py](hackerrank/python/zipped.py) |
 
-### Problem Solving in Python (27)
+### Problem Solving in Python (28)
 
 | Problem | Solution |
 | --- | --- |
@@ -356,6 +360,7 @@ the contest was running.
 | Correlation and Regression Lines a Quick Recap 1 | [correlation-and-regression-lines-a-quick-recap-1.py](hackerrank/problem-solving/python/correlation-and-regression-lines-a-quick-recap-1.py) |
 | Counting Valleys | [counting-valleys.py](hackerrank/problem-solving/python/counting-valleys.py) |
 | Day of the Programmer | [day-of-the-programmer.py](hackerrank/problem-solving/python/day-of-the-programmer.py) |
+| Designer Pdf Viewer | [designer-pdf-viewer.py](hackerrank/problem-solving/python/designer-pdf-viewer.py) |
 | Divisible Sum Pairs | [divisible-sum-pairs.py](hackerrank/problem-solving/python/divisible-sum-pairs.py) |
 | Drawing Book | [drawing-book.py](hackerrank/problem-solving/python/drawing-book.py) |
 | Electronics Shop | [electronics-shop.py](hackerrank/problem-solving/python/electronics-shop.py) |
@@ -390,7 +395,7 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (17)
+### AI (Python) (18)
 
 | Problem | Solution |
 | --- | --- |
@@ -401,6 +406,7 @@ the contest was running.
 | Correlation and Regression Lines 4 | [correlation-and-regression-lines-4.py](hackerrank/ai/correlation-and-regression-lines-4.py) |
 | Correlation and Regression Lines a Quick Recap 2 | [correlation-and-regression-lines-a-quick-recap-2.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-2.py) |
 | Correlation and Regression Lines a Quick Recap 3 | [correlation-and-regression-lines-a-quick-recap-3.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-3.py) |
+| Dip Morphological Operations Erosion | [dip-morphological-operations-erosion.py](hackerrank/ai/dip-morphological-operations-erosion.py) |
 | Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
 | Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
 | Nlp Compute the Cross Entropy | [nlp-compute-the-cross-entropy.py](hackerrank/ai/nlp-compute-the-cross-entropy.py) |
