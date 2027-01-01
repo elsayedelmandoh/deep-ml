@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**54** solved · 44 problems · 3 labs · 4 math · 3 intuition
+**55** solved · 44 problems · 3 labs · 4 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -81,6 +81,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-20 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
 | [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2026-12-24 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
 | [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-28 | [solution](intuition/at-least-one-right-at-least-one-right) |
+| [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2027-01-01 | [solution](intuition/average-growth-average-growth) |
 
 ---
 
