@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:01:58.904Z",
+  "generated_at": "2027-01-02T04:03:04.558Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -731,6 +731,19 @@
       "path": "problems/0064-implement-gini-impurity-calculation-for-a-set-of-classes",
       "first_solved_at": "2027-01-02T04:01:58.530Z",
       "last_pushed_at": "2027-01-02T04:01:58.530Z",
+      "language": "python",
+      "lines": 11
+    },
+    "problem:69": {
+      "kind": "problem",
+      "id": "69",
+      "title": "Calculate R-squared for Regression Analysis",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/69",
+      "path": "problems/0069-calculate-r-squared-for-regression-analysis",
+      "first_solved_at": "2027-01-02T04:03:04.169Z",
+      "last_pushed_at": "2027-01-02T04:03:04.169Z",
       "language": "python",
       "lines": 11
     }
