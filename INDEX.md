@@ -2,8 +2,8 @@
 
 My solutions to LeetCode, HackerRank and Deep-ML problems. The three platforms
 count 128 LeetCode, 114 HackerRank and 49 Deep-ML problems solved, 291 in all;
-the tables below list what is in this repository: 127 LeetCode solutions plus 4
-contest solutions, 118 HackerRank files and 42 Deep-ML problems plus 3 labs, 4
+the tables below list what is in this repository: 130 LeetCode solutions plus 4
+contest solutions, 121 HackerRank files and 42 Deep-ML problems plus 3 labs, 4
 math problems and 3 intuition problems. Each file is one complete solution.
 
 Every table below is generated from the files in this repository, so the index
@@ -14,16 +14,16 @@ always matches what is on disk.
 - [What this repository is](#what-this-repository-is)
 - [How it is organised](#how-it-is-organised)
 - [Getting started](#getting-started)
-- [LeetCode solutions (127)](#leetcode-solutions)
+- [LeetCode solutions (130)](#leetcode-solutions)
   - [Contests (4)](#contests-4)
-  - [Easy (55)](#easy-55)
+  - [Easy (58)](#easy-58)
   - [Medium (59)](#medium-59)
   - [Hard (13)](#hard-13)
-- [HackerRank solutions (118 files)](#hackerrank-solutions)
-  - [Python track (63)](#python-track-63)
-  - [Problem Solving in Python (28)](#problem-solving-in-python-28)
+- [HackerRank solutions (121 files)](#hackerrank-solutions)
+  - [Python track (64)](#python-track-64)
+  - [Problem Solving in Python (29)](#problem-solving-in-python-29)
   - [Problem Solving in C++ (9)](#problem-solving-in-c-9)
-  - [AI (18)](#ai-18)
+  - [AI (19)](#ai-19)
 - [Deep-ML solutions (49)](#deep-ml-solutions)
   - [Problems (42)](#problems-42)
   - [Labs (3)](#labs-3)
@@ -134,7 +134,7 @@ the contest was running.
 | 4146 | Maximum Score with Switching and Decay Penalties I | - | [4146-maximum-score-with-switching-and-decay-penalties-i.py](leetcode/contests/2026-12-19-biweekly-contest-198/4146-maximum-score-with-switching-and-decay-penalties-i.py) |
 | 4147 | Sum of Subarray Extremum Ratios II | - | [4147-sum-of-subarray-extremum-ratios-ii.py](leetcode/contests/2026-12-19-biweekly-contest-198/4147-sum-of-subarray-extremum-ratios-ii.py) |
 
-### Easy (55)
+### Easy (58)
 
 | # | Problem | Solution |
 | --- | --- | --- |
@@ -178,6 +178,7 @@ the contest was running.
 | 1480 | Running Sum of 1 D Array | [1480-running-sum-of-1d-array.py](leetcode/easy/1480-running-sum-of-1d-array.py) |
 | 1556 | Thousand Separator | [1556-thousand-separator.py](leetcode/easy/1556-thousand-separator.py) |
 | 1791 | Find Center of Star Graph | [1791-find-center-of-star-graph.py](leetcode/easy/1791-find-center-of-star-graph.py) |
+| 1796 | Second Largest Digit in a String | [1796-second-largest-digit-in-a-string.py](leetcode/easy/1796-second-largest-digit-in-a-string.py) |
 | 1844 | Replace All Digits with Characters | [1844-replace-all-digits-with-characters.py](leetcode/easy/1844-replace-all-digits-with-characters.py) |
 | 1929 | Concatenation of Array | [1929-concatenation-of-array.py](leetcode/easy/1929-concatenation-of-array.py) |
 | 1961 | Check If String Is a Prefix of Array | [1961-check-if-string-is-a-prefix-of-array.py](leetcode/easy/1961-check-if-string-is-a-prefix-of-array.py) |
@@ -186,9 +187,11 @@ the contest was running.
 | 2469 | Convert the Temperature | [2469-convert-the-temperature.py](leetcode/easy/2469-convert-the-temperature.py) |
 | 2582 | Pass the Pillow | [2582-pass-the-pillow.py](leetcode/easy/2582-pass-the-pillow.py) |
 | 3105 | Longest Strictly Increasing or Strictly Decreasing Subarray | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py](leetcode/easy/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.py) |
+| 3483 | Unique 3 Digit Even Numbers | [3483-unique-3-digit-even-numbers.py](leetcode/easy/3483-unique-3-digit-even-numbers.py) |
 | 3545 | Minimum Deletions for at Most K Distinct Characters | [3545-minimum-deletions-for-at-most-k-distinct-characters.py](leetcode/easy/3545-minimum-deletions-for-at-most-k-distinct-characters.py) |
 | 3731 | Find Missing Elements | [3731-find-missing-elements.py](leetcode/easy/3731-find-missing-elements.py) |
 | 3842 | Toggle Light Bulbs | [3842-toggle-light-bulbs.py](leetcode/easy/3842-toggle-light-bulbs.py) |
+| 3870 | Count Commas in Range | [3870-count-commas-in-range.py](leetcode/easy/3870-count-commas-in-range.py) |
 | 3884 | First Matching Character from Both Ends | [3884-first-matching-character-from-both-ends.py](leetcode/easy/3884-first-matching-character-from-both-ends.py) |
 | 3894 | Traffic Signal Color | [3894-traffic-signal-color.py](leetcode/easy/3894-traffic-signal-color.py) |
 | 4148 | Total Character Score | [4148-total-character-score.py](leetcode/easy/4148-total-character-score.py) |
@@ -280,11 +283,12 @@ the contest was running.
 
 118 files, split by the track each problem comes from: 109 Python solutions and 9 older C++ ones, covering the 114 problems solved on the platform. Simple Array Sum is kept twice, in cpp and py: one problem, 2 files, counted once. The `one-week-preparation-kit-*` files are separate challenges on the platform, not second copies of the problems they resemble.
 
-### Python track (63)
+### Python track (64)
 
 | Problem | Solution |
 | --- | --- |
 | Alphabet Rangoli | [alphabet-rangoli.py](hackerrank/python/alphabet-rangoli.py) |
+| Any or All | [any-or-all.py](hackerrank/python/any-or-all.py) |
 | Calendar Module | [calendar-module.py](hackerrank/python/calendar-module.py) |
 | Capitalize | [capitalize.py](hackerrank/python/capitalize.py) |
 | Collections Counter | [collections-counter.py](hackerrank/python/collections-counter.py) |
@@ -348,11 +352,12 @@ the contest was running.
 | Write a Function | [write-a-function.py](hackerrank/python/write-a-function.py) |
 | Zipped | [zipped.py](hackerrank/python/zipped.py) |
 
-### Problem Solving in Python (28)
+### Problem Solving in Python (29)
 
 | Problem | Solution |
 | --- | --- |
 | Apple and Orange | [apple-and-orange.py](hackerrank/problem-solving/python/apple-and-orange.py) |
+| Angry Professor | [angry-professor.py](hackerrank/problem-solving/python/angry-professor.py) |
 | Between Two Sets | [between-two-sets.py](hackerrank/problem-solving/python/between-two-sets.py) |
 | Bon Appetit | [bon-appetit.py](hackerrank/problem-solving/python/bon-appetit.py) |
 | Breaking the Records | [breaking-the-records.py](hackerrank/problem-solving/python/breaking-the-records.py) |
@@ -395,7 +400,7 @@ the contest was running.
 | Solve Me First | [solve-me-first.cpp](hackerrank/problem-solving/cpp/solve-me-first.cpp) |
 | Staircase | [staircase.cpp](hackerrank/problem-solving/cpp/staircase.cpp) |
 
-### AI (Python) (18)
+### AI (Python) (19)
 
 | Problem | Solution |
 | --- | --- |
@@ -406,6 +411,7 @@ the contest was running.
 | Correlation and Regression Lines 4 | [correlation-and-regression-lines-4.py](hackerrank/ai/correlation-and-regression-lines-4.py) |
 | Correlation and Regression Lines a Quick Recap 2 | [correlation-and-regression-lines-a-quick-recap-2.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-2.py) |
 | Correlation and Regression Lines a Quick Recap 3 | [correlation-and-regression-lines-a-quick-recap-3.py](hackerrank/ai/correlation-and-regression-lines-a-quick-recap-3.py) |
+| Dip Image Segmentation 2 | [dip-image-segmentation-2.py](hackerrank/ai/dip-image-segmentation-2.py) |
 | Dip Morphological Operations Erosion | [dip-morphological-operations-erosion.py](hackerrank/ai/dip-morphological-operations-erosion.py) |
 | Laptop Battery Life | [laptop-battery-life.py](hackerrank/ai/laptop-battery-life.py) |
 | Mean Median and Mode | [mean-median-and-mode.py](hackerrank/ai/mean-median-and-mode.py) |
