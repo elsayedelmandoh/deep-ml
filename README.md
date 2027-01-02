@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 44 problems · 3 labs · 4 math · 4 intuition
+**56** solved · 45 problems · 3 labs · 4 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -48,6 +48,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [DDPM Noise Schedule (Linear Beta Schedule)](https://www.deep-ml.com/problems/395) | medium | 2026-12-29 | [solution](problems/0395-ddpm-noise-schedule-linear-beta-schedule) |
 | [Implement K-Fold Cross-Validation](https://www.deep-ml.com/problems/18) | medium | 2026-12-31 | [solution](problems/0018-implement-k-fold-cross-validation) |
 | [Implement TF-IDF (Term Frequency-Inverse Document Frequency)](https://www.deep-ml.com/problems/60) | medium | 2026-12-18 | [solution](problems/0060-implement-tf-idf-term-frequency-inverse-document-frequency) |
+| [Markov Decision Process Simulator](https://www.deep-ml.com/problems/510) | medium | 2027-01-02 | [solution](problems/0510-markov-decision-process-simulator) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-20 | [solution](problems/0009-matrix-times-matrix) |
 | [Matrix Transformation ](https://www.deep-ml.com/problems/7) | medium | 2026-12-20 | [solution](problems/0007-matrix-transformation) |
 | [Quaternion SLERP Interpolation](https://www.deep-ml.com/problems/1212) | medium | 2026-12-25 | [solution](problems/1212-quaternion-slerp-interpolation) |
